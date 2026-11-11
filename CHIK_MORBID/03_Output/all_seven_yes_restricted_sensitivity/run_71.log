@@ -1,0 +1,389 @@
+[71 12:58:20] building cohorts and attaching the all-seven-yes flag
+   check                                                                 
+1  Core-3 eligible cohort N                                              
+2  Cohort N                                                              
+3  Events                                                                
+4  Cohort N                                                              
+5  Events                                                                
+6  Mutual exclusivity: dm+htn+ckd count reproduces profile               
+7  Profile DM/HTN/CKD indicators reproduce profile label                 
+8  Profile N match primary profile_event_support.csv                     
+9  Profile events match primary profile_event_support.csv                
+10 Rows match primary model frame (N)                                    
+11 Outcome identical to primary model frame, row by row                  
+12 Core profile identical to primary model frame, row by row             
+13 Exact age identical to primary model frame, row by row                
+14 Sex identical to primary model frame, row by row                      
+15 Year identical to primary model frame, row by row                     
+16 State identical to primary model frame, row by row                    
+17 Sex distribution matches primary                                      
+18 Year distribution matches primary                                     
+19 State distribution matches primary                                    
+20 Age-group distribution matches primary                                
+21 Mean exact age matches primary                                        
+22 Eight profiles present, none missing                                  
+23 Non-core raw codes limited to yes/no/unknown/NA                       
+24 Non-core factor = raw value where recorded, NA otherwise              
+25 Profile N match primary profile_event_support.csv                     
+26 Profile events match primary profile_event_support.csv                
+27 Rows match primary model frame (N)                                    
+28 Outcome identical to primary model frame, row by row                  
+29 Core profile identical to primary model frame, row by row             
+30 Exact age identical to primary model frame, row by row                
+31 Sex identical to primary model frame, row by row                      
+32 Year identical to primary model frame, row by row                     
+33 State identical to primary model frame, row by row                    
+34 Sex distribution matches primary                                      
+35 Year distribution matches primary                                     
+36 State distribution matches primary                                    
+37 Age-group distribution matches primary                                
+38 Mean exact age matches primary                                        
+39 Eight profiles present, none missing                                  
+40 Non-core raw codes limited to yes/no/unknown/NA                       
+41 Non-core factor = raw value where recorded, NA otherwise              
+42 Flag: all-seven-yes records in cleaned file                           
+43 Flag: all-seven-yes among confirmed records                           
+44 Flag: all-seven-yes in core-3 eligible cohort                         
+45 Flag attached by row order: eligible rows aligned on exact age and sex
+46 Flag = DM+HTN+CKD with all four non-core 'yes' (eligible), row by row 
+47 Flag = derived definition (hospitalisation cohort), row by row        
+48 Flag = derived definition (mortality cohort), row by row              
+49 Excluded records                                                      
+50 Excluded events                                                       
+51 Excluded records                                                      
+52 Excluded events                                                       
+53 Restricted core-3 eligible N                                          
+54 Restricted N                                                          
+55 Restricted events                                                     
+56 Restricted N                                                          
+57 Restricted events                                                     
+58 All excluded records are DM+HTN+CKD                                   
+   outcome
+1  both   
+2  hosp   
+3  hosp   
+4  death  
+5  death  
+6  both   
+7  both   
+8  hosp   
+9  hosp   
+10 hosp   
+11 hosp   
+12 hosp   
+13 hosp   
+14 hosp   
+15 hosp   
+16 hosp   
+17 hosp   
+18 hosp   
+19 hosp   
+20 hosp   
+21 hosp   
+22 hosp   
+23 hosp   
+24 hosp   
+25 death  
+26 death  
+27 death  
+28 death  
+29 death  
+30 death  
+31 death  
+32 death  
+33 death  
+34 death  
+35 death  
+36 death  
+37 death  
+38 death  
+39 death  
+40 death  
+41 death  
+42 all    
+43 all    
+44 both   
+45 both   
+46 both   
+47 hosp   
+48 death  
+49 hosp   
+50 hosp   
+51 death  
+52 death  
+53 both   
+54 hosp   
+55 hosp   
+56 death  
+57 death  
+58 both   
+   expected                                                                                                                                                                                                                              
+1  1074796                                                                                                                                                                                                                               
+2  776072                                                                                                                                                                                                                                
+3  25363                                                                                                                                                                                                                                 
+4  983947                                                                                                                                                                                                                                
+5  1050                                                                                                                                                                                                                                  
+6  TRUE                                                                                                                                                                                                                                  
+7  TRUE                                                                                                                                                                                                                                  
+8  668110,12791,67094,1379,24338,262,828,1270                                                                                                                                                                                            
+9  20134,598,2756,124,1447,27,131,146                                                                                                                                                                                                    
+10 776072                                                                                                                                                                                                                                
+11 TRUE                                                                                                                                                                                                                                  
+12 TRUE                                                                                                                                                                                                                                  
+13 TRUE                                                                                                                                                                                                                                  
+14 TRUE                                                                                                                                                                                                                                  
+15 TRUE                                                                                                                                                                                                                                  
+16 TRUE                                                                                                                                                                                                                                  
+17 female=472487;male=303585                                                                                                                                                                                                             
+18 2017=96562;2018=53002;2019=87098;2020=27312;2021=45166;2022=98272;2023=92220;2024=181748;2025=94692                                                                                                                                   
+19 11=4139;12=776;13=698;14=3303;15=13312;16=727;17=9522;21=10693;22=17412;23=94705;24=11361;25=19772;26=21960;27=15789;28=9277;29=51906;31=224999;32=27277;33=107061;35=31488;41=7740;42=891;43=785;50=7509;51=66205;52=16302;53=463    
+20 0-14=85840;15-39=305029;40-59=245474;60-74=106721;75+=33008                                                                                                                                                                           
+21 39.8027163497                                                                                                                                                                                                                         
+22 8                                                                                                                                                                                                                                     
+23 TRUE                                                                                                                                                                                                                                  
+24 TRUE                                                                                                                                                                                                                                  
+25 856342,15302,79512,1640,28379,313,924,1535                                                                                                                                                                                            
+26 522,53,228,12,181,4,22,28                                                                                                                                                                                                             
+27 983947                                                                                                                                                                                                                                
+28 TRUE                                                                                                                                                                                                                                  
+29 TRUE                                                                                                                                                                                                                                  
+30 TRUE                                                                                                                                                                                                                                  
+31 TRUE                                                                                                                                                                                                                                  
+32 TRUE                                                                                                                                                                                                                                  
+33 TRUE                                                                                                                                                                                                                                  
+34 female=600128;male=383819                                                                                                                                                                                                             
+35 2017=156818;2018=66214;2019=83178;2020=38376;2021=58783;2022=140431;2023=120220;2024=218819;2025=101108                                                                                                                               
+36 11=4442;12=893;13=765;14=3985;15=15927;16=755;17=11903;21=11261;22=17594;23=163155;24=16457;25=30523;26=41520;27=18087;28=12544;29=74611;31=282154;32=27282;33=103526;35=27511;41=8313;42=931;43=738;50=10845;51=79019;52=18646;53=560
+37 0-14=109123;15-39=388230;40-59=311544;60-74=133407;75+=41643                                                                                                                                                                          
+38 39.7143856801                                                                                                                                                                                                                         
+39 8                                                                                                                                                                                                                                     
+40 TRUE                                                                                                                                                                                                                                  
+41 TRUE                                                                                                                                                                                                                                  
+42 1540                                                                                                                                                                                                                                  
+43 877                                                                                                                                                                                                                                   
+44 875                                                                                                                                                                                                                                   
+45 TRUE                                                                                                                                                                                                                                  
+46 TRUE                                                                                                                                                                                                                                  
+47 TRUE                                                                                                                                                                                                                                  
+48 TRUE                                                                                                                                                                                                                                  
+49 621                                                                                                                                                                                                                                   
+50 21                                                                                                                                                                                                                                    
+51 796                                                                                                                                                                                                                                   
+52 0                                                                                                                                                                                                                                     
+53 1073921                                                                                                                                                                                                                               
+54 775451                                                                                                                                                                                                                                
+55 25342                                                                                                                                                                                                                                 
+56 983151                                                                                                                                                                                                                                
+57 1050                                                                                                                                                                                                                                  
+58 TRUE                                                                                                                                                                                                                                  
+   observed                                                                                                                                                                                                                              
+1  1074796                                                                                                                                                                                                                               
+2  776072                                                                                                                                                                                                                                
+3  25363                                                                                                                                                                                                                                 
+4  983947                                                                                                                                                                                                                                
+5  1050                                                                                                                                                                                                                                  
+6  TRUE                                                                                                                                                                                                                                  
+7  TRUE                                                                                                                                                                                                                                  
+8  668110,12791,67094,1379,24338,262,828,1270                                                                                                                                                                                            
+9  20134,598,2756,124,1447,27,131,146                                                                                                                                                                                                    
+10 776072                                                                                                                                                                                                                                
+11 TRUE                                                                                                                                                                                                                                  
+12 TRUE                                                                                                                                                                                                                                  
+13 TRUE                                                                                                                                                                                                                                  
+14 TRUE                                                                                                                                                                                                                                  
+15 TRUE                                                                                                                                                                                                                                  
+16 TRUE                                                                                                                                                                                                                                  
+17 female=472487;male=303585                                                                                                                                                                                                             
+18 2017=96562;2018=53002;2019=87098;2020=27312;2021=45166;2022=98272;2023=92220;2024=181748;2025=94692                                                                                                                                   
+19 11=4139;12=776;13=698;14=3303;15=13312;16=727;17=9522;21=10693;22=17412;23=94705;24=11361;25=19772;26=21960;27=15789;28=9277;29=51906;31=224999;32=27277;33=107061;35=31488;41=7740;42=891;43=785;50=7509;51=66205;52=16302;53=463    
+20 0-14=85840;15-39=305029;40-59=245474;60-74=106721;75+=33008                                                                                                                                                                           
+21 39.8027163497                                                                                                                                                                                                                         
+22 8                                                                                                                                                                                                                                     
+23 TRUE                                                                                                                                                                                                                                  
+24 TRUE                                                                                                                                                                                                                                  
+25 856342,15302,79512,1640,28379,313,924,1535                                                                                                                                                                                            
+26 522,53,228,12,181,4,22,28                                                                                                                                                                                                             
+27 983947                                                                                                                                                                                                                                
+28 TRUE                                                                                                                                                                                                                                  
+29 TRUE                                                                                                                                                                                                                                  
+30 TRUE                                                                                                                                                                                                                                  
+31 TRUE                                                                                                                                                                                                                                  
+32 TRUE                                                                                                                                                                                                                                  
+33 TRUE                                                                                                                                                                                                                                  
+34 female=600128;male=383819                                                                                                                                                                                                             
+35 2017=156818;2018=66214;2019=83178;2020=38376;2021=58783;2022=140431;2023=120220;2024=218819;2025=101108                                                                                                                               
+36 11=4442;12=893;13=765;14=3985;15=15927;16=755;17=11903;21=11261;22=17594;23=163155;24=16457;25=30523;26=41520;27=18087;28=12544;29=74611;31=282154;32=27282;33=103526;35=27511;41=8313;42=931;43=738;50=10845;51=79019;52=18646;53=560
+37 0-14=109123;15-39=388230;40-59=311544;60-74=133407;75+=41643                                                                                                                                                                          
+38 39.7143856801                                                                                                                                                                                                                         
+39 8                                                                                                                                                                                                                                     
+40 TRUE                                                                                                                                                                                                                                  
+41 TRUE                                                                                                                                                                                                                                  
+42 1540                                                                                                                                                                                                                                  
+43 877                                                                                                                                                                                                                                   
+44 875                                                                                                                                                                                                                                   
+45 TRUE                                                                                                                                                                                                                                  
+46 TRUE                                                                                                                                                                                                                                  
+47 TRUE                                                                                                                                                                                                                                  
+48 TRUE                                                                                                                                                                                                                                  
+49 621                                                                                                                                                                                                                                   
+50 21                                                                                                                                                                                                                                    
+51 796                                                                                                                                                                                                                                   
+52 0                                                                                                                                                                                                                                     
+53 1073921                                                                                                                                                                                                                               
+54 775451                                                                                                                                                                                                                                
+55 25342                                                                                                                                                                                                                                 
+56 983151                                                                                                                                                                                                                                
+57 1050                                                                                                                                                                                                                                  
+58 TRUE                                                                                                                                                                                                                                  
+   pass
+1  TRUE
+2  TRUE
+3  TRUE
+4  TRUE
+5  TRUE
+6  TRUE
+7  TRUE
+8  TRUE
+9  TRUE
+10 TRUE
+11 TRUE
+12 TRUE
+13 TRUE
+14 TRUE
+15 TRUE
+16 TRUE
+17 TRUE
+18 TRUE
+19 TRUE
+20 TRUE
+21 TRUE
+22 TRUE
+23 TRUE
+24 TRUE
+25 TRUE
+26 TRUE
+27 TRUE
+28 TRUE
+29 TRUE
+30 TRUE
+31 TRUE
+32 TRUE
+33 TRUE
+34 TRUE
+35 TRUE
+36 TRUE
+37 TRUE
+38 TRUE
+39 TRUE
+40 TRUE
+41 TRUE
+42 TRUE
+43 TRUE
+44 TRUE
+45 TRUE
+46 TRUE
+47 TRUE
+48 TRUE
+49 TRUE
+50 TRUE
+51 TRUE
+52 TRUE
+53 TRUE
+54 TRUE
+55 TRUE
+56 TRUE
+57 TRUE
+58 TRUE
+[71 12:58:42] reconciliation: 58 / 58 checks passed
+           cohort n_original events_original n_excluded events_excluded
+1 Core-3 eligible    1074796              NA        875              NA
+2 Hospitalisation     776072           25363        621              21
+3       Mortality     983947            1050        796               0
+  n_restricted events_restricted pct_excluded pct_events_excluded
+1      1073921                NA   0.08141080                  NA
+2       775451             25342   0.08001835          0.08279778
+3       983151              1050   0.08089867          0.00000000
+  crude_risk_original_pct crude_risk_restricted_pct crude_risk_excluded_pct
+1                      NA                        NA                      NA
+2               3.2681246                 3.2680337                3.381643
+3               0.1067131                 0.1067995                0.000000
+  outcome                        grp      n events crude_risk_pct mean_age
+1    hosp Excluded (all seven 'yes')    621     21          3.382     36.4
+2    hosp        Retained DM+HTN+CKD    649    125         19.260     62.4
+3    hosp   Retained, other profiles 774802  25217          3.255     39.8
+4   death Excluded (all seven 'yes')    796      0          0.000     36.7
+5   death        Retained DM+HTN+CKD    739     28          3.789     62.6
+6   death   Retained, other profiles 982412   1022          0.104     39.7
+  median_age q1_age q3_age pct_female pct_age_lt15 pct_age_15_39 pct_age_40_59
+1         36     23     49       61.0        12.08         43.48          32.9
+2         65     55     74       57.3         1.54          9.40          24.5
+3         39     24     54       60.9        11.07         39.33          31.6
+4         37     23     49       63.2        10.93         44.10          33.3
+5         65     55     74       59.3         1.35          8.53          25.3
+6         39     24     54       61.0        11.10         39.48          31.7
+  pct_age_60_74 pct_age_75plus
+1          10.1           1.45
+2          40.4          24.19
+3          13.7           4.24
+4           9.8           1.88
+5          41.3          23.55
+6          13.5           4.22
+   outcome core_profile n_all_four_noncore_yes n_all_seven_yes n_four_not_seven
+1     hosp         None                      2               0                2
+2     hosp           DM                      2               0                2
+3     hosp          HTN                      0               0                0
+4     hosp          CKD                     24               0               24
+5     hosp       DM+HTN                      4               0                4
+6     hosp       DM+CKD                     23               0               23
+7     hosp      HTN+CKD                     18               0               18
+8     hosp   DM+HTN+CKD                    621             621                0
+9    death         None                      1               0                1
+10   death           DM                      2               0                2
+11   death          HTN                      0               0                0
+12   death          CKD                     36               0               36
+13   death       DM+HTN                      8               0                8
+14   death       DM+CKD                     25               0               25
+15   death      HTN+CKD                     25               0               25
+16   death   DM+HTN+CKD                    796             796                0
+   n_four_not_seven_retained events_all_four events_all_seven
+1                          2               0                0
+2                          2               0                0
+3                          0               0                0
+4                         24               2                0
+5                          4               0                0
+6                         23               0                0
+7                         18               0                0
+8                          0              21               21
+9                          1               0                0
+10                         2               0                0
+11                         0               0                0
+12                        36               0                0
+13                         8               0                0
+14                        25               0                0
+15                        25               0                0
+16                         0               0                0
+   events_four_not_seven
+1                      0
+2                      0
+3                      0
+4                      2
+5                      0
+6                      0
+7                      0
+8                      0
+9                      0
+10                     0
+11                     0
+12                     0
+13                     0
+14                     0
+15                     0
+16                     0
+# Restricted cohorts: data-derived summary (script 71)
+
+- Exclusion rule: all seven SINAN underlying-condition fields exactly 'yes' (NA-safe). Cleaned file: 1,540 records flagged; confirmed: 877; core-3 eligible: 875.
+- Hospitalisation: 776,072 -> 775,451 patients (621 excluded, 0.080%); 25,363 -> 25,342 hospitalisations (21 excluded).
+- Mortality: 983,947 -> 983,151 patients (796 excluded, 0.081%); 1,050 -> 1,050 deaths (0 excluded).
+- All excluded records belong to the DM+HTN+CKD profile; every other profile is unchanged.
+- Records with all four non-core conditions 'yes' but not all seven are retained: 73 (hospitalisation) and 97 (mortality).
+[71 12:58:43] done

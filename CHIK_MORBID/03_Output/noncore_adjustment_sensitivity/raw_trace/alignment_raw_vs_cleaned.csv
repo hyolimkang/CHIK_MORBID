@@ -1,0 +1,8 @@
+check,n_compared,n_mismatch,pass
+Rows after reproduced filter = rows in cleaned dataset,2362820,0,TRUE
+"Source year identical, row by row",2362820,0,TRUE
+"Notification date identical, row by row",2362820,0,TRUE
+"Onset date identical, row by row",2362820,0,TRUE
+"Decoded age identical, row by row",2362820,0,TRUE
+"Residence state code identical, row by row",2362820,0,TRUE
+"Residence municipality identical, row by row (6-digit codes)",2362820,0,TRUE

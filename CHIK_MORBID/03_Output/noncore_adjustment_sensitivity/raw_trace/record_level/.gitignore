@@ -1,0 +1,3 @@
+# Record-level trace of SINAN records: never commit.
+*
+!.gitignore

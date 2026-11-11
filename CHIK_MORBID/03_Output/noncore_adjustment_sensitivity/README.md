@@ -37,6 +37,7 @@ Run from `CHIK_MORBID/`, in order. Requirements:
 | `02_Script/67_noncore_adjustment_sensitivity.R` | Models A and B, standardisation, comparisons, bounding, leave-one-covariate-out, exploratory refit, Monte Carlo check | ~20 min (18 min on a 28-core workstation) |
 | `02_Script/68_noncore_adjustment_figures_tables.R` | Figures S1–S5 and Tables S1–S5 from the CSV outputs only | ~1 min |
 | `02_Script/69_noncore_adjustment_verification.R` | Independent verification; stops on any failed required check | ~2 min |
+| `02_Script/70_all_yes_raw_trace.R` | Traces the all-seven-"yes" records to the raw SINAN CSVs (`01_Data/sinan_chik_csv/`): two-parser loading check, record-by-record raw-vs-cleaned comparison, distribution by file, year, state and age → `raw_trace/` | ~2 min |
 
 ```sh
 RS="/c/Program Files/R/R-4.3.3/bin/Rscript.exe"   # or Rscript on PATH
@@ -58,6 +59,7 @@ To check the code quickly, set `NC_SMOKE_TEST=1` before script 67. This uses 60 
 | `figures/` | Figures S1–S5 as PDF and SVG (vector) and PNG (600 dpi), each with a `_plotted_values.csv` |
 | `tables/` | Tables S1–S5 as `.csv` (UTF-8 with BOM), `.xlsx` (formatted sheet + numeric values) and `.docx` |
 | `validation/` | Cohort reconciliation, identical-sample and standardisation checks, model diagnostics, coefficient stability, Monte Carlo check, figure–table consistency, protected-file checksums, provenance, session info, `verification_checks.csv` |
+| `raw_trace/` | Raw-vs-cleaned trace of the all-seven-"yes" pattern (script 70): `ALL_YES_RAW_TRACE_REPORT.md`, parser and alignment checks, distribution tables. `raw_trace/record_level/` holds the record-level trace and is git-ignored |
 | `models/` | Fitted Models A and B and coefficient draws. **These contain the individual-level model frame. They are git-ignored via `models/.gitignore`; do not share.** `model_provenance_noncore.csv` (no patient data) |
 
 ## Coding rules

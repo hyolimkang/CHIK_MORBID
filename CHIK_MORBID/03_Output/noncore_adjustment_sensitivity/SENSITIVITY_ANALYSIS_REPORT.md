@@ -113,6 +113,15 @@ The mortality cohort is almost identical. The near-equal ~25% prevalence of four
 
 Smaller numbers occur in other CKD-containing profiles. In the mortality cohort: CKD 36 patients, DM+CKD 25, HTN+CKD 25, none of whom died. The pattern appears in every calendar year and in many states (`audit/D_all_seven_yes_DM_HTN_CKD_by_year_and_state.csv`). Young age, infant cases and absent deaths make genuine seven-fold multimorbidity implausible. This is most consistent with a form-completion artefact: all comorbidity boxes marked "yes".
 
+**Origin: present in the raw SINAN files** (script 70; `raw_trace/ALL_YES_RAW_TRACE_REPORT.md`).
+- All 2,362,820 cleaned records were matched to their raw source lines. The seven comorbidity codes agree with the documented recode in every record.
+- The 1,540 all-seven-"yes" records in the cleaned data (875 of them in the core-3 eligible cohort) are exactly the records coded `1` in all seven raw fields. Loading and cleaning introduced none of them.
+- Across all records the pattern:
+  - occurs in every source file with comorbidity fields (2017–2025: 0.06–0.12% of recorded records);
+  - occurs in all 27 states;
+  - is roughly flat by age, including 21 infants;
+  - is reported by 965 notifying units.
+
 **Association with outcomes** (complete cases, crude; `audit/C_crude_outcome_risk_by_noncore_status.csv`):
 
 | Condition | Crude RR, hospitalisation (yes vs no) | Crude RR, death (yes vs no) |

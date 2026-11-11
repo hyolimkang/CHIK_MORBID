@@ -1,0 +1,73 @@
+outcome,pct_excluded,stratum,n_original,n_excluded,events_excluded,stratifier
+hosp,0.10563161492098341,2017,96562,102,2,Calendar year
+hosp,0.0999962265574884,2018,53002,53,3,Calendar year
+hosp,0.0677397873659556,2019,87098,59,1,Calendar year
+hosp,0.07322788517867604,2020,27312,20,0,Calendar year
+hosp,0.0974184120798831,2021,45166,44,1,Calendar year
+hosp,0.09667046564636926,2022,98272,95,3,Calendar year
+hosp,0.07915853394057688,2023,92220,73,4,Calendar year
+hosp,0.06657569821951273,2024,181748,121,4,Calendar year
+hosp,0.057026992776580916,2025,94692,54,3,Calendar year
+hosp,0.048320850446967864,11,4139,2,0,State of residence (IBGE code)
+hosp,0.12886597938144329,12,776,1,0,State of residence (IBGE code)
+hosp,0,13,698,0,0,State of residence (IBGE code)
+hosp,0.12110202845897669,14,3303,4,1,State of residence (IBGE code)
+hosp,0.11268028846153846,15,13312,15,0,State of residence (IBGE code)
+hosp,0.2751031636863824,16,727,2,0,State of residence (IBGE code)
+hosp,0.05250997689561017,17,9522,5,0,State of residence (IBGE code)
+hosp,0.02805573739829795,21,10693,3,0,State of residence (IBGE code)
+hosp,0.06891798759476224,22,17412,12,3,State of residence (IBGE code)
+hosp,0.1309328968903437,23,94705,124,3,State of residence (IBGE code)
+hosp,0.061614294516327786,24,11361,7,0,State of residence (IBGE code)
+hosp,0.07080720210398543,25,19772,14,1,State of residence (IBGE code)
+hosp,0.08652094717668488,26,21960,19,2,State of residence (IBGE code)
+hosp,0.019000570017100513,27,15789,3,0,State of residence (IBGE code)
+hosp,0.11857281448744206,28,9277,11,0,State of residence (IBGE code)
+hosp,0.10596077524756291,29,51906,55,0,State of residence (IBGE code)
+hosp,0.07377810568046969,31,224999,166,5,State of residence (IBGE code)
+hosp,0,32,27277,0,0,State of residence (IBGE code)
+hosp,0.06911947394476047,33,107061,74,1,State of residence (IBGE code)
+hosp,0.08257113821138211,35,31488,26,0,State of residence (IBGE code)
+hosp,0.05167958656330749,41,7740,4,0,State of residence (IBGE code)
+hosp,0.1122334455667789,42,891,1,0,State of residence (IBGE code)
+hosp,0.12738853503184713,43,785,1,1,State of residence (IBGE code)
+hosp,0.05326941004128379,50,7509,4,1,State of residence (IBGE code)
+hosp,0.08156483649271203,51,66205,54,2,State of residence (IBGE code)
+hosp,0.0736105999263894,52,16302,12,1,State of residence (IBGE code)
+hosp,0.4319654427645788,53,463,2,0,State of residence (IBGE code)
+death,0.09884069430805137,2017,156818,155,0,Calendar year
+death,0.08759476847796538,2018,66214,58,0,Calendar year
+death,0.0889658323114285,2019,83178,74,0,Calendar year
+death,0.07296226808421931,2020,38376,28,0,Calendar year
+death,0.08846094959427045,2021,58783,52,0,Calendar year
+death,0.09969308770855438,2022,140431,140,0,Calendar year
+death,0.07652636832473798,2023,120220,92,0,Calendar year
+death,0.06306582152372509,2024,218819,138,0,Calendar year
+death,0.05835344384222811,2025,101108,59,0,Calendar year
+death,0.045024763619991,11,4442,2,0,State of residence (IBGE code)
+death,0.11198208286674133,12,893,1,0,State of residence (IBGE code)
+death,0,13,765,0,0,State of residence (IBGE code)
+death,0.12547051442910917,14,3985,5,0,State of residence (IBGE code)
+death,0.09417969485778865,15,15927,15,0,State of residence (IBGE code)
+death,0.26490066225165565,16,755,2,0,State of residence (IBGE code)
+death,0.08401243384020834,17,11903,10,0,State of residence (IBGE code)
+death,0.03552082408311873,21,11261,4,0,State of residence (IBGE code)
+death,0.06252131408434694,22,17594,11,0,State of residence (IBGE code)
+death,0.11277619441635255,23,163155,184,0,State of residence (IBGE code)
+death,0.0546879747220028,24,16457,9,0,State of residence (IBGE code)
+death,0.06880057661435639,25,30523,21,0,State of residence (IBGE code)
+death,0.10115606936416185,26,41520,42,0,State of residence (IBGE code)
+death,0.038701830043677776,27,18087,7,0,State of residence (IBGE code)
+death,0.11957908163265306,28,12544,15,0,State of residence (IBGE code)
+death,0.07907681173017383,29,74611,59,0,State of residence (IBGE code)
+death,0.07265535842128766,31,282154,205,0,State of residence (IBGE code)
+death,0.003665420423722601,32,27282,1,0,State of residence (IBGE code)
+death,0.08886656492088944,33,103526,92,0,State of residence (IBGE code)
+death,0.09814256115735524,35,27511,27,0,State of residence (IBGE code)
+death,0.04811740647179117,41,8313,4,0,State of residence (IBGE code)
+death,0.10741138560687433,42,931,1,0,State of residence (IBGE code)
+death,0.13550135501355012,43,738,1,0,State of residence (IBGE code)
+death,0.036883356385431075,50,10845,4,0,State of residence (IBGE code)
+death,0.07466558675761525,51,79019,59,0,State of residence (IBGE code)
+death,0.06972004719510887,52,18646,13,0,State of residence (IBGE code)
+death,0.35714285714285715,53,560,2,0,State of residence (IBGE code)

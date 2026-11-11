@@ -1,0 +1,12 @@
+file,source_year,n_columns_in_file,comorbidity_fields_present,rows_readr,rows_fread,readr_parsing_problems,readr_problem_rows,comorbidity_identical_readr_vs_fread,n_rows_comorbidity_differ_readr_vs_fread
+CHIKBR15.csv.zip,2015,38,0,53271,53271,0,,NA,NA
+CHIKBR16.csv.zip,2016,38,0,316602,316602,0,,NA,NA
+CHIKBR17.csv.zip,2017,116,7,247662,247662,0,,TRUE,0
+CHIKBR18.csv.zip,2018,116,7,118779,118779,0,,TRUE,0
+CHIKBR19.csv.zip,2019,116,7,178147,178147,0,,TRUE,0
+CHIKBR20.csv.zip,2020,116,7,102496,102496,0,,TRUE,0
+CHIKBR21.csv.zip,2021,122,7,128991,128991,0,,FALSE,3
+CHIKBR22.csv.zip,2022,122,7,274331,274331,0,,TRUE,0
+CHIKBR23.csv.zip,2023,122,7,266442,266442,0,,TRUE,0
+CHIKBR24.csv.zip,2024,122,7,426214,426214,0,,TRUE,0
+CHIKBR25.csv.zip,2025,122,7,253753,253753,0,,TRUE,0
