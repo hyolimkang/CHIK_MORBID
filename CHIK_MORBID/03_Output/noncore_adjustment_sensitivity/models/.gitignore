@@ -1,0 +1,2 @@
+# Patient-level model objects and targets: never commit.
+*.rds

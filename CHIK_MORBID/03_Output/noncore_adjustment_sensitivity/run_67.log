@@ -1,0 +1,205 @@
+[67 11:11:58] reconstructing cohorts
+[67 11:12:12] reconciliation: 41 / 41 checks passed
+[67 11:12:12] fitting H2_A_complete_case (n = 776058, events = 25362)
+[67 11:12:18] fitting H2_B_noncore_adjusted (n = 776058, events = 25362)
+[67 11:12:26] fitting H0_A_complete_case (n = 983934, events = 1050)
+[67 11:12:33] fitting H0_B_noncore_adjusted (n = 983934, events = 1050)
+  outcome    n_A    n_B n_complete_case events_A events_B events_complete_case
+1    hosp 776058 776058          776058    25362    25362                25362
+2   death 983934 983934          983934     1050     1050                 1050
+  rows_identical_A_B rows_identical_A_cc noncore_identical_B_cc
+1               TRUE                TRUE                   TRUE
+2               TRUE                TRUE                   TRUE
+  model_id              n      events converged n_warnings
+1 H2_A_complete_case    776058 25362  TRUE      1         
+2 H2_B_noncore_adjusted 776058 25362  TRUE      1         
+3 H0_A_complete_case    983934  1050  TRUE      0         
+4 H0_B_noncore_adjusted 983934  1050  TRUE      0         
+  warnings                                         aic       total_edf
+1 model has repeated 1-d smooths of same variable. 204294.87 81.89271 
+2 model has repeated 1-d smooths of same variable. 204083.33 87.19701 
+3                                                   13738.62 43.62607 
+4                                                   13696.89 47.57654 
+  vcov_positive_definite vcov_condition
+1 TRUE                   782071.9      
+2 TRUE                   906820.2      
+3 TRUE                   129734.1      
+4 TRUE                   130058.2      
+  outcome    condition odds_ratio or_lower or_upper events_with_condition
+1    hosp  hepatopathy     1.5328   1.3280    1.769                   306
+2    hosp  hematologic     1.5493   1.3314    1.803                   274
+3    hosp peptic_ulcer     0.7032   0.5870    0.842                   196
+4    hosp   autoimmune     2.0267   1.7952    2.288                   376
+5   death  hepatopathy     2.9175   1.9285    4.414                    32
+6   death  hematologic     0.9116   0.4679    1.776                    14
+7   death peptic_ulcer     0.0894   0.0316    0.253                     6
+8   death   autoimmune     2.6499   1.7168    4.090                    27
+[67 11:12:45] standardising H2_A_complete_case (B = 4000)
+[67 11:15:00] standardising H2_B_noncore_adjusted (B = 4000)
+[67 11:17:09] standardising H0_A_complete_case (B = 4000)
+[67 11:18:22] standardising H0_B_noncore_adjusted (B = 4000)
+[67 11:19:40] standardisation checks
+                                                                     V1
+outcome                                                            hosp
+same_target_digest_A_B                                             TRUE
+target_digest                          90a39af2a941c0ffb233bda9a8a98660
+n_target_A                                                       776058
+n_target_B                                                       776058
+n_complete_case                                                  776058
+n_target_combinations                                             39512
+max_abs_diff_A_point_vs_pm_standardise                                0
+max_abs_diff_A_draws_vs_pm_standardise                     2.359224e-15
+max_rel_diff_weighted_vs_individual_A                      1.110223e-16
+max_rel_diff_weighted_vs_individual_B                      3.330669e-16
+all_draw_risks_in_0_1                                              TRUE
+any_nonfinite                                                     FALSE
+min_cell_probability                                       4.473725e-03
+max_cell_probability                                          0.8850257
+none_rr_equals_1_all_draws                                         TRUE
+                                                                     V2
+outcome                                                           death
+same_target_digest_A_B                                             TRUE
+target_digest                          ba5ce3633e890fef72838205d19b4bdb
+n_target_A                                                       983934
+n_target_B                                                       983934
+n_complete_case                                                  983934
+n_target_combinations                                             41969
+max_abs_diff_A_point_vs_pm_standardise                                0
+max_abs_diff_A_draws_vs_pm_standardise                     2.081668e-16
+max_rel_diff_weighted_vs_individual_A                      2.220446e-16
+max_rel_diff_weighted_vs_individual_B                      2.220446e-16
+all_draw_risks_in_0_1                                              TRUE
+any_nonfinite                                                     FALSE
+min_cell_probability                                       1.988998e-06
+max_cell_probability                                          0.7552215
+none_rr_equals_1_all_draws                                         TRUE
+   outcome_code core_profile n_events  rr_A  rr_B rr_pct_change_B_vs_A
+1          hosp         None    20134  1.00  1.00                0.000
+2          hosp           DM      598  1.78  1.72               -3.572
+3          hosp          HTN     2756  1.49  1.47               -1.109
+4          hosp          CKD      124  2.86  2.64               -7.828
+5          hosp       DM+HTN     1446  2.05  2.01               -1.923
+6          hosp       DM+CKD       27  3.22  2.35              -26.934
+7          hosp      HTN+CKD      131  3.66  3.18              -13.287
+8          hosp   DM+HTN+CKD      146  2.86  1.55              -45.792
+9         death         None      522  1.00  1.00                0.000
+10        death           DM       53  3.84  3.76               -2.186
+11        death          HTN      228  2.52  2.50               -0.748
+12        death          CKD       12  7.99  7.38               -7.629
+13        death       DM+HTN      181  5.04  4.92               -2.432
+14        death       DM+CKD        4  9.89  8.42              -14.807
+15        death      HTN+CKD       22 12.58 12.35               -1.841
+16        death   DM+HTN+CKD       28 16.00 16.25                1.599
+   log_rr_shift_in_sd_A_units rank_rr_A rank_rr_B
+1                          NA        NA        NA
+2                     -0.6652         6         5
+3                     -0.2413         7         7
+4                     -0.9437         3         2
+5                     -0.2219         5         4
+6                     -1.3245         2         3
+7                     -1.0407         1         1
+8                     -6.6127         4         6
+9                          NA        NA        NA
+10                    -0.1531         6         6
+11                    -0.0876         7         7
+12                    -0.2736         4         4
+13                    -0.2643         5         5
+14                    -0.3252         3         3
+15                    -0.0821         2         2
+16                     0.0809         1         1
+[67 11:20:23] bounding analysis
+[67 11:23:47] leave-one-covariate-out fits
+[67 11:24:36] exploratory all-yes-excluded refits
+   outcome_code core_profile n_events  rr_A  rr_B rr_A_full_on_restricted
+1          hosp         None    20134  1.00  1.00                    1.00
+2          hosp           DM      598  1.78  1.72                    1.78
+3          hosp          HTN     2756  1.49  1.47                    1.49
+4          hosp          CKD      122  2.86  2.64                    2.86
+5          hosp       DM+HTN     1446  2.05  2.01                    2.05
+6          hosp       DM+CKD       27  3.22  2.35                    3.22
+7          hosp      HTN+CKD      131  3.66  3.18                    3.66
+8          hosp   DM+HTN+CKD      125  2.86  1.55                    2.86
+9         death         None      522  1.00  1.00                    1.00
+10        death           DM       53  3.84  3.76                    3.84
+11        death          HTN      228  2.52  2.50                    2.52
+12        death          CKD       12  7.99  7.38                    7.99
+13        death       DM+HTN      181  5.04  4.92                    5.04
+14        death       DM+CKD        4  9.89  8.42                    9.89
+15        death      HTN+CKD       22 12.58 12.35                   12.58
+16        death   DM+HTN+CKD       28 16.00 16.25                   16.00
+   rr_A_restricted rr_B_restricted pct_change_adjustment_restricted
+1             1.00            1.00                             0.00
+2             1.78            1.68                            -5.84
+3             1.49            1.45                            -2.74
+4             2.87            2.59                            -9.76
+5             2.06            1.98                            -3.89
+6             3.55            2.56                           -27.86
+7             3.86            3.25                           -15.82
+8             5.23            3.58                           -31.47
+9             1.00            1.00                             0.00
+10            3.87            3.70                            -4.41
+11            2.55            2.49                            -2.11
+12            8.25            7.09                           -14.16
+13            5.10            4.89                            -4.15
+14           10.39            7.77                           -25.21
+15           12.90           11.74                            -9.01
+16           21.74           18.16                           -16.46
+   outcome_code metric                                  Primary_full_cohort
+1  hosp         F1_ratio_highest_to_lowest_nonref_rr    2.46575            
+2  hosp         F1_within_count_rd_ci_excludes_0_of6    4                  
+3  hosp         F1_nonref_rr_ci_excludes_1_of7          7                  
+4  hosp         F2_ckd_pairs_with_higher_point_risk_of4 4                  
+5  hosp         F2_min_prob_draws_ckd_profile_higher    0.97175            
+6  hosp         F2_min_rr_ckd_containing                2.8597             
+7  hosp         F2_max_rr_non_ckd_with_condition        2.04956            
+8  hosp         F3F4_profile_highest_point_rr           HTN+CKD            
+9  hosp         F3_rank_htn_ckd                         1                  
+10 hosp         F3_prob_htn_ckd_highest                 0.642              
+11 hosp         F4_rank_dm_htn_ckd                      4                  
+12 hosp         F4_prob_dm_htn_ckd_highest              0.03025            
+13 hosp         F5_max_abs_within_count_rd_pp           4.78134            
+14 hosp         F5_contrasts_same_sign_as_primary_of6   6                  
+15 death        F1_ratio_highest_to_lowest_nonref_rr    6.35207            
+16 death        F1_within_count_rd_ci_excludes_0_of6    4                  
+17 death        F1_nonref_rr_ci_excludes_1_of7          7                  
+18 death        F2_ckd_pairs_with_higher_point_risk_of4 4                  
+19 death        F2_min_prob_draws_ckd_profile_higher    0.90525            
+20 death        F2_min_rr_ckd_containing                7.99023            
+21 death        F2_max_rr_non_ckd_with_condition        5.03781            
+22 death        F3F4_profile_highest_point_rr           DM+HTN+CKD         
+23 death        F3_rank_htn_ckd                         2                  
+24 death        F3_prob_htn_ckd_highest                 0.1685             
+25 death        F4_rank_dm_htn_ckd                      1                  
+26 death        F4_prob_dm_htn_ckd_highest              0.664              
+27 death        F5_max_abs_within_count_rd_pp           0.51232            
+28 death        F5_contrasts_same_sign_as_primary_of6   6                  
+   Model_A    Model_B    Exploratory_A_restricted Exploratory_B_restricted
+1  2.46567    2.16202    3.51359                  2.47551                 
+2  4          4          5                        4                       
+3  7          7          7                        7                       
+4  4          4          4                        4                       
+5  0.97075    0.7515     0.9885                   0.8685                  
+6  2.85966    1.55015    2.8708                   2.5618                  
+7  2.04985    2.01044    2.06277                  1.98255                 
+8  HTN+CKD    HTN+CKD    DM+HTN+CKD               DM+HTN+CKD              
+9  1          1          2                        2                       
+10 0.6375     0.7725     0.0555                   0.2655                  
+11 4          6          1                        1                       
+12 0.02425    0          0.864                    0.636                   
+13 4.78058    3.47966    5.32839                  3.76868                 
+14 6          6          6                        6                       
+15 6.352      6.50218    8.53919                  7.28751                 
+16 4          4          4                        4                       
+17 7          7          7                        7                       
+18 4          4          4                        4                       
+19 0.916      0.8605     0.9215                   0.8085                  
+20 7.99027    7.38071    8.25405                  7.08545                 
+21 5.03787    4.91533    5.10138                  4.88942                 
+22 DM+HTN+CKD DM+HTN+CKD DM+HTN+CKD               DM+HTN+CKD              
+23 2          2          2                        2                       
+24 0.16775    0.1605     0.028                    0.059                   
+25 1          1          1                        1                       
+26 0.6575     0.73725    0.883                    0.892                   
+27 0.512326   0.50659    0.528594                 0.467753                
+28 6          6          6                        6                       
+[67 11:29:55] done (18.0 min)

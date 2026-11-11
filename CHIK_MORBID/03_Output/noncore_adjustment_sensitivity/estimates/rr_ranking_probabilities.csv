@@ -1,0 +1,43 @@
+outcome_code,model_id,core_profile,rr_point,rank_point,prob_highest_rr,n_draws
+hosp,hospitalisation_H2 (primary),DM,1.7785560345921805,6,0,4000
+hosp,hospitalisation_H2 (primary),HTN,1.485589119453096,7,0,4000
+hosp,hospitalisation_H2 (primary),CKD,2.863374979773643,3,0.02175,4000
+hosp,hospitalisation_H2 (primary),DM+HTN,2.0495632244590576,5,0,4000
+hosp,hospitalisation_H2 (primary),DM+CKD,3.215747265993195,2,0.306,4000
+hosp,hospitalisation_H2 (primary),HTN+CKD,3.663097491959073,1,0.642,4000
+hosp,hospitalisation_H2 (primary),DM+HTN+CKD,2.8597009913837073,4,0.03025,4000
+death,mortality_H0 (primary),DM,3.842035317745197,6,0,4000
+death,mortality_H0 (primary),HTN,2.5182270923403833,7,0,4000
+death,mortality_H0 (primary),CKD,7.990231072422564,4,0.01,4000
+death,mortality_H0 (primary),DM+HTN,5.0378107928496885,5,0,4000
+death,mortality_H0 (primary),DM+CKD,9.88825394106913,3,0.1575,4000
+death,mortality_H0 (primary),HTN+CKD,12.580300503077778,2,0.1685,4000
+death,mortality_H0 (primary),DM+HTN+CKD,15.995958517002851,1,0.664,4000
+hosp,H2_A_complete_case,DM,1.7786635952147531,6,0,4000
+hosp,H2_A_complete_case,HTN,1.4856463627128225,7,0,4000
+hosp,H2_A_complete_case,CKD,2.8633367207191944,3,0.0225,4000
+hosp,H2_A_complete_case,DM+HTN,2.0498503235241925,5,0,4000
+hosp,H2_A_complete_case,DM+CKD,3.215748465243459,2,0.31575,4000
+hosp,H2_A_complete_case,HTN+CKD,3.663108054058059,1,0.6375,4000
+hosp,H2_A_complete_case,DM+HTN+CKD,2.8596590686950867,4,0.02425,4000
+hosp,H2_B_noncore_adjusted,DM,1.7151301356792727,5,0,4000
+hosp,H2_B_noncore_adjusted,HTN,1.4691718981700697,7,0,4000
+hosp,H2_B_noncore_adjusted,CKD,2.6391862679620157,2,0.094,4000
+hosp,H2_B_noncore_adjusted,DM+HTN,2.010438355710351,4,2.5e-4,4000
+hosp,H2_B_noncore_adjusted,DM+CKD,2.34960803837822,3,0.13325,4000
+hosp,H2_B_noncore_adjusted,HTN+CKD,3.1763750522004557,1,0.7725,4000
+hosp,H2_B_noncore_adjusted,DM+HTN+CKD,1.5501523518321478,6,0,4000
+death,H0_A_complete_case,DM,3.842148121004265,6,0,4000
+death,H0_A_complete_case,HTN,2.5182587373785195,7,0,4000
+death,H0_A_complete_case,CKD,7.99026781300305,4,0.01125,4000
+death,H0_A_complete_case,DM+HTN,5.037873934330603,5,0,4000
+death,H0_A_complete_case,DM+CKD,9.888326405166767,3,0.1635,4000
+death,H0_A_complete_case,HTN+CKD,12.580372114012082,2,0.16775,4000
+death,H0_A_complete_case,DM+HTN+CKD,15.995988532548402,1,0.6575,4000
+death,H0_B_noncore_adjusted,DM,3.758139849568817,6,0,4000
+death,H0_B_noncore_adjusted,HTN,2.499421924934958,7,0,4000
+death,H0_B_noncore_adjusted,CKD,7.3807094368188,4,0.00575,4000
+death,H0_B_noncore_adjusted,DM+HTN,4.915331966761559,5,0,4000
+death,H0_B_noncore_adjusted,DM+CKD,8.424119474905005,3,0.0965,4000
+death,H0_B_noncore_adjusted,HTN+CKD,12.34873151866041,2,0.1605,4000
+death,H0_B_noncore_adjusted,DM+HTN+CKD,16.25168974233089,1,0.73725,4000

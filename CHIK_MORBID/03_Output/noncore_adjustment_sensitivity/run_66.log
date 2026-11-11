@@ -1,0 +1,253 @@
+[66 11:11:32] reconstructing cohorts from 01_Data/chik_sinan_individual_2015_2025.rds
+   check                                                     outcome pass
+1  Core-3 eligible cohort N                                  both    TRUE
+2  Cohort N                                                  hosp    TRUE
+3  Events                                                    hosp    TRUE
+4  Cohort N                                                  death   TRUE
+5  Events                                                    death   TRUE
+6  Mutual exclusivity: dm+htn+ckd count reproduces profile   both    TRUE
+7  Profile DM/HTN/CKD indicators reproduce profile label     both    TRUE
+8  Profile N match primary profile_event_support.csv         hosp    TRUE
+9  Profile events match primary profile_event_support.csv    hosp    TRUE
+10 Rows match primary model frame (N)                        hosp    TRUE
+11 Outcome identical to primary model frame, row by row      hosp    TRUE
+12 Core profile identical to primary model frame, row by row hosp    TRUE
+13 Exact age identical to primary model frame, row by row    hosp    TRUE
+14 Sex identical to primary model frame, row by row          hosp    TRUE
+15 Year identical to primary model frame, row by row         hosp    TRUE
+16 State identical to primary model frame, row by row        hosp    TRUE
+17 Sex distribution matches primary                          hosp    TRUE
+18 Year distribution matches primary                         hosp    TRUE
+19 State distribution matches primary                        hosp    TRUE
+20 Age-group distribution matches primary                    hosp    TRUE
+21 Mean exact age matches primary                            hosp    TRUE
+22 Eight profiles present, none missing                      hosp    TRUE
+23 Non-core raw codes limited to yes/no/unknown/NA           hosp    TRUE
+24 Non-core factor = raw value where recorded, NA otherwise  hosp    TRUE
+25 Profile N match primary profile_event_support.csv         death   TRUE
+26 Profile events match primary profile_event_support.csv    death   TRUE
+27 Rows match primary model frame (N)                        death   TRUE
+28 Outcome identical to primary model frame, row by row      death   TRUE
+29 Core profile identical to primary model frame, row by row death   TRUE
+30 Exact age identical to primary model frame, row by row    death   TRUE
+31 Sex identical to primary model frame, row by row          death   TRUE
+32 Year identical to primary model frame, row by row         death   TRUE
+33 State identical to primary model frame, row by row        death   TRUE
+34 Sex distribution matches primary                          death   TRUE
+35 Year distribution matches primary                         death   TRUE
+36 State distribution matches primary                        death   TRUE
+37 Age-group distribution matches primary                    death   TRUE
+38 Mean exact age matches primary                            death   TRUE
+39 Eight profiles present, none missing                      death   TRUE
+40 Non-core raw codes limited to yes/no/unknown/NA           death   TRUE
+41 Non-core factor = raw value where recorded, NA otherwise  death   TRUE
+[66 11:11:46] reconciliation: 41 / 41 checks passed
+    cohort n_total n_all_four_recorded pct_all_four_recorded n_any_unknown
+1  context 1074994             1074791              99.98112           195
+2 eligible 1074796             1074782              99.99870            14
+3     hosp  776072              776058              99.99820            14
+4    death  983947              983934              99.99868            13
+  n_any_missing
+1             8
+2             0
+3             0
+4             0
+                             core3_recorded       n n_all_four_noncore_recorded
+1 At least one of DM, HTN, CKD not recorded     198                           9
+2     DM, HTN and CKD all recorded (yes/no) 1074796                     1074782
+  n_no_noncore_recorded pct_all_four_noncore_recorded pct_no_noncore_recorded
+1                   179                      4.545455                90.40404
+2                     0                     99.998697                 0.00000
+      condition                       group n_known prevalence_known_pct
+1   any_of_four     CKD-containing profiles    4412               35.109
+2   any_of_four DM/HTN profiles without CKD  123184                3.810
+3   any_of_four                        None  856338                1.157
+4    autoimmune     CKD-containing profiles    4412               24.139
+5    autoimmune DM/HTN profiles without CKD  123187                1.222
+6    autoimmune                        None  856338                0.400
+7   hematologic     CKD-containing profiles    4412               25.249
+8   hematologic DM/HTN profiles without CKD  123192                0.971
+9   hematologic                        None  856342                0.245
+10  hepatopathy     CKD-containing profiles    4412               26.564
+11  hepatopathy DM/HTN profiles without CKD  123192                1.091
+12  hepatopathy                        None  856342                0.253
+13 peptic_ulcer     CKD-containing profiles    4412               25.793
+14 peptic_ulcer DM/HTN profiles without CKD  123192                0.997
+15 peptic_ulcer                        None  856342                0.324
+   ratio_vs_none
+1          30.33
+2           3.29
+3           1.00
+4          60.32
+5           3.05
+6           1.00
+7         103.06
+8           3.96
+9           1.00
+10        104.88
+11          4.31
+12          1.00
+13         79.57
+14          3.07
+15          1.00
+     cohort             stratifier n_strata min_pct_all_four max_pct_all_four
+1   context              Age group        5            99.97            99.99
+2   context          Calendar year        9            99.95           100.00
+3   context Hospitalisation status        3            99.97           100.00
+4   context       Mortality status        3            99.98           100.00
+5   context     State of residence       27            99.32           100.00
+6     death              Age group        5           100.00           100.00
+7     death          Calendar year        9           100.00           100.00
+8     death       Mortality status        2           100.00           100.00
+9     death     State of residence       27            99.95           100.00
+10 eligible              Age group        5           100.00           100.00
+11 eligible          Calendar year        9           100.00           100.00
+12 eligible Hospitalisation status        3           100.00           100.00
+13 eligible       Mortality status        3           100.00           100.00
+14 eligible     State of residence       27            99.95           100.00
+15     hosp              Age group        5            99.99           100.00
+16     hosp          Calendar year        9           100.00           100.00
+17     hosp Hospitalisation status        2           100.00           100.00
+18     hosp     State of residence       27            99.95           100.00
+   outcome core_profile n_original events_original n_complete_case
+1     hosp         None     668110           20134          668106
+2     hosp           DM      12791             598           12789
+3     hosp          HTN      67094            2756           67090
+4     hosp          CKD       1379             124            1379
+5     hosp       DM+HTN      24338            1447           24334
+6     hosp       DM+CKD        262              27             262
+7     hosp      HTN+CKD        828             131             828
+8     hosp   DM+HTN+CKD       1270             146            1270
+9    death         None     856342             522          856338
+10   death           DM      15302              53           15300
+11   death          HTN      79512             228           79508
+12   death          CKD       1640              12            1640
+13   death       DM+HTN      28379             181           28376
+14   death       DM+CKD        313               4             313
+15   death      HTN+CKD        924              22             924
+16   death   DM+HTN+CKD       1535              28            1535
+17   death All profiles     983947            1050          983934
+18    hosp All profiles     776072           25363          776058
+   events_complete_case pct_retained fewer_than_10_events_cc
+1                 20134     99.99940                   FALSE
+2                   598     99.98436                   FALSE
+3                  2756     99.99404                   FALSE
+4                   124    100.00000                   FALSE
+5                  1446     99.98356                   FALSE
+6                    27    100.00000                   FALSE
+7                   131    100.00000                   FALSE
+8                   146    100.00000                   FALSE
+9                   522     99.99953                   FALSE
+10                   53     99.98693                   FALSE
+11                  228     99.99497                   FALSE
+12                   12    100.00000                   FALSE
+13                  181     99.98943                   FALSE
+14                    4    100.00000                    TRUE
+15                   22    100.00000                   FALSE
+16                   28    100.00000                   FALSE
+17                 1050     99.99868                      NA
+18                25362     99.99820                      NA
+   outcome    condition        condition_label crude_risk_pct status      n
+1     hosp  hepatopathy            Hepatopathy          3.245     no 772170
+2     hosp  hepatopathy            Hepatopathy          7.870    yes   3888
+3     hosp  hematologic Haematological disease          3.248     no 772442
+4     hosp  hematologic Haematological disease          7.577    yes   3616
+5     hosp peptic_ulcer   Peptic ulcer disease          3.260     no 771850
+6     hosp peptic_ulcer   Peptic ulcer disease          4.658    yes   4208
+7     hosp   autoimmune     Autoimmune disease          3.241     no 770971
+8     hosp   autoimmune     Autoimmune disease          7.391    yes   5087
+9    death  hepatopathy            Hepatopathy          0.104     no 979249
+10   death  hepatopathy            Hepatopathy          0.683    yes   4685
+11   death  hematologic Haematological disease          0.106     no 979526
+12   death  hematologic Haematological disease          0.318    yes   4408
+13   death peptic_ulcer   Peptic ulcer disease          0.107     no 978792
+14   death peptic_ulcer   Peptic ulcer disease          0.117    yes   5142
+15   death   autoimmune     Autoimmune disease          0.105     no 977937
+16   death   autoimmune     Autoimmune disease          0.450    yes   5997
+   events crude_rr_yes_vs_no
+1   25056               2.43
+2     306               2.43
+3   25088               2.33
+4     274               2.33
+5   25166               1.43
+6     196               1.43
+7   24986               2.28
+8     376               2.28
+9    1018               6.57
+10     32               6.57
+11   1036               3.00
+12     14               3.00
+13   1044               1.09
+14      6               1.09
+15   1023               4.30
+16     27               4.30
+# Complete-case sample: data-derived assessment (generated by script 66)
+
+- Core-3 eligible cohort: 1,074,796 patients; 1,074,782 (99.9987%) had all four non-core conditions recorded as yes or no; 14 had at least one 'unknown' and 0 had at least one blank value.
+- Hospitalisation: 776,058 of 776,072 patients retained (99.9982%), with 25,362 of 25,363 hospitalisations (14 excluded patients, 1 with an event).
+- Mortality: 983,934 of 983,947 patients retained (99.9987%), with 1,050 of 1,050 deaths (13 excluded patients, 0 with an event).
+- Lowest profile-specific retention: death DM 99.987%; hosp DM+HTN 99.984%.
+- Profiles with fewer than 10 events in the complete-case sample (descriptive flag, not a validity threshold): death DM+CKD (4 events).
+- Largest absolute difference between retained and excluded patients in any age-group, sex, year, state or profile share: death 97.2; hosp 96.5 percentage points (these differences are computed on very few excluded patients and are unstable).
+- Context: among confirmed 2017+ cases with valid age/sex, 99.999% of those with DM, HTN and CKD all recorded also had all four non-core fields recorded, versus 4.55% of those with at least one core field unrecorded; non-core recording is therefore effectively a property of the whole comorbidity block, and the core-3 eligibility rule already selects patients whose block was completed.
+
+Assessment: complete-case restriction removes a negligible number of patients and outcome events and cannot materially select the analytic population. The complete-case comparison is therefore informative for the adjustment question, and the selection effect (primary vs Model A) is expected to be negligible by construction. Recording completeness does not, however, establish recording accuracy: a 'no' may include unrecognised or unreported conditions, which this analysis cannot address.
+   outcome core_profile n_profile n_all_four_yes events_all_four_yes
+1     hosp         None    668106              2                   0
+2     hosp           DM     12789              2                   0
+3     hosp          HTN     67090              0                   0
+4     hosp          CKD      1379             24                   2
+5     hosp       DM+HTN     24334              4                   0
+6     hosp       DM+CKD       262             23                   0
+7     hosp      HTN+CKD       828             18                   0
+8     hosp   DM+HTN+CKD      1270            621                  21
+9    death         None    856338              1                   0
+10   death           DM     15300              2                   0
+11   death          HTN     79508              0                   0
+12   death          CKD      1640             36                   0
+13   death       DM+HTN     28376              8                   0
+14   death       DM+CKD       313             25                   0
+15   death      HTN+CKD       924             25                   0
+16   death   DM+HTN+CKD      1535            796                   0
+   median_age_all_four_yes median_age_rest crude_risk_all_four_yes_pct
+1                     32.0              36                        0.00
+2                     41.5              54                        0.00
+3                       NA              58                          NA
+4                     55.5              44                        8.33
+5                     42.5              63                        0.00
+6                     58.0              58                        0.00
+7                     53.0              61                        0.00
+8                     36.0              65                        3.38
+9                     30.0              36                        0.00
+10                    41.5              54                        0.00
+11                      NA              57                          NA
+12                    54.5              43                        0.00
+13                    42.0              63                        0.00
+14                    58.0              57                        0.00
+15                    50.0              60                        0.00
+16                    37.0              65                        0.00
+   crude_risk_rest_pct
+1                3.014
+2                4.677
+3                4.108
+4                9.004
+5                5.943
+6               11.297
+7               16.173
+8               19.260
+9                0.061
+10               0.346
+11               0.287
+12               0.748
+13               0.638
+14               1.389
+15               2.447
+16               3.789
+
+## All-'yes' recording pattern (section D)
+
+- Hospitalisation: 621 of 1,270 DM+HTN+CKD patients (48.9%) have all seven comorbidity fields recorded as 'yes' (median age 36 vs 65 years in the rest of the profile; 12.1% vs 1.5% aged <15); crude hospitalisation risk 3.38% (21 events) vs 19.26% in the rest of the profile.
+- Mortality: 796 of 1,535 DM+HTN+CKD patients (51.9%) have all seven comorbidity fields recorded as 'yes' (median age 37 vs 65 years in the rest of the profile; 10.9% vs 1.4% aged <15); crude death risk 0.00% (0 events) vs 3.79% in the rest of the profile.
+- Across all profiles, 694 records (hospitalisation cohort) and 893 records (mortality cohort) have all four non-core conditions recorded as 'yes'; under independence of the four fields fewer than 1 such record would be expected.
+- Interpretation: the pattern is consistent with a form-completion artefact (all comorbidity boxes marked 'yes') rather than genuine seven-fold multimorbidity. It inflates the recorded prevalence of the non-core conditions in CKD-containing profiles, dilutes the observed DM+HTN+CKD event risk, and means that adjustment for the four fields partly adjusts for this recording pattern. Script 67 therefore adds an exploratory, separately labelled refit excluding these records.
+[66 11:11:57] done

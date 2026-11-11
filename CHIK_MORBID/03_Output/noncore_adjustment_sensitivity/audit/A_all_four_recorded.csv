@@ -1,0 +1,5 @@
+cohort,cohort_label,n_total,n_all_four_recorded,pct_all_four_recorded,n_any_unknown,n_any_missing,n_not_complete,pct_not_complete,n_events,n_events_not_complete
+context,"Confirmed 2017-2025, valid age/sex (before DM/HTN/CKD requirement; context only)",1074994,1074791,99.98111617367167,195,8,203,0.018883826328332996,NA,NA
+eligible,Core-3 eligible cohort,1074796,1074782,99.9986974272327,14,0,14,0.0013025727672972358,NA,NA
+hosp,Hospitalisation cohort,776072,776058,99.99819604366606,14,0,14,0.0018039563339483965,25363,1
+death,Mortality cohort,983947,983934,99.99867879062592,13,0,13,0.0013212093740821405,1050,0

@@ -1,0 +1,17 @@
+outcome,condition,condition_label,crude_risk_pct,status,n,events,crude_rr_yes_vs_no
+hosp,hepatopathy,Hepatopathy,3.2448813085201444,no,772170,25056,2.425472497161913
+hosp,hepatopathy,Hepatopathy,7.87037037037037,yes,3888,306,2.425472497161913
+hosp,hematologic,Haematological disease,3.247881394331225,no,772442,25088,2.3330388977701144
+hosp,hematologic,Haematological disease,7.577433628318584,yes,3616,274,2.3330388977701144
+hosp,peptic_ulcer,Peptic ulcer disease,3.2604780721642808,no,771850,25166,1.4285618776495175
+hosp,peptic_ulcer,Peptic ulcer disease,4.657794676806084,yes,4208,196,1.4285618776495175
+hosp,autoimmune,Autoimmune disease,3.240848229051417,no,770971,24986,2.280696069295562
+hosp,autoimmune,Autoimmune disease,7.39138981718105,yes,5087,376,2.280696069295562
+death,hepatopathy,Hepatopathy,0.10395721619322562,no,979249,1018,6.570308198426194
+death,hepatopathy,Hepatopathy,0.6830309498399146,yes,4685,32,6.570308198426194
+death,hematologic,Haematological disease,0.10576544165239106,no,979526,1036,3.0029123951537744
+death,hematologic,Haematological disease,0.3176043557168784,yes,4408,14,3.0029123951537744
+death,peptic_ulcer,Peptic ulcer disease,0.10666208959615527,no,978792,1044,1.0939792647433575
+death,peptic_ulcer,Peptic ulcer disease,0.11668611435239207,yes,5142,6,1.0939792647433575
+death,autoimmune,Autoimmune disease,0.1046079655437927,no,977937,1023,4.303927623635865
+death,autoimmune,Autoimmune disease,0.4502251125562781,yes,5997,27,4.303927623635865

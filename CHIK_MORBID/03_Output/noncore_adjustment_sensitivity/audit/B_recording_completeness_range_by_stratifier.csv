@@ -1,0 +1,19 @@
+cohort,stratifier,n_strata,min_pct_all_four,max_pct_all_four
+context,Age group,5,99.97367728349566,99.99078595779969
+context,Calendar year,9,99.94998641872577,100
+context,Hospitalisation status,3,99.97416426731726,99.99732201438079
+context,Mortality status,3,99.98036790345485,100
+context,State of residence,27,99.32344796158026,100
+death,Age group,5,99.99550248487711,100
+death,Calendar year,9,99.99588701163975,100
+death,Mortality status,2,99.99867737921674,100
+death,State of residence,27,99.9523495344916,100
+eligible,Age group,5,99.99590334628331,100
+eligible,Calendar year,9,99.99611776124232,100
+eligible,Hospitalisation status,3,99.99605724874817,100
+eligible,Mortality status,3,99.99867737921674,100
+eligible,State of residence,27,99.95059811567099,100
+hosp,Age group,5,99.99437786377564,100
+hosp,Calendar year,9,99.99504808856219,100
+hosp,Hospitalisation status,2,99.99605724874817,99.9982683036969
+hosp,State of residence,27,99.94867470762914,100

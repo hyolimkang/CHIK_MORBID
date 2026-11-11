@@ -1,0 +1,5 @@
+check,n_compared,max_abs_difference,expected_n,pass
+Figure S2 RR and CI = Table S2 (Models A and B),32,0,32,TRUE
+Figure S3 % change = Table S2 % change,14,0,14,TRUE
+Figure S4 RD and CI = Table S3 (Models A and B),24,0,24,TRUE
+Figure S5 RR = Table S5 restricted refit,42,0,42,TRUE

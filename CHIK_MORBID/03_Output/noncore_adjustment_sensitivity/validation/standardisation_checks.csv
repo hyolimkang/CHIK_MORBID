@@ -1,0 +1,3 @@
+outcome,same_target_digest_A_B,target_digest,n_target_A,n_target_B,n_complete_case,n_target_combinations,max_abs_diff_A_point_vs_pm_standardise,max_abs_diff_A_draws_vs_pm_standardise,max_rel_diff_weighted_vs_individual_A,max_rel_diff_weighted_vs_individual_B,all_draw_risks_in_0_1,any_nonfinite,min_cell_probability,max_cell_probability,none_rr_equals_1_all_draws
+hosp,TRUE,90a39af2a941c0ffb233bda9a8a98660,776058,776058,776058,39512,0,2.3592239273284576e-15,1.1102230246251565e-16,3.3306690738754696e-16,TRUE,FALSE,0.0044737250918421324,0.8850257398624903,TRUE
+death,TRUE,ba5ce3633e890fef72838205d19b4bdb,983934,983934,983934,41969,0,2.0816681711721685e-16,2.220446049250313e-16,2.220446049250313e-16,TRUE,FALSE,1.988998339506855e-6,0.7552214814711299,TRUE
