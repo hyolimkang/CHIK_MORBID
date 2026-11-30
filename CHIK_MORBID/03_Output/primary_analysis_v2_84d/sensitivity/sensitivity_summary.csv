@@ -1,0 +1,13 @@
+model_id,outcome,target,age_scale,comparator,max_abs_rr_change_pct,profile_max_rr_change,max_abs_rr_change_pct_excl_sparse,n_profiles_rr_excludes_1
+H_H2_age1plus,hosp,hosp_age1plus,age,PRIMARY_on_hosp_age1plus,10.584581952903637,DM+CKD,10.584581952903637,7
+H_H2_excl1day,hosp,hosp_excl1day,age,PRIMARY_on_hosp_excl1day,2.6786325938447764,DM+CKD,2.6786325938447764,7
+H_H2_log,hosp,hosp_full,log(1 + age),PRIMARY_hospitalisation_H2,3.486290641460843,DM+HTN,3.486290641460843,7
+M_84d_lin,death84,d84_full,age,PRIMARY_mortality_H0_84d,2.62296193086049,DM+CKD,1.8390237628391537,7
+M_84d_log_age1plus,death84,d84_age1plus,log(1 + age),PRIMARY_on_d84_age1plus,6.898228572533438,CKD,6.898228572533438,7
+M_84d_log_excl1day,death84,d84_excl1day,log(1 + age),PRIMARY_on_d84_excl1day,2.0132964164037537,HTN+CKD,2.0132964164037537,7
+M_84d_log_fs_global,death84,d84_full,log(1 + age),PRIMARY_mortality_H0_84d,17.41878988894703,DM+HTN,17.41878988894703,7
+M_84d_log_fs_original,death84,d84_full,log(1 + age),PRIMARY_mortality_H0_84d,41.999951293203885,DM+CKD,35.82545786625755,7
+M_84d_log_k20,death84,d84_full,log(1 + age),PRIMARY_mortality_H0_84d,0.557615807202283,CKD,0.557615807202283,7
+M_unr_lin,death_unrestricted,unr_full,age,PRIMARY_mortality_H0_84d,3.460281702000334,HTN+CKD,3.460281702000334,7
+M_unr_log,death_unrestricted,unr_full,log(1 + age),PRIMARY_mortality_H0_84d,2.946364956808245,HTN+CKD,2.946364956808245,7
+M_unr_log_identical,death_unrestricted,unr_identical,log(1 + age),PRIMARY_mortality_H0_84d,2.9334449640724847,HTN+CKD,2.9334449640724847,7

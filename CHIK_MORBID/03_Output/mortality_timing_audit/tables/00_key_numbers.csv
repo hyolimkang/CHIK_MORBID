@@ -1,0 +1,38 @@
+quantity,value
+Eligible core-3 population,1074796
+Primary mortality cohort N,983947
+Recorded chikungunya-attributed deaths,1050
+Chik deaths with valid onset and death dates,1049
+Chik deaths with missing onset date,0
+Chik deaths with missing death date,0
+Chik deaths recorded before onset (invalid),1
+Chik deaths on day 0,22
+Median days onset-to-death (chik),12
+Q1 days,6
+Q3 days,25
+Mean days,19.32983794089606
+SD days,21.254408525021915
+P90 days,44
+P95 days,59
+P99 days,102.19999999999982
+Min days (valid),0
+Max days (valid),223
+Chik deaths >84 days,16
+Chik deaths >168 days,2
+% >84 of valid,1.5252621544327931
+% >84 of all recorded,1.5238095238095237
+% >168 of valid,0.19065776930409914
+% >168 of all recorded,0.19047619047619047
+% within 84 lower bound,98.38095238095238
+% within 84 upper bound,98.47619047619048
+Other-cause deaths,359
+Other-cause deaths valid,359
+Other-cause median days,15
+Other-cause >84 days,16
+Deaths under investigation,142
+D2_84d events,1033
+D3_168d events,1047
+D2_84d analysed N,983949
+D3_168d analysed N,980851
+D2s strict analysed N,146762
+D3s strict analysed N,41402

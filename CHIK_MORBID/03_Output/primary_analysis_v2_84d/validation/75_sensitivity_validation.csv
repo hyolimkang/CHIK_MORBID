@@ -1,0 +1,11 @@
+script,section,check,expected,observed,pass
+75,0 cohorts,Identical cohort: unrestricted endpoint on the 84-day cohort rows,"983946,1049","983946,1049",TRUE
+75,0 cohorts,Identical cohort rows = 84-day cohort rows,TRUE,TRUE,TRUE
+75,0 cohorts,Records coded exactly 1 day (eligible / hosp / 84-day),"2645,1809","2645,1809",TRUE
+75,1 comparators,Original H0 draws: names match reconstructed model; no sign flips,TRUE,TRUE,TRUE
+75,2 fits,Cached fit matches its target data: M_84d_lin,TRUE,TRUE,TRUE
+75,2 fits,Cached fit matches its target data: H_H2_log,TRUE,TRUE,TRUE
+75,2 fits,Cached fit matches its target data: H_H2_excl1day,TRUE,TRUE,TRUE
+75,3 identities,"Overall = weighted age-specific for every sensitivity model (point and every draw, < 1e-12)",TRUE,TRUE,TRUE
+75,3 identities,"All sensitivity probabilities in (0, 1) and targets complete",TRUE,TRUE,TRUE
+75,3 identities,"Original H0 (unrestricted, age) on scheme B reproduces canonical overall CIs (rel. < 1e-9)",TRUE,TRUE,TRUE

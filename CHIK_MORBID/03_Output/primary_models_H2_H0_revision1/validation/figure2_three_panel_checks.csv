@@ -1,0 +1,23 @@
+check,expected,observed,pass
+Hospitalisation cells read (6 age groups x 8 profiles),48,48,TRUE
+Death cells read (6 age groups x 8 profiles),48,48,TRUE
+Age groups are the revised scheme,<1|1-14|15-39|40-59|60-74|75+,<1|1-14|15-39|40-59|60-74|75+,TRUE
+Display flag reproduces the retained rule (None always; >=10 events and >=10 non-events),"TRUE,TRUE","TRUE,TRUE",TRUE
+"Weighted age-specific risks reproduce canonical overall risks (H2, rel. diff < 1e-6)",TRUE,TRUE,TRUE
+"Weighted age-specific risks reproduce canonical overall risks (H0, rel. diff < 1e-6)",TRUE,TRUE,TRUE
+Shape x fill combination unique for every profile,8,8,TRUE
+"Points drawn = displayed cells (A, B, C)",22 18 17,22 18 17,TRUE
+Drawn y values equal input estimates (rel. diff < 1e-12),TRUE,TRUE,TRUE
+None estimates and CIs identical in Panels A and B,TRUE,TRUE,TRUE
+"None shown in every age group in A, B and C","6,6,6","6,6,6",TRUE
+Panels A and B share identical y-axis range and breaks,TRUE,TRUE,TRUE
+Panels A and B share identical x-axis,TRUE,TRUE,TRUE
+Every drawn point matched to one profile,0,0,TRUE
+Each drawn profile has one colour/shape/fill across all panels,7,7,TRUE
+Drawn encodings equal the fixed profile palette/shapes,TRUE,TRUE,TRUE
+"Lines join adjacent displayed age groups only (A, B, C)","TRUE,TRUE,TRUE","TRUE,TRUE,TRUE",TRUE
+All 95% CIs inside axis limits (no clipping),TRUE,TRUE,TRUE
+PNG is 600 dpi at 183 mm (width px within 1 of 183/25.4*600),TRUE,TRUE,TRUE
+PDF written,TRUE,TRUE,TRUE
+Validated Figure 2 (two-panel) left unchanged on disk,TRUE,TRUE,TRUE
+Displayed + hidden cells = 96,96,96,TRUE

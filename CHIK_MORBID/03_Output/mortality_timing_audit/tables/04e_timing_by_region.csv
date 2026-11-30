@@ -1,0 +1,7 @@
+region,n_mortality_cohort,n_chik_deaths,n_valid_timing,n_missing_or_invalid_timing,median_days,q1_days,q3_days,n_within_84,n_85_168,n_after_168,n_after_84,pct_after_84_of_valid,pct_after_84_of_valid_lo95,pct_after_84_of_valid_hi95,pct_within_84_of_all_recorded,sparse_flag
+North,38670,14,14,0,6.5,4.25,14.75,14,0,0,0,0,0,21.53108027376357,100,Few late deaths (<5): proportions imprecise
+Northeast,385752,455,455,0,11,6,29,446,9,0,9,1.978021978021978,1.0440646819148869,3.716067254904998,98.02197802197803,
+Southeast,440473,393,392,1,13,7,24,386,5,1,6,1.530612244897959,0.7033320838979973,3.298638520163941,98.21882951653944,
+South,9982,20,20,0,16.5,9.75,32.25,20,0,0,0,0,0,16.112515805281927,100,Few late deaths (<5): proportions imprecise
+Centre-West,109070,168,168,0,11,6,20.25,167,0,1,1,0.5952380952380952,0.10515153096501174,3.294178794081473,99.4047619047619,Few late deaths (<5): proportions imprecise
+Unknown,0,0,0,0,,,,0,0,0,0,,,,,No deaths

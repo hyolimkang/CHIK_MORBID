@@ -1,0 +1,8 @@
+outcome_class,n,in_primary_mortality_cohort,onset_date_missing,death_date_present,death_date_missing,notification_date_missing,investigation_date_missing,closure_date_missing,entry_date_missing,death_before_onset,death_on_day0,interval_gt84,interval_gt168,interval_gt365,death_before_notification,death_before_investigation,closure_before_death,first_entry_before_death,death_after_file_snapshot,notification_before_onset,investigation_before_notification,closure_before_onset
+Cured (1),982538,982538,0,0,982538,0,0,2940,355763,0,0,0,0,0,0,0,0,0,0,0,4511,6
+Chikungunya-attributed death (2),1050,1050,0,1050,0,0,0,1,436,1,22,16,2,0,292,331,4,116,0,0,1,0
+Other-cause death (3),359,359,0,359,0,0,0,9,108,0,4,16,3,0,94,105,10,70,0,0,0,0
+Death under investigation (4),142,0,0,142,0,0,0,57,48,0,2,3,0,0,51,55,2,11,0,0,0,0
+Unknown outcome (9),44594,0,0,0,44594,0,0,3287,23125,0,0,0,0,0,0,0,0,0,0,0,127,0
+Blank or unmapped outcome,46113,0,0,0,46113,0,0,10705,19034,0,0,0,0,0,0,0,0,0,0,0,29,0
+All eligible cases,1074796,983947,0,1551,1073245,0,0,16999,398514,1,28,35,5,0,437,491,16,197,0,0,4668,6

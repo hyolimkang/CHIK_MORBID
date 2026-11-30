@@ -1,0 +1,6 @@
+death_class,n,first_entry_date_available,first_entry_before_death,pct_first_entry_before_death_of_available,median_days_first_entry_to_death,closure_date_available,closure_before_death,median_days_death_to_closure,death_after_file_snapshot,death_in_year_after_onset_year
+Chikungunya-attributed death (EVOLUCAO 2),1050,614,116,18.892508143322477,9.5,1049,4,33,0,17
+Other-cause death (EVOLUCAO 3),359,251,70,27.888446215139442,13,350,10,23.5,0,10
+Death under investigation (EVOLUCAO 4),142,94,11,11.702127659574469,6,85,2,12,0,4
+All recorded deaths (EVOLUCAO 2-4),1551,959,197,20.5422314911366,10,1484,16,30,0,31
+Chikungunya-attributed deaths >84 days,16,4,2,50,146,16,0,28,0,1

@@ -1,0 +1,367 @@
+definition,core_profile,category,n,outcome_status
+D1_unrestricted,CKD,Event: chikungunya-attributed death,12,Event
+D1_unrestricted,CKD,Non-event: cured,1627,Non-event
+D1_unrestricted,CKD,Non-event: other-cause death (competing event),1,Non-event
+D1_unrestricted,CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D1_unrestricted,CKD,Unresolved: outcome blank or unmapped,103,Unresolved (excluded)
+D1_unrestricted,CKD,Unresolved: outcome unknown (EVOLUCAO 9),81,Unresolved (excluded)
+D1_unrestricted,DM,Event: chikungunya-attributed death,53,Event
+D1_unrestricted,DM,Non-event: cured,15234,Non-event
+D1_unrestricted,DM,Non-event: other-cause death (competing event),15,Non-event
+D1_unrestricted,DM,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D1_unrestricted,DM,Unresolved: outcome blank or unmapped,685,Unresolved (excluded)
+D1_unrestricted,DM,Unresolved: outcome unknown (EVOLUCAO 9),699,Unresolved (excluded)
+D1_unrestricted,DM+CKD,Event: chikungunya-attributed death,4,Event
+D1_unrestricted,DM+CKD,Non-event: cured,307,Non-event
+D1_unrestricted,DM+CKD,Non-event: other-cause death (competing event),2,Non-event
+D1_unrestricted,DM+CKD,Unresolved: death under investigation (EVOLUCAO 4),1,Unresolved (excluded)
+D1_unrestricted,DM+CKD,Unresolved: outcome blank or unmapped,10,Unresolved (excluded)
+D1_unrestricted,DM+CKD,Unresolved: outcome unknown (EVOLUCAO 9),16,Unresolved (excluded)
+D1_unrestricted,DM+HTN,Event: chikungunya-attributed death,181,Event
+D1_unrestricted,DM+HTN,Non-event: cured,28156,Non-event
+D1_unrestricted,DM+HTN,Non-event: other-cause death (competing event),42,Non-event
+D1_unrestricted,DM+HTN,Unresolved: death under investigation (EVOLUCAO 4),18,Unresolved (excluded)
+D1_unrestricted,DM+HTN,Unresolved: outcome blank or unmapped,1254,Unresolved (excluded)
+D1_unrestricted,DM+HTN,Unresolved: outcome unknown (EVOLUCAO 9),1395,Unresolved (excluded)
+D1_unrestricted,DM+HTN+CKD,Event: chikungunya-attributed death,28,Event
+D1_unrestricted,DM+HTN+CKD,Non-event: cured,1501,Non-event
+D1_unrestricted,DM+HTN+CKD,Non-event: other-cause death (competing event),6,Non-event
+D1_unrestricted,DM+HTN+CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D1_unrestricted,DM+HTN+CKD,Unresolved: outcome blank or unmapped,86,Unresolved (excluded)
+D1_unrestricted,DM+HTN+CKD,Unresolved: outcome unknown (EVOLUCAO 9),70,Unresolved (excluded)
+D1_unrestricted,HTN,Event: chikungunya-attributed death,228,Event
+D1_unrestricted,HTN,Non-event: cured,79215,Non-event
+D1_unrestricted,HTN,Non-event: other-cause death (competing event),69,Non-event
+D1_unrestricted,HTN,Unresolved: death under investigation (EVOLUCAO 4),21,Unresolved (excluded)
+D1_unrestricted,HTN,Unresolved: outcome blank or unmapped,3903,Unresolved (excluded)
+D1_unrestricted,HTN,Unresolved: outcome unknown (EVOLUCAO 9),3689,Unresolved (excluded)
+D1_unrestricted,HTN+CKD,Event: chikungunya-attributed death,22,Event
+D1_unrestricted,HTN+CKD,Non-event: cured,896,Non-event
+D1_unrestricted,HTN+CKD,Non-event: other-cause death (competing event),6,Non-event
+D1_unrestricted,HTN+CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D1_unrestricted,HTN+CKD,Unresolved: outcome blank or unmapped,57,Unresolved (excluded)
+D1_unrestricted,HTN+CKD,Unresolved: outcome unknown (EVOLUCAO 9),57,Unresolved (excluded)
+D1_unrestricted,None,Event: chikungunya-attributed death,522,Event
+D1_unrestricted,None,Non-event: cured,855602,Non-event
+D1_unrestricted,None,Non-event: other-cause death (competing event),218,Non-event
+D1_unrestricted,None,Unresolved: death under investigation (EVOLUCAO 4),94,Unresolved (excluded)
+D1_unrestricted,None,Unresolved: outcome blank or unmapped,40015,Unresolved (excluded)
+D1_unrestricted,None,Unresolved: outcome unknown (EVOLUCAO 9),38587,Unresolved (excluded)
+D1_unrestricted,All profiles,Event: chikungunya-attributed death,1050,Event
+D1_unrestricted,All profiles,Non-event: cured,982538,Non-event
+D1_unrestricted,All profiles,Non-event: other-cause death (competing event),359,Non-event
+D1_unrestricted,All profiles,Unresolved: death under investigation (EVOLUCAO 4),142,Unresolved (excluded)
+D1_unrestricted,All profiles,Unresolved: outcome blank or unmapped,46113,Unresolved (excluded)
+D1_unrestricted,All profiles,Unresolved: outcome unknown (EVOLUCAO 9),44594,Unresolved (excluded)
+D2_84d,CKD,Event: chikungunya-attributed death within horizon,12,Event
+D2_84d,CKD,Non-event: cured,1627,Non-event
+D2_84d,CKD,Non-event: other-cause death within horizon (competing event),1,Non-event
+D2_84d,CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D2_84d,CKD,Unresolved: outcome blank or unmapped,103,Unresolved (excluded)
+D2_84d,CKD,Unresolved: outcome unknown (EVOLUCAO 9),81,Unresolved (excluded)
+D2_84d,DM,Event: chikungunya-attributed death within horizon,52,Event
+D2_84d,DM,Non-event by horizon: chikungunya-attributed death after horizon,1,Non-event
+D2_84d,DM,Non-event by horizon: other-cause death after horizon,1,Non-event
+D2_84d,DM,Non-event: cured,15234,Non-event
+D2_84d,DM,Non-event: other-cause death within horizon (competing event),14,Non-event
+D2_84d,DM,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D2_84d,DM,Unresolved: outcome blank or unmapped,685,Unresolved (excluded)
+D2_84d,DM,Unresolved: outcome unknown (EVOLUCAO 9),699,Unresolved (excluded)
+D2_84d,DM+CKD,Event: chikungunya-attributed death within horizon,4,Event
+D2_84d,DM+CKD,Non-event: cured,307,Non-event
+D2_84d,DM+CKD,Non-event: other-cause death within horizon (competing event),2,Non-event
+D2_84d,DM+CKD,Unresolved: death under investigation (EVOLUCAO 4),1,Unresolved (excluded)
+D2_84d,DM+CKD,Unresolved: outcome blank or unmapped,10,Unresolved (excluded)
+D2_84d,DM+CKD,Unresolved: outcome unknown (EVOLUCAO 9),16,Unresolved (excluded)
+D2_84d,DM+HTN,Event: chikungunya-attributed death within horizon,178,Event
+D2_84d,DM+HTN,Non-event by horizon: chikungunya-attributed death after horizon,3,Non-event
+D2_84d,DM+HTN,Non-event by horizon: other-cause death after horizon,2,Non-event
+D2_84d,DM+HTN,Non-event: cured,28156,Non-event
+D2_84d,DM+HTN,Non-event: other-cause death within horizon (competing event),40,Non-event
+D2_84d,DM+HTN,Unresolved: death under investigation (EVOLUCAO 4),18,Unresolved (excluded)
+D2_84d,DM+HTN,Unresolved: outcome blank or unmapped,1254,Unresolved (excluded)
+D2_84d,DM+HTN,Unresolved: outcome unknown (EVOLUCAO 9),1395,Unresolved (excluded)
+D2_84d,DM+HTN+CKD,Event: chikungunya-attributed death within horizon,27,Event
+D2_84d,DM+HTN+CKD,Non-event by horizon: chikungunya-attributed death after horizon,1,Non-event
+D2_84d,DM+HTN+CKD,Non-event: cured,1501,Non-event
+D2_84d,DM+HTN+CKD,Non-event: other-cause death within horizon (competing event),6,Non-event
+D2_84d,DM+HTN+CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D2_84d,DM+HTN+CKD,Unresolved: outcome blank or unmapped,86,Unresolved (excluded)
+D2_84d,DM+HTN+CKD,Unresolved: outcome unknown (EVOLUCAO 9),70,Unresolved (excluded)
+D2_84d,HTN,Event: chikungunya-attributed death within horizon,227,Event
+D2_84d,HTN,Non-event by horizon: other-cause death after horizon,3,Non-event
+D2_84d,HTN,Non-event: cured,79215,Non-event
+D2_84d,HTN,Non-event: other-cause death within horizon (competing event),66,Non-event
+D2_84d,HTN,"Unresolved: chikungunya-attributed death, missing or invalid timing",1,Unresolved (excluded)
+D2_84d,HTN,Unresolved: death under investigation (EVOLUCAO 4),21,Unresolved (excluded)
+D2_84d,HTN,Unresolved: outcome blank or unmapped,3903,Unresolved (excluded)
+D2_84d,HTN,Unresolved: outcome unknown (EVOLUCAO 9),3689,Unresolved (excluded)
+D2_84d,HTN+CKD,Event: chikungunya-attributed death within horizon,22,Event
+D2_84d,HTN+CKD,Non-event: cured,896,Non-event
+D2_84d,HTN+CKD,Non-event: other-cause death within horizon (competing event),6,Non-event
+D2_84d,HTN+CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D2_84d,HTN+CKD,Unresolved: outcome blank or unmapped,57,Unresolved (excluded)
+D2_84d,HTN+CKD,Unresolved: outcome unknown (EVOLUCAO 9),57,Unresolved (excluded)
+D2_84d,None,Event: chikungunya-attributed death within horizon,511,Event
+D2_84d,None,Non-event by horizon: chikungunya-attributed death after horizon,11,Non-event
+D2_84d,None,"Non-event by horizon: death after horizon, attribution pending",3,Non-event
+D2_84d,None,Non-event by horizon: other-cause death after horizon,10,Non-event
+D2_84d,None,Non-event: cured,855602,Non-event
+D2_84d,None,Non-event: other-cause death within horizon (competing event),208,Non-event
+D2_84d,None,Unresolved: death under investigation (EVOLUCAO 4),91,Unresolved (excluded)
+D2_84d,None,Unresolved: outcome blank or unmapped,40015,Unresolved (excluded)
+D2_84d,None,Unresolved: outcome unknown (EVOLUCAO 9),38587,Unresolved (excluded)
+D2_84d,All profiles,Event: chikungunya-attributed death within horizon,1033,Event
+D2_84d,All profiles,Non-event by horizon: chikungunya-attributed death after horizon,16,Non-event
+D2_84d,All profiles,"Non-event by horizon: death after horizon, attribution pending",3,Non-event
+D2_84d,All profiles,Non-event by horizon: other-cause death after horizon,16,Non-event
+D2_84d,All profiles,Non-event: cured,982538,Non-event
+D2_84d,All profiles,Non-event: other-cause death within horizon (competing event),343,Non-event
+D2_84d,All profiles,"Unresolved: chikungunya-attributed death, missing or invalid timing",1,Unresolved (excluded)
+D2_84d,All profiles,Unresolved: death under investigation (EVOLUCAO 4),139,Unresolved (excluded)
+D2_84d,All profiles,Unresolved: outcome blank or unmapped,46113,Unresolved (excluded)
+D2_84d,All profiles,Unresolved: outcome unknown (EVOLUCAO 9),44594,Unresolved (excluded)
+D3_168d,CKD,Event: chikungunya-attributed death within horizon,12,Event
+D3_168d,CKD,Non-event: cured,1620,Non-event
+D3_168d,CKD,Non-event: other-cause death within horizon (competing event),1,Non-event
+D3_168d,CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D3_168d,CKD,Unresolved: insufficient potential follow-up before data snapshot,7,Unresolved (excluded)
+D3_168d,CKD,Unresolved: outcome blank or unmapped,103,Unresolved (excluded)
+D3_168d,CKD,Unresolved: outcome unknown (EVOLUCAO 9),81,Unresolved (excluded)
+D3_168d,DM,Event: chikungunya-attributed death within horizon,53,Event
+D3_168d,DM,Non-event by horizon: other-cause death after horizon,1,Non-event
+D3_168d,DM,Non-event: cured,15170,Non-event
+D3_168d,DM,Non-event: other-cause death within horizon (competing event),14,Non-event
+D3_168d,DM,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D3_168d,DM,Unresolved: insufficient potential follow-up before data snapshot,64,Unresolved (excluded)
+D3_168d,DM,Unresolved: outcome blank or unmapped,685,Unresolved (excluded)
+D3_168d,DM,Unresolved: outcome unknown (EVOLUCAO 9),699,Unresolved (excluded)
+D3_168d,DM+CKD,Event: chikungunya-attributed death within horizon,4,Event
+D3_168d,DM+CKD,Non-event: cured,307,Non-event
+D3_168d,DM+CKD,Non-event: other-cause death within horizon (competing event),2,Non-event
+D3_168d,DM+CKD,Unresolved: death under investigation (EVOLUCAO 4),1,Unresolved (excluded)
+D3_168d,DM+CKD,Unresolved: outcome blank or unmapped,10,Unresolved (excluded)
+D3_168d,DM+CKD,Unresolved: outcome unknown (EVOLUCAO 9),16,Unresolved (excluded)
+D3_168d,DM+HTN,Event: chikungunya-attributed death within horizon,180,Event
+D3_168d,DM+HTN,Non-event by horizon: chikungunya-attributed death after horizon,1,Non-event
+D3_168d,DM+HTN,Non-event: cured,28023,Non-event
+D3_168d,DM+HTN,Non-event: other-cause death within horizon (competing event),42,Non-event
+D3_168d,DM+HTN,Unresolved: death under investigation (EVOLUCAO 4),18,Unresolved (excluded)
+D3_168d,DM+HTN,Unresolved: insufficient potential follow-up before data snapshot,133,Unresolved (excluded)
+D3_168d,DM+HTN,Unresolved: outcome blank or unmapped,1254,Unresolved (excluded)
+D3_168d,DM+HTN,Unresolved: outcome unknown (EVOLUCAO 9),1395,Unresolved (excluded)
+D3_168d,DM+HTN+CKD,Event: chikungunya-attributed death within horizon,28,Event
+D3_168d,DM+HTN+CKD,Non-event: cured,1497,Non-event
+D3_168d,DM+HTN+CKD,Non-event: other-cause death within horizon (competing event),6,Non-event
+D3_168d,DM+HTN+CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D3_168d,DM+HTN+CKD,Unresolved: insufficient potential follow-up before data snapshot,4,Unresolved (excluded)
+D3_168d,DM+HTN+CKD,Unresolved: outcome blank or unmapped,86,Unresolved (excluded)
+D3_168d,DM+HTN+CKD,Unresolved: outcome unknown (EVOLUCAO 9),70,Unresolved (excluded)
+D3_168d,HTN,Event: chikungunya-attributed death within horizon,227,Event
+D3_168d,HTN,Non-event: cured,78966,Non-event
+D3_168d,HTN,Non-event: other-cause death within horizon (competing event),69,Non-event
+D3_168d,HTN,"Unresolved: chikungunya-attributed death, missing or invalid timing",1,Unresolved (excluded)
+D3_168d,HTN,Unresolved: death under investigation (EVOLUCAO 4),21,Unresolved (excluded)
+D3_168d,HTN,Unresolved: insufficient potential follow-up before data snapshot,249,Unresolved (excluded)
+D3_168d,HTN,Unresolved: outcome blank or unmapped,3903,Unresolved (excluded)
+D3_168d,HTN,Unresolved: outcome unknown (EVOLUCAO 9),3689,Unresolved (excluded)
+D3_168d,HTN+CKD,Event: chikungunya-attributed death within horizon,22,Event
+D3_168d,HTN+CKD,Non-event: cured,893,Non-event
+D3_168d,HTN+CKD,Non-event: other-cause death within horizon (competing event),6,Non-event
+D3_168d,HTN+CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D3_168d,HTN+CKD,Unresolved: insufficient potential follow-up before data snapshot,3,Unresolved (excluded)
+D3_168d,HTN+CKD,Unresolved: outcome blank or unmapped,57,Unresolved (excluded)
+D3_168d,HTN+CKD,Unresolved: outcome unknown (EVOLUCAO 9),57,Unresolved (excluded)
+D3_168d,None,Event: chikungunya-attributed death within horizon,521,Event
+D3_168d,None,Non-event by horizon: chikungunya-attributed death after horizon,1,Non-event
+D3_168d,None,Non-event by horizon: other-cause death after horizon,2,Non-event
+D3_168d,None,Non-event: cured,852967,Non-event
+D3_168d,None,Non-event: other-cause death within horizon (competing event),216,Non-event
+D3_168d,None,Unresolved: death under investigation (EVOLUCAO 4),94,Unresolved (excluded)
+D3_168d,None,Unresolved: insufficient potential follow-up before data snapshot,2635,Unresolved (excluded)
+D3_168d,None,Unresolved: outcome blank or unmapped,40015,Unresolved (excluded)
+D3_168d,None,Unresolved: outcome unknown (EVOLUCAO 9),38587,Unresolved (excluded)
+D3_168d,All profiles,Event: chikungunya-attributed death within horizon,1047,Event
+D3_168d,All profiles,Non-event by horizon: chikungunya-attributed death after horizon,2,Non-event
+D3_168d,All profiles,Non-event by horizon: other-cause death after horizon,3,Non-event
+D3_168d,All profiles,Non-event: cured,979443,Non-event
+D3_168d,All profiles,Non-event: other-cause death within horizon (competing event),356,Non-event
+D3_168d,All profiles,"Unresolved: chikungunya-attributed death, missing or invalid timing",1,Unresolved (excluded)
+D3_168d,All profiles,Unresolved: death under investigation (EVOLUCAO 4),142,Unresolved (excluded)
+D3_168d,All profiles,Unresolved: insufficient potential follow-up before data snapshot,3095,Unresolved (excluded)
+D3_168d,All profiles,Unresolved: outcome blank or unmapped,46113,Unresolved (excluded)
+D3_168d,All profiles,Unresolved: outcome unknown (EVOLUCAO 9),44594,Unresolved (excluded)
+D2s_84d_documented_followup,CKD,Event: chikungunya-attributed death within horizon,12,Event
+D2s_84d_documented_followup,CKD,Non-event: cured,210,Non-event
+D2s_84d_documented_followup,CKD,Non-event: other-cause death within horizon (competing event),1,Non-event
+D2s_84d_documented_followup,CKD,"Unresolved: cured, case closed before horizon",1410,Unresolved (excluded)
+D2s_84d_documented_followup,CKD,"Unresolved: cured, closure date missing",7,Unresolved (excluded)
+D2s_84d_documented_followup,CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D2s_84d_documented_followup,CKD,Unresolved: outcome blank or unmapped,103,Unresolved (excluded)
+D2s_84d_documented_followup,CKD,Unresolved: outcome unknown (EVOLUCAO 9),81,Unresolved (excluded)
+D2s_84d_documented_followup,DM,Event: chikungunya-attributed death within horizon,52,Event
+D2s_84d_documented_followup,DM,Non-event by horizon: chikungunya-attributed death after horizon,1,Non-event
+D2s_84d_documented_followup,DM,Non-event by horizon: other-cause death after horizon,1,Non-event
+D2s_84d_documented_followup,DM,Non-event: cured,2220,Non-event
+D2s_84d_documented_followup,DM,Non-event: other-cause death within horizon (competing event),14,Non-event
+D2s_84d_documented_followup,DM,"Unresolved: cured, case closed before horizon",12963,Unresolved (excluded)
+D2s_84d_documented_followup,DM,"Unresolved: cured, closure date missing",51,Unresolved (excluded)
+D2s_84d_documented_followup,DM,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D2s_84d_documented_followup,DM,Unresolved: outcome blank or unmapped,685,Unresolved (excluded)
+D2s_84d_documented_followup,DM,Unresolved: outcome unknown (EVOLUCAO 9),699,Unresolved (excluded)
+D2s_84d_documented_followup,DM+CKD,Event: chikungunya-attributed death within horizon,4,Event
+D2s_84d_documented_followup,DM+CKD,Non-event: cured,39,Non-event
+D2s_84d_documented_followup,DM+CKD,Non-event: other-cause death within horizon (competing event),2,Non-event
+D2s_84d_documented_followup,DM+CKD,"Unresolved: cured, case closed before horizon",267,Unresolved (excluded)
+D2s_84d_documented_followup,DM+CKD,"Unresolved: cured, closure date missing",1,Unresolved (excluded)
+D2s_84d_documented_followup,DM+CKD,Unresolved: death under investigation (EVOLUCAO 4),1,Unresolved (excluded)
+D2s_84d_documented_followup,DM+CKD,Unresolved: outcome blank or unmapped,10,Unresolved (excluded)
+D2s_84d_documented_followup,DM+CKD,Unresolved: outcome unknown (EVOLUCAO 9),16,Unresolved (excluded)
+D2s_84d_documented_followup,DM+HTN,Event: chikungunya-attributed death within horizon,178,Event
+D2s_84d_documented_followup,DM+HTN,Non-event by horizon: chikungunya-attributed death after horizon,3,Non-event
+D2s_84d_documented_followup,DM+HTN,Non-event by horizon: other-cause death after horizon,2,Non-event
+D2s_84d_documented_followup,DM+HTN,Non-event: cured,3936,Non-event
+D2s_84d_documented_followup,DM+HTN,Non-event: other-cause death within horizon (competing event),40,Non-event
+D2s_84d_documented_followup,DM+HTN,"Unresolved: cured, case closed before horizon",24136,Unresolved (excluded)
+D2s_84d_documented_followup,DM+HTN,"Unresolved: cured, closure date missing",84,Unresolved (excluded)
+D2s_84d_documented_followup,DM+HTN,Unresolved: death under investigation (EVOLUCAO 4),18,Unresolved (excluded)
+D2s_84d_documented_followup,DM+HTN,Unresolved: outcome blank or unmapped,1254,Unresolved (excluded)
+D2s_84d_documented_followup,DM+HTN,Unresolved: outcome unknown (EVOLUCAO 9),1395,Unresolved (excluded)
+D2s_84d_documented_followup,DM+HTN+CKD,Event: chikungunya-attributed death within horizon,27,Event
+D2s_84d_documented_followup,DM+HTN+CKD,Non-event by horizon: chikungunya-attributed death after horizon,1,Non-event
+D2s_84d_documented_followup,DM+HTN+CKD,Non-event: cured,201,Non-event
+D2s_84d_documented_followup,DM+HTN+CKD,Non-event: other-cause death within horizon (competing event),6,Non-event
+D2s_84d_documented_followup,DM+HTN+CKD,"Unresolved: cured, case closed before horizon",1298,Unresolved (excluded)
+D2s_84d_documented_followup,DM+HTN+CKD,"Unresolved: cured, closure date missing",2,Unresolved (excluded)
+D2s_84d_documented_followup,DM+HTN+CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D2s_84d_documented_followup,DM+HTN+CKD,Unresolved: outcome blank or unmapped,86,Unresolved (excluded)
+D2s_84d_documented_followup,DM+HTN+CKD,Unresolved: outcome unknown (EVOLUCAO 9),70,Unresolved (excluded)
+D2s_84d_documented_followup,HTN,Event: chikungunya-attributed death within horizon,227,Event
+D2s_84d_documented_followup,HTN,Non-event by horizon: other-cause death after horizon,3,Non-event
+D2s_84d_documented_followup,HTN,Non-event: cured,11215,Non-event
+D2s_84d_documented_followup,HTN,Non-event: other-cause death within horizon (competing event),66,Non-event
+D2s_84d_documented_followup,HTN,"Unresolved: chikungunya-attributed death, missing or invalid timing",1,Unresolved (excluded)
+D2s_84d_documented_followup,HTN,"Unresolved: cured, case closed before horizon",67744,Unresolved (excluded)
+D2s_84d_documented_followup,HTN,"Unresolved: cured, closure date missing",256,Unresolved (excluded)
+D2s_84d_documented_followup,HTN,Unresolved: death under investigation (EVOLUCAO 4),21,Unresolved (excluded)
+D2s_84d_documented_followup,HTN,Unresolved: outcome blank or unmapped,3903,Unresolved (excluded)
+D2s_84d_documented_followup,HTN,Unresolved: outcome unknown (EVOLUCAO 9),3689,Unresolved (excluded)
+D2s_84d_documented_followup,HTN+CKD,Event: chikungunya-attributed death within horizon,22,Event
+D2s_84d_documented_followup,HTN+CKD,Non-event: cured,140,Non-event
+D2s_84d_documented_followup,HTN+CKD,Non-event: other-cause death within horizon (competing event),6,Non-event
+D2s_84d_documented_followup,HTN+CKD,"Unresolved: cured, case closed before horizon",754,Unresolved (excluded)
+D2s_84d_documented_followup,HTN+CKD,"Unresolved: cured, closure date missing",2,Unresolved (excluded)
+D2s_84d_documented_followup,HTN+CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D2s_84d_documented_followup,HTN+CKD,Unresolved: outcome blank or unmapped,57,Unresolved (excluded)
+D2s_84d_documented_followup,HTN+CKD,Unresolved: outcome unknown (EVOLUCAO 9),57,Unresolved (excluded)
+D2s_84d_documented_followup,None,Event: chikungunya-attributed death within horizon,511,Event
+D2s_84d_documented_followup,None,Non-event by horizon: chikungunya-attributed death after horizon,11,Non-event
+D2s_84d_documented_followup,None,"Non-event by horizon: death after horizon, attribution pending",3,Non-event
+D2s_84d_documented_followup,None,Non-event by horizon: other-cause death after horizon,10,Non-event
+D2s_84d_documented_followup,None,Non-event: cured,127390,Non-event
+D2s_84d_documented_followup,None,Non-event: other-cause death within horizon (competing event),208,Non-event
+D2s_84d_documented_followup,None,"Unresolved: cured, case closed before horizon",725675,Unresolved (excluded)
+D2s_84d_documented_followup,None,"Unresolved: cured, closure date missing",2537,Unresolved (excluded)
+D2s_84d_documented_followup,None,Unresolved: death under investigation (EVOLUCAO 4),91,Unresolved (excluded)
+D2s_84d_documented_followup,None,Unresolved: outcome blank or unmapped,40015,Unresolved (excluded)
+D2s_84d_documented_followup,None,Unresolved: outcome unknown (EVOLUCAO 9),38587,Unresolved (excluded)
+D2s_84d_documented_followup,All profiles,Event: chikungunya-attributed death within horizon,1033,Event
+D2s_84d_documented_followup,All profiles,Non-event by horizon: chikungunya-attributed death after horizon,16,Non-event
+D2s_84d_documented_followup,All profiles,"Non-event by horizon: death after horizon, attribution pending",3,Non-event
+D2s_84d_documented_followup,All profiles,Non-event by horizon: other-cause death after horizon,16,Non-event
+D2s_84d_documented_followup,All profiles,Non-event: cured,145351,Non-event
+D2s_84d_documented_followup,All profiles,Non-event: other-cause death within horizon (competing event),343,Non-event
+D2s_84d_documented_followup,All profiles,"Unresolved: chikungunya-attributed death, missing or invalid timing",1,Unresolved (excluded)
+D2s_84d_documented_followup,All profiles,"Unresolved: cured, case closed before horizon",834247,Unresolved (excluded)
+D2s_84d_documented_followup,All profiles,"Unresolved: cured, closure date missing",2940,Unresolved (excluded)
+D2s_84d_documented_followup,All profiles,Unresolved: death under investigation (EVOLUCAO 4),139,Unresolved (excluded)
+D2s_84d_documented_followup,All profiles,Unresolved: outcome blank or unmapped,46113,Unresolved (excluded)
+D2s_84d_documented_followup,All profiles,Unresolved: outcome unknown (EVOLUCAO 9),44594,Unresolved (excluded)
+D3s_168d_documented_followup,CKD,Event: chikungunya-attributed death within horizon,12,Event
+D3s_168d_documented_followup,CKD,Non-event: cured,54,Non-event
+D3s_168d_documented_followup,CKD,Non-event: other-cause death within horizon (competing event),1,Non-event
+D3s_168d_documented_followup,CKD,"Unresolved: cured, case closed before horizon",1559,Unresolved (excluded)
+D3s_168d_documented_followup,CKD,"Unresolved: cured, closure date missing",7,Unresolved (excluded)
+D3s_168d_documented_followup,CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D3s_168d_documented_followup,CKD,Unresolved: insufficient potential follow-up before data snapshot,7,Unresolved (excluded)
+D3s_168d_documented_followup,CKD,Unresolved: outcome blank or unmapped,103,Unresolved (excluded)
+D3s_168d_documented_followup,CKD,Unresolved: outcome unknown (EVOLUCAO 9),81,Unresolved (excluded)
+D3s_168d_documented_followup,DM,Event: chikungunya-attributed death within horizon,53,Event
+D3s_168d_documented_followup,DM,Non-event by horizon: other-cause death after horizon,1,Non-event
+D3s_168d_documented_followup,DM,Non-event: cured,563,Non-event
+D3s_168d_documented_followup,DM,Non-event: other-cause death within horizon (competing event),14,Non-event
+D3s_168d_documented_followup,DM,"Unresolved: cured, case closed before horizon",14557,Unresolved (excluded)
+D3s_168d_documented_followup,DM,"Unresolved: cured, closure date missing",50,Unresolved (excluded)
+D3s_168d_documented_followup,DM,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D3s_168d_documented_followup,DM,Unresolved: insufficient potential follow-up before data snapshot,64,Unresolved (excluded)
+D3s_168d_documented_followup,DM,Unresolved: outcome blank or unmapped,685,Unresolved (excluded)
+D3s_168d_documented_followup,DM,Unresolved: outcome unknown (EVOLUCAO 9),699,Unresolved (excluded)
+D3s_168d_documented_followup,DM+CKD,Event: chikungunya-attributed death within horizon,4,Event
+D3s_168d_documented_followup,DM+CKD,Non-event: cured,10,Non-event
+D3s_168d_documented_followup,DM+CKD,Non-event: other-cause death within horizon (competing event),2,Non-event
+D3s_168d_documented_followup,DM+CKD,"Unresolved: cured, case closed before horizon",296,Unresolved (excluded)
+D3s_168d_documented_followup,DM+CKD,"Unresolved: cured, closure date missing",1,Unresolved (excluded)
+D3s_168d_documented_followup,DM+CKD,Unresolved: death under investigation (EVOLUCAO 4),1,Unresolved (excluded)
+D3s_168d_documented_followup,DM+CKD,Unresolved: outcome blank or unmapped,10,Unresolved (excluded)
+D3s_168d_documented_followup,DM+CKD,Unresolved: outcome unknown (EVOLUCAO 9),16,Unresolved (excluded)
+D3s_168d_documented_followup,DM+HTN,Event: chikungunya-attributed death within horizon,180,Event
+D3s_168d_documented_followup,DM+HTN,Non-event by horizon: chikungunya-attributed death after horizon,1,Non-event
+D3s_168d_documented_followup,DM+HTN,Non-event: cured,1060,Non-event
+D3s_168d_documented_followup,DM+HTN,Non-event: other-cause death within horizon (competing event),42,Non-event
+D3s_168d_documented_followup,DM+HTN,"Unresolved: cured, case closed before horizon",26879,Unresolved (excluded)
+D3s_168d_documented_followup,DM+HTN,"Unresolved: cured, closure date missing",84,Unresolved (excluded)
+D3s_168d_documented_followup,DM+HTN,Unresolved: death under investigation (EVOLUCAO 4),18,Unresolved (excluded)
+D3s_168d_documented_followup,DM+HTN,Unresolved: insufficient potential follow-up before data snapshot,133,Unresolved (excluded)
+D3s_168d_documented_followup,DM+HTN,Unresolved: outcome blank or unmapped,1254,Unresolved (excluded)
+D3s_168d_documented_followup,DM+HTN,Unresolved: outcome unknown (EVOLUCAO 9),1395,Unresolved (excluded)
+D3s_168d_documented_followup,DM+HTN+CKD,Event: chikungunya-attributed death within horizon,28,Event
+D3s_168d_documented_followup,DM+HTN+CKD,Non-event: cured,51,Non-event
+D3s_168d_documented_followup,DM+HTN+CKD,Non-event: other-cause death within horizon (competing event),6,Non-event
+D3s_168d_documented_followup,DM+HTN+CKD,"Unresolved: cured, case closed before horizon",1444,Unresolved (excluded)
+D3s_168d_documented_followup,DM+HTN+CKD,"Unresolved: cured, closure date missing",2,Unresolved (excluded)
+D3s_168d_documented_followup,DM+HTN+CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D3s_168d_documented_followup,DM+HTN+CKD,Unresolved: insufficient potential follow-up before data snapshot,4,Unresolved (excluded)
+D3s_168d_documented_followup,DM+HTN+CKD,Unresolved: outcome blank or unmapped,86,Unresolved (excluded)
+D3s_168d_documented_followup,DM+HTN+CKD,Unresolved: outcome unknown (EVOLUCAO 9),70,Unresolved (excluded)
+D3s_168d_documented_followup,HTN,Event: chikungunya-attributed death within horizon,227,Event
+D3s_168d_documented_followup,HTN,Non-event: cured,2978,Non-event
+D3s_168d_documented_followup,HTN,Non-event: other-cause death within horizon (competing event),69,Non-event
+D3s_168d_documented_followup,HTN,"Unresolved: chikungunya-attributed death, missing or invalid timing",1,Unresolved (excluded)
+D3s_168d_documented_followup,HTN,"Unresolved: cured, case closed before horizon",75735,Unresolved (excluded)
+D3s_168d_documented_followup,HTN,"Unresolved: cured, closure date missing",253,Unresolved (excluded)
+D3s_168d_documented_followup,HTN,Unresolved: death under investigation (EVOLUCAO 4),21,Unresolved (excluded)
+D3s_168d_documented_followup,HTN,Unresolved: insufficient potential follow-up before data snapshot,249,Unresolved (excluded)
+D3s_168d_documented_followup,HTN,Unresolved: outcome blank or unmapped,3903,Unresolved (excluded)
+D3s_168d_documented_followup,HTN,Unresolved: outcome unknown (EVOLUCAO 9),3689,Unresolved (excluded)
+D3s_168d_documented_followup,HTN+CKD,Event: chikungunya-attributed death within horizon,22,Event
+D3s_168d_documented_followup,HTN+CKD,Non-event: cured,40,Non-event
+D3s_168d_documented_followup,HTN+CKD,Non-event: other-cause death within horizon (competing event),6,Non-event
+D3s_168d_documented_followup,HTN+CKD,"Unresolved: cured, case closed before horizon",851,Unresolved (excluded)
+D3s_168d_documented_followup,HTN+CKD,"Unresolved: cured, closure date missing",2,Unresolved (excluded)
+D3s_168d_documented_followup,HTN+CKD,Unresolved: death under investigation (EVOLUCAO 4),2,Unresolved (excluded)
+D3s_168d_documented_followup,HTN+CKD,Unresolved: insufficient potential follow-up before data snapshot,3,Unresolved (excluded)
+D3s_168d_documented_followup,HTN+CKD,Unresolved: outcome blank or unmapped,57,Unresolved (excluded)
+D3s_168d_documented_followup,HTN+CKD,Unresolved: outcome unknown (EVOLUCAO 9),57,Unresolved (excluded)
+D3s_168d_documented_followup,None,Event: chikungunya-attributed death within horizon,521,Event
+D3s_168d_documented_followup,None,Non-event by horizon: chikungunya-attributed death after horizon,1,Non-event
+D3s_168d_documented_followup,None,Non-event by horizon: other-cause death after horizon,2,Non-event
+D3s_168d_documented_followup,None,Non-event: cured,35238,Non-event
+D3s_168d_documented_followup,None,Non-event: other-cause death within horizon (competing event),216,Non-event
+D3s_168d_documented_followup,None,"Unresolved: cured, case closed before horizon",815196,Unresolved (excluded)
+D3s_168d_documented_followup,None,"Unresolved: cured, closure date missing",2533,Unresolved (excluded)
+D3s_168d_documented_followup,None,Unresolved: death under investigation (EVOLUCAO 4),94,Unresolved (excluded)
+D3s_168d_documented_followup,None,Unresolved: insufficient potential follow-up before data snapshot,2635,Unresolved (excluded)
+D3s_168d_documented_followup,None,Unresolved: outcome blank or unmapped,40015,Unresolved (excluded)
+D3s_168d_documented_followup,None,Unresolved: outcome unknown (EVOLUCAO 9),38587,Unresolved (excluded)
+D3s_168d_documented_followup,All profiles,Event: chikungunya-attributed death within horizon,1047,Event
+D3s_168d_documented_followup,All profiles,Non-event by horizon: chikungunya-attributed death after horizon,2,Non-event
+D3s_168d_documented_followup,All profiles,Non-event by horizon: other-cause death after horizon,3,Non-event
+D3s_168d_documented_followup,All profiles,Non-event: cured,39994,Non-event
+D3s_168d_documented_followup,All profiles,Non-event: other-cause death within horizon (competing event),356,Non-event
+D3s_168d_documented_followup,All profiles,"Unresolved: chikungunya-attributed death, missing or invalid timing",1,Unresolved (excluded)
+D3s_168d_documented_followup,All profiles,"Unresolved: cured, case closed before horizon",936517,Unresolved (excluded)
+D3s_168d_documented_followup,All profiles,"Unresolved: cured, closure date missing",2932,Unresolved (excluded)
+D3s_168d_documented_followup,All profiles,Unresolved: death under investigation (EVOLUCAO 4),142,Unresolved (excluded)
+D3s_168d_documented_followup,All profiles,Unresolved: insufficient potential follow-up before data snapshot,3095,Unresolved (excluded)
+D3s_168d_documented_followup,All profiles,Unresolved: outcome blank or unmapped,46113,Unresolved (excluded)
+D3s_168d_documented_followup,All profiles,Unresolved: outcome unknown (EVOLUCAO 9),44594,Unresolved (excluded)

@@ -1,0 +1,25 @@
+script,section,check,expected,observed,pass
+74,1 cohorts,Hospitalisation N / events,776072 25363,776072 25363,TRUE
+74,1 cohorts,84-day mortality N / events,983946 1033,983946 1033,TRUE
+74,1 cohorts,log_age = log1p(age_years) in both cohorts,TRUE,TRUE,TRUE
+74,2 comparability,All compared fits use their full cohort with the identical outcome vector,TRUE,TRUE,TRUE
+74,2 comparability,Same family/link/method/unit weights/no offset across compared fits,TRUE,TRUE,TRUE
+74,2 comparability,mgcv log-likelihood = Bernoulli log-likelihood recomputed from fitted values (abs diff < 1e-6),TRUE,TRUE,TRUE
+74,2 comparability,AIC = -2 logLik + 2 EDF for every fit (abs diff < 1e-6),TRUE,TRUE,TRUE
+74,3 models,Final mortality fit reproduces the checkpoint-1 log-age diagnostic fit (max |coef diff| < 1e-8),TRUE,TRUE,TRUE
+74,3 models,"H2 original draws: 4,000 x coefficient names identical",TRUE,TRUE,TRUE
+74,3 models,Both models converged with positive-definite covariance,TRUE,TRUE,TRUE
+74,5 identities,"Overall = weighted age-specific, point estimates (max abs < 1e-12)",TRUE,TRUE,TRUE
+74,5 identities,"Overall = weighted age-specific, every one of 4,000 draws (max abs < 1e-12)",TRUE,TRUE,TRUE
+74,5 identities,"All probabilities in (0, 1); no non-finite draws",TRUE,TRUE,TRUE
+74,5 identities,Frequency-weighted = individual-level standardisation (rel. diff < 1e-8),TRUE,TRUE,TRUE
+74,5 identities,Overall point estimate inside its 95% CI (all 16),16,16,TRUE
+74,5 identities,Overall RR = risk / risk(None) and RD = 100 x (risk - risk(None)) (< 1e-12),TRUE,TRUE,TRUE
+74,5 identities,Age-specific RR = ratio and RD = difference of age-specific risks (< 1e-10),TRUE,TRUE,TRUE
+74,5 identities,"Within-count RD = difference of overall marginal risks (pp, < 1e-10)",TRUE,TRUE,TRUE
+74,5 identities,Simultaneous (Bonferroni) intervals contain pointwise intervals,TRUE,TRUE,TRUE
+74,5 identities,Age groups: target sizes sum to cohort N (both models),"776072,983946","776072,983946",TRUE
+74,5 hospitalisation,H2 overall risk CI equal to canonical (rel. diff < 1e-9),TRUE,TRUE,TRUE
+74,5 hospitalisation,H2 overall RR CI equal to canonical (rel. diff < 1e-9),TRUE,TRUE,TRUE
+74,5 hospitalisation,H2 overall risk point equal to canonical (rel. diff < 1e-6),TRUE,TRUE,TRUE
+74,6 comparison,Hospitalisation estimates unchanged vs original (max |RR change| < 1e-6 %),TRUE,TRUE,TRUE

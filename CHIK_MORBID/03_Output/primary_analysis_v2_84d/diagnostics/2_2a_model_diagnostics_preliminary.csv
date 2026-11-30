@@ -1,0 +1,6 @@
+model,label,outcome,n,events,converged,n_warnings,aic,total_edf,age_smooth_edf,age_k_index,age_k_p,deviance_explained_pct,delta_aic_vs_first
+hospitalisation_H2,"H2 (validated primary, reconstructed)",Hospitalisation,776072,25363,TRUE,2,204302.07647624606,81.89460593174687,6.84; 32.33,0.891; 0.891,0.095; 0.100,8.630804377443333,0
+H2_logage,H2 with s(log(1 + age)) and profile deviations on log(1 + age) (information only),Hospitalisation,776072,25363,TRUE,2,204242.6502958017,76.33926516189368,8.36; 25.26,0.891; 0.891,0.105; 0.105,8.652056850141069,-59.426180444366764
+H0_84d,"H0 (existing primary structure): s(age, k = 10)",Death within 84 days,983946,1033,TRUE,1,13559.2095326105,43.66604798203612,8.36,0.949,0.960,17.036645389225427,0
+H0_84d_k20,"H0 with s(age, k = 20)",Death within 84 days,983946,1033,TRUE,1,13556.316614734695,47.55779420249336,12.26,0.949,0.955,17.105824187871345,-2.8929178758062335
+H0_84d_logage,"H0 with s(log(1 + age), k = 10)",Death within 84 days,983946,1033,TRUE,1,13544.366160908969,43.2768364362964,7.95,0.948,0.940,17.116991237981356,-14.843371701532305

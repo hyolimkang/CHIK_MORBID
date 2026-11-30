@@ -1,0 +1,37 @@
+year_num,timing_class,n,total,prop
+2017,Valid interval (admission on or after onset),3594,4598,0.7816441931274467
+2017,Admission date missing,822,4598,0.17877337973031754
+2017,Onset date missing (admission recorded),0,4598,0
+2017,Negative interval (admission before onset),182,4598,0.039582427142235754
+2018,Valid interval (admission on or after onset),1314,1894,0.6937697993664202
+2018,Admission date missing,516,1894,0.27243928194297784
+2018,Onset date missing (admission recorded),0,1894,0
+2018,Negative interval (admission before onset),64,1894,0.0337909186906019
+2019,Valid interval (admission on or after onset),1883,2412,0.7806799336650083
+2019,Admission date missing,428,2412,0.17744610281923714
+2019,Onset date missing (admission recorded),0,2412,0
+2019,Negative interval (admission before onset),101,2412,0.04187396351575456
+2020,Valid interval (admission on or after onset),780,997,0.7823470411233701
+2020,Admission date missing,176,997,0.1765295887662989
+2020,Onset date missing (admission recorded),0,997,0
+2020,Negative interval (admission before onset),41,997,0.041123370110330994
+2021,Valid interval (admission on or after onset),1087,1449,0.7501725327812284
+2021,Admission date missing,307,1449,0.21187025534851622
+2021,Onset date missing (admission recorded),0,1449,0
+2021,Negative interval (admission before onset),55,1449,0.03795721187025535
+2022,Valid interval (admission on or after onset),2143,2894,0.7404975812024879
+2022,Admission date missing,653,2894,0.22563925362819626
+2022,Onset date missing (admission recorded),0,2894,0
+2022,Negative interval (admission before onset),98,2894,0.033863165169315826
+2023,Valid interval (admission on or after onset),2062,2832,0.7281073446327684
+2023,Admission date missing,643,2832,0.22704802259887005
+2023,Onset date missing (admission recorded),0,2832,0
+2023,Negative interval (admission before onset),127,2832,0.044844632768361585
+2024,Valid interval (admission on or after onset),3461,4533,0.7635120229428635
+2024,Admission date missing,911,4533,0.20097065960732408
+2024,Onset date missing (admission recorded),0,4533,0
+2024,Negative interval (admission before onset),161,4533,0.035517317449812486
+2025,Valid interval (admission on or after onset),3047,3754,0.8116675546084177
+2025,Admission date missing,580,3754,0.15450186467767715
+2025,Onset date missing (admission recorded),0,3754,0
+2025,Negative interval (admission before onset),127,3754,0.03383058071390517

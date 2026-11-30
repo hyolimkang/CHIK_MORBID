@@ -1,0 +1,3 @@
+timing_group,n,median_onset_to_notification_days,q1_gap,q3_gap,n_gap_gt28,n_gap_gt84,n_notified_after_death,pct_gap_gt28,pct_gap_gt84,pct_notified_after_death
+Died after day 84,16,77,14,122,11,8,6,68.75,50,37.5
+Died within 84 days,1033,8,4,18,176,48,285,17.037754114230395,4.646660212971926,27.589545014520812

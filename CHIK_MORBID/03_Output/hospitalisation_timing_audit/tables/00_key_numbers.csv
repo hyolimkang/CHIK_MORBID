@@ -1,0 +1,18 @@
+quantity,value
+Hospitalisation cohort N,"776,072"
+Hospitalisations,"25,363"
+"Admission date recorded, n (%)","20,327 (80.1%)"
+Onset date missing (admission recorded),0
+Negative interval,956 (4.70% of dated)
+"Valid interval, n (%)","19,371 (76.4%)"
+Median (IQR) days,3 (1–7)
+P90 / P95 / P99 days,13 / 21 / 61
+"Day 0, n (%)","2,871 (14.8%)"
+Non-hospitalised records with an admission date,9
+Admitted on or before the notification date (of admissions with both dates),95.6%
+Median (IQR) days notification to admission,-1 (-5 to 0)
+"Beyond 7 days, n (% of valid)","3,761 (19.42%)"
+"Beyond 14 days, n (% of valid)","1,647 (8.50%)"
+"Beyond 28 days, n (% of valid)",698 (3.60%)
+"Beyond 84 days, n (% of valid)",116 (0.60%)
+"Beyond 168 days, n (% of valid)",35 (0.18%)

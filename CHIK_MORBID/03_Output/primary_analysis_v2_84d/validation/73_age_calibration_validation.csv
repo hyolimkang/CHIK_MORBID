@@ -1,0 +1,20 @@
+script,section,check,expected,observed,pass
+73,0 cohorts,Hospitalisation N / events,776072 25363,776072 25363,TRUE
+73,0 cohorts,84-day mortality N / events,983946 1033,983946 1033,TRUE
+73,0 cohorts,Cohorts are row subsets of the eligible set,TRUE,TRUE,TRUE
+73,2.1 age codes,Raw NU_IDADE_N row-aligned and decodes to cleaned age_years exactly,TRUE,TRUE,TRUE
+73,2.1 age codes,Age-code rows identical to eligible set,TRUE,TRUE,TRUE
+73,2.1 age codes,Unparseable age codes,0,0,TRUE
+73,2.1 age codes,Birth-year consistency for ages >= 1 year (% of available),100.0,100.0,TRUE
+73,2.1 support,Age x profile cells sum to cohort: Hospitalisation A,776072,776072,TRUE
+73,2.1 support,Age x profile cells sum to cohort: Hospitalisation B,776072,776072,TRUE
+73,2.1 support,Age x profile cells sum to cohort: Death within 84 days A,983946,983946,TRUE
+73,2.1 support,Age x profile cells sum to cohort: Death within 84 days B,983946,983946,TRUE
+73,2.1 support,"Scheme B (1-4, 5-14) collapses exactly to scheme A (1-14)",TRUE,TRUE,TRUE
+73,2.2 models,Reconstructed H2 matches hospitalisation cohort outcome,TRUE,TRUE,TRUE
+73,2.2 calibration,"hospitalisation_H2 - total observed = total expected (logistic GAM, rel. diff < 1e-6)",TRUE,TRUE,TRUE
+73,2.2 calibration,"H2_logage - total observed = total expected (logistic GAM, rel. diff < 1e-6)",TRUE,TRUE,TRUE
+73,2.2 calibration,"H0_84d - total observed = total expected (logistic GAM, rel. diff < 1e-6)",TRUE,TRUE,TRUE
+73,2.2 calibration,"H0_84d_k20 - total observed = total expected (logistic GAM, rel. diff < 1e-6)",TRUE,TRUE,TRUE
+73,2.2 calibration,"H0_84d_logage - total observed = total expected (logistic GAM, rel. diff < 1e-6)",TRUE,TRUE,TRUE
+73,2.2 infant HTN,Diagnostic refit excludes exactly the 1-day-coded hospitalisation records,774263,774263,TRUE

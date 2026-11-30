@@ -1,0 +1,53 @@
+section,check,expected,observed,pass
+1 cohort,Eligible core-3 population,1074796,1074796,TRUE
+1 cohort,Primary mortality cohort N,983947,983947,TRUE
+1 cohort,Chikungunya-attributed deaths,1050,1050,TRUE
+1 cohort,Profile N equal script-62 reconciliation (Table 1),"856342,15302,79512,1640,28379,313,924,1535","856342,15302,79512,1640,28379,313,924,1535",TRUE
+1 cohort,Profile deaths equal script-62 reconciliation,"522,53,228,12,181,4,22,28","522,53,228,12,181,4,22,28",TRUE
+1 cohort,EVOLUCAO x died_from_chik table equals script 62,"cured FALSE 982538,death_chik TRUE 1050,death_other FALSE 359,death_under_investigation NA 142,unknown NA 44594,NA NA 46113","cured FALSE 982538,death_chik TRUE 1050,death_other FALSE 359,death_under_investigation NA 142,unknown NA 44594,NA NA 46113",TRUE
+1 cohort,Date-augmented cohort row-identical to pm_build_cohorts() eligible set,TRUE,TRUE,TRUE
+1 cohort,Raw yearly files 2015-2025 present,"2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025","2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025",TRUE
+1 cohort,Raw DT_DIGITA rows aligned to cleaned file (5 dates + source year identical),TRUE,TRUE,TRUE
+1 cohort,Row count unchanged after joins,1074796,1074796,TRUE
+2 timing,Symptom-onset date missing in eligible cohort (event year = onset year if 0),0,0,TRUE
+2 timing,Recorded chikungunya-attributed deaths in eligible cohort,1050,1050,TRUE
+6 endpoints,D1 reproduces primary outcome row by row,TRUE,TRUE,TRUE
+6 endpoints,D1_unrestricted - categories partition eligible cohort,1074796,1074796,TRUE
+6 endpoints,D1_unrestricted - no unclassified records,0,0,TRUE
+6 endpoints,"D1_unrestricted - profile rows sum to overall (analysed, events)",983947 1050,983947 1050,TRUE
+6 endpoints,D2_84d - categories partition eligible cohort,1074796,1074796,TRUE
+6 endpoints,D2_84d - no unclassified records,0,0,TRUE
+6 endpoints,"D2_84d - profile rows sum to overall (analysed, events)",983949 1033,983949 1033,TRUE
+6 endpoints,D2_84d - events + late reclassified + unresolved timing = recorded chik deaths,1050,1050,TRUE
+6 endpoints,D3_168d - categories partition eligible cohort,1074796,1074796,TRUE
+6 endpoints,D3_168d - no unclassified records,0,0,TRUE
+6 endpoints,"D3_168d - profile rows sum to overall (analysed, events)",980851 1047,980851 1047,TRUE
+6 endpoints,D3_168d - events + late reclassified + unresolved timing = recorded chik deaths,1050,1050,TRUE
+6 endpoints,D2s_84d_documented_followup - categories partition eligible cohort,1074796,1074796,TRUE
+6 endpoints,D2s_84d_documented_followup - no unclassified records,0,0,TRUE
+6 endpoints,"D2s_84d_documented_followup - profile rows sum to overall (analysed, events)",146762 1033,146762 1033,TRUE
+6 endpoints,D2s_84d_documented_followup - events + late reclassified + unresolved timing = recorded chik deaths,1050,1050,TRUE
+6 endpoints,D3s_168d_documented_followup - categories partition eligible cohort,1074796,1074796,TRUE
+6 endpoints,D3s_168d_documented_followup - no unclassified records,0,0,TRUE
+6 endpoints,"D3s_168d_documented_followup - profile rows sum to overall (analysed, events)",41402 1047,41402 1047,TRUE
+6 endpoints,D3s_168d_documented_followup - events + late reclassified + unresolved timing = recorded chik deaths,1050,1050,TRUE
+6 endpoints,D1 analysed N and events equal primary cohort,983947 1050,983947 1050,TRUE
+6 endpoints,Events nested: 84d <= 168d <= unrestricted,TRUE,TRUE,TRUE
+7 figures,Panel A bins (main + tail) sum to valid-timing chik deaths,1049,1049,TRUE
+7 figures,Panel C totals equal profile table deaths,"1050,522,53,228,12,181,4,22,28","1050,522,53,228,12,181,4,22,28",TRUE
+7 figures,Supplementary year data: chik valid deaths sum to overall,1049,1049,TRUE
+3 timing,Interval bins sum to valid-timing chik deaths,1049,1049,TRUE
+3 timing,Valid + missing/invalid = recorded chik deaths,1050,1050,TRUE
+3 timing,Interval percentages of valid deaths sum to 100,100.000,100.000,TRUE
+3 timing,Final cumulative % of valid deaths = 100,100.000,100.000,TRUE
+4 strata,Profile shares of valid deaths sum to 100,100.000,100.000,TRUE
+4 strata,Condition-group shares sum to 100 within grouping,"100.000,100.000,100.000","100.000,100.000,100.000",TRUE
+3 timing,Cumulative count at day 365 + after = valid deaths,1049,1049,TRUE
+4 strata,"Profile rows sum to overall (deaths, valid, >84)",1050 1049 16,1050 1049 16,TRUE
+4 strata,Profile mortality-cohort N equal script 62,"856342,15302,79512,1640,28379,313,924,1535","856342,15302,79512,1640,28379,313,924,1535",TRUE
+4 strata,Age-group rows sum to overall deaths,1050,1050,TRUE
+4 strata,Year rows sum to overall deaths,1050,1050,TRUE
+4 strata,Region rows sum to overall deaths,1050,1050,TRUE
+5 attribution,Other-cause deaths equal script-62 EVOLUCAO table,359,359,TRUE
+5 attribution,Deaths under investigation equal script-62 EVOLUCAO table,142,142,TRUE
+6 feasibility,Every eligible case has a file snapshot date,0,0,TRUE

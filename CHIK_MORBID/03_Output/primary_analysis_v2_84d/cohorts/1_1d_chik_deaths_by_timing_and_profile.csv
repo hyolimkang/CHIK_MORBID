@@ -1,0 +1,9 @@
+core_profile,after horizon,within horizon,invalid (death before onset)
+None,11,511,0
+DM,1,52,0
+HTN,0,227,1
+CKD,0,12,0
+DM+HTN,3,178,0
+DM+CKD,0,4,0
+HTN+CKD,0,22,0
+DM+HTN+CKD,1,27,0

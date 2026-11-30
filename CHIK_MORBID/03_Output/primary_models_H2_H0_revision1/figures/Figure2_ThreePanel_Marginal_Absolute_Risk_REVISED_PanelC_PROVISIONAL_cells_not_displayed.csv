@@ -1,0 +1,46 @@
+outcome,age_group,core_profile,n_cases,n_events,n_nonevents,support_category
+Hospitalisation,<1,DM,74,7,67,Sparse (1-9 events)
+Hospitalisation,<1,CKD,11,2,9,Sparse (1-9 events)
+Hospitalisation,<1,DM+HTN,73,6,67,Sparse (1-9 events)
+Hospitalisation,<1,DM+CKD,2,0,2,No observed events
+Hospitalisation,<1,HTN+CKD,3,0,3,No observed events
+Hospitalisation,<1,DM+HTN+CKD,10,2,8,Sparse (1-9 events)
+Hospitalisation,1-14,DM+HTN,32,4,28,Sparse (1-9 events)
+Hospitalisation,1-14,DM+CKD,6,1,5,Sparse (1-9 events)
+Hospitalisation,1-14,HTN+CKD,12,1,11,Sparse (1-9 events)
+Hospitalisation,1-14,DM+HTN+CKD,75,8,67,Sparse (1-9 events)
+Hospitalisation,15-39,DM+CKD,38,1,37,Sparse (1-9 events)
+Hospitalisation,40-59,DM+CKD,101,8,93,Sparse (1-9 events)
+Hospitalisation,60-74,DM+CKD,70,8,62,Sparse (1-9 events)
+Hospitalisation,75+,DM+CKD,45,9,36,Sparse (1-9 events)
+Chikungunya-attributed death,<1,DM,82,0,82,No observed events
+Chikungunya-attributed death,<1,HTN,263,0,263,No observed events
+Chikungunya-attributed death,<1,CKD,12,0,12,No observed events
+Chikungunya-attributed death,<1,DM+HTN,93,0,93,No observed events
+Chikungunya-attributed death,<1,DM+CKD,3,0,3,No observed events
+Chikungunya-attributed death,<1,HTN+CKD,4,0,4,No observed events
+Chikungunya-attributed death,<1,DM+HTN+CKD,11,0,11,No observed events
+Chikungunya-attributed death,1-14,DM,291,0,291,No observed events
+Chikungunya-attributed death,1-14,HTN,294,0,294,No observed events
+Chikungunya-attributed death,1-14,CKD,155,1,154,Sparse (1-9 events)
+Chikungunya-attributed death,1-14,DM+HTN,44,0,44,No observed events
+Chikungunya-attributed death,1-14,DM+CKD,7,0,7,No observed events
+Chikungunya-attributed death,1-14,HTN+CKD,14,0,14,No observed events
+Chikungunya-attributed death,1-14,DM+HTN+CKD,86,0,86,No observed events
+Chikungunya-attributed death,15-39,DM,2679,5,2674,Sparse (1-9 events)
+Chikungunya-attributed death,15-39,CKD,536,1,535,Sparse (1-9 events)
+Chikungunya-attributed death,15-39,DM+HTN,1163,5,1158,Sparse (1-9 events)
+Chikungunya-attributed death,15-39,DM+CKD,50,0,50,No observed events
+Chikungunya-attributed death,15-39,HTN+CKD,107,1,106,Sparse (1-9 events)
+Chikungunya-attributed death,15-39,DM+HTN+CKD,414,0,414,No observed events
+Chikungunya-attributed death,40-59,DM,6895,7,6888,Sparse (1-9 events)
+Chikungunya-attributed death,40-59,CKD,559,0,559,No observed events
+Chikungunya-attributed death,40-59,DM+CKD,120,0,120,No observed events
+Chikungunya-attributed death,40-59,HTN+CKD,332,3,329,Sparse (1-9 events)
+Chikungunya-attributed death,40-59,DM+HTN+CKD,452,3,449,Sparse (1-9 events)
+Chikungunya-attributed death,60-74,DM,4207,9,4198,Sparse (1-9 events)
+Chikungunya-attributed death,60-74,CKD,269,0,269,No observed events
+Chikungunya-attributed death,60-74,DM+CKD,77,0,77,No observed events
+Chikungunya-attributed death,60-74,HTN+CKD,252,6,246,Sparse (1-9 events)
+Chikungunya-attributed death,60-74,DM+HTN+CKD,383,8,375,Sparse (1-9 events)
+Chikungunya-attributed death,75+,DM+CKD,56,4,52,Sparse (1-9 events)

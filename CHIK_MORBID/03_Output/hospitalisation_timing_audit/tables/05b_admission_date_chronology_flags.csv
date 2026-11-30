@@ -1,0 +1,7 @@
+flag,n,denominator,pct
+Admission after case closure date,38,19093,0.19902582098151156
+Admission after recorded death date,14,1150,1.2173913043478262
+Admission after file snapshot date,0,20327,0
+Admission before 2015-01-01,8,20327,0.039356520883553896
+Interval within 3 days of a whole number of years,21,20327,0.10331086731932897
+Admission in a different calendar year from onset,187,20327,0.9199586756530723

@@ -1,0 +1,10 @@
+table2_element,retained_in,note
+Outcome and joint profile rows (16),"Figure 1 panels A/B, y axis",Same order and labels
+"Population-standardised risk, % (95% CI)","Figure 1 column 'Marginal risk, % (95% CI)'",Same values; mortality shown to 3 decimals (Table 2: 2)
+Standardised RR vs None (95% CI),Figure 1 forest plot and column 'Marginal RR (95% CI)',Same values and 2 decimals
+"(new) RD vs None, pp (95% CI)","Figure 1 column 'Marginal RD, pp (95% CI)'",From the canonical estimate file (same draws)
+Note: profile definitions; model specification,Figure 1 legend,
+"Note: g-computation target (exact age, sex, year, state) and cohort N/events",Figure 1 legend,
+"Note: 4,000 parametric draws for CIs",Figure 1 legend,
+Note: observed cases and events per profile (in Table 1 for cases only),Supplementary Table (observed counts),Events were not in Table 1
+Note: DM + CKD mortality based on 4 deaths,"Figure 1 open marker, grey text; legend",

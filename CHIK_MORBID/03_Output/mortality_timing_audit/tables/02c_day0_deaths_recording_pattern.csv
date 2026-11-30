@@ -1,0 +1,4 @@
+group,n,onset_equals_notification,notification_on_or_after_death,onset_notification_death_same_day,hospitalised_yes,hospitalised_no,hospitalised_unknown_or_missing,pct_onset_equals_notification,pct_notification_on_or_after_death,pct_hospitalised_yes
+Day 0,22,11,22,11,9,6,7,50,100,40.90909090909091
+Days 1–7,302,24,198,0,210,63,29,7.947019867549669,65.56291390728477,69.5364238410596
+Days >7,725,18,245,0,603,88,34,2.4827586206896552,33.793103448275865,83.17241379310344

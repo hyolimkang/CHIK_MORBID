@@ -1,0 +1,13 @@
+approach,window,max_abs_change_mh_rr_pct,profile_max_change,n_cohort,n_events,n_events_reclassified_as_non_events,pct_of_unrestricted_events_retained
+Unclassifiable excluded,Unrestricted,15.617554962860613,DM+CKD,770080,19371,0,76.37503449907345
+Unclassifiable excluded,<=7 days,11.552481491350708,DM,770080,15610,3761,61.54634704096519
+Unclassifiable excluded,<=14 days,20.7361391531675,DM+CKD,770080,17724,1647,69.8813231873201
+Unclassifiable excluded,<=28 days,19.99867941096354,DM+CKD,770080,18673,698,73.62299412530064
+Unclassifiable excluded,<=84 days,16.32434251634418,DM+CKD,770080,19255,116,75.91767535386192
+Unclassifiable excluded,<=168 days,15.915126459391725,DM+CKD,770080,19336,35,76.23703820525964
+Unclassifiable kept as events,Unrestricted,0,DM,776072,25363,0,100
+Unclassifiable kept as events,<=7 days,9.837601671441732,DM+CKD,776072,21602,3761,85.17131254189174
+Unclassifiable kept as events,<=14 days,2.6747506310753844,DM+CKD,776072,23716,1647,93.50628868824666
+Unclassifiable kept as events,<=28 days,2.7722089966580876,DM+CKD,776072,24665,698,97.24795962622719
+Unclassifiable kept as events,<=84 days,1.2010151540874259,CKD,776072,25247,116,99.54264085478847
+Unclassifiable kept as events,<=168 days,0.5602992907371651,HTN+CKD,776072,25328,35,99.86200370618617

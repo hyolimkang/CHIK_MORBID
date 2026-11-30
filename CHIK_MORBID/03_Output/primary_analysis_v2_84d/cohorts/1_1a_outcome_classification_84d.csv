@@ -1,0 +1,11 @@
+evolucao,timing,unrestricted,endpoint_84d,n
+Blank or unmapped,no death date,Unknown (excluded),Unknown (excluded),46113
+EVOLUCAO 1: cured,no death date,Non-event,Non-event,982538
+EVOLUCAO 2: chikungunya-attributed death,after horizon,Event,Non-event,16
+EVOLUCAO 2: chikungunya-attributed death,invalid (death before onset),Event,Unknown (excluded),1
+EVOLUCAO 2: chikungunya-attributed death,within horizon,Event,Event,1033
+EVOLUCAO 3: death from other causes,death date 0-84 d (or before onset),Non-event,Non-event,343
+EVOLUCAO 3: death from other causes,death date > 84 d after onset,Non-event,Non-event,16
+EVOLUCAO 4: death under investigation,death date 0-84 d (or before onset),Unknown (excluded),Unknown (excluded),139
+EVOLUCAO 4: death under investigation,death date > 84 d after onset,Unknown (excluded),Unknown (excluded),3
+EVOLUCAO 9: unknown,no death date,Unknown (excluded),Unknown (excluded),44594

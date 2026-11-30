@@ -1,0 +1,66 @@
+section,check,value,tolerance,pass
+0 cohorts,Hospitalisation cohort N / events,776072 25363,776072 25363,TRUE
+0 cohorts,Mortality cohort N / events,983947 1050,983947 1050,TRUE
+0 cohorts,Outcome cohorts are row subsets of eligible set,TRUE,TRUE,TRUE
+1 age codes,Raw NU_IDADE_N row-aligned and decodes to cleaned age_years exactly,TRUE,TRUE,TRUE
+1 age codes,Age-code columns row-identical to pm_build_cohorts() eligible set,TRUE,TRUE,TRUE
+1 age codes,Unparseable age codes in eligible cohort,0,0,TRUE
+3 adequacy,hospitalisation_H2 - total observed / expected events (logistic GAM),7.99138533125188e-13,1e-06,TRUE
+3 adequacy,mortality_H0 - total observed / expected events (logistic GAM),2.70934386037425e-11,1e-06,TRUE
+4 identities,hospitalisation_H2 original - overall point = weighted age-specific (max abs),8.88178419700125e-16,1e-12,TRUE
+4 identities,hospitalisation_H2 original - every draw: overall = weighted age-specific (max abs),2.38697950294409e-15,1e-12,TRUE
+4 identities,hospitalisation_H2 original - age-group N sum to cohort N,0,0,TRUE
+4 overall unchanged,hospitalisation_H2 original - overall risk point vs canonical (max rel),1.1873835248366e-12,1e-06,TRUE
+4 overall unchanged,hospitalisation_H2 original - overall risk 95% CI vs canonical (max rel),5.6621374255883e-14,1e-09,TRUE
+4 overall unchanged,hospitalisation_H2 original - overall RR and CI vs canonical (max rel),7.4762418478258e-13,1e-06,TRUE
+4 overall unchanged,"hospitalisation_H2 original - overall RD CI vs canonical (max abs, pp)",7.91366971952812e-13,1e-09,TRUE
+4 identities,hospitalisation_H2 A - overall point = weighted age-specific (max abs),9.15933995315754e-16,1e-12,TRUE
+4 identities,hospitalisation_H2 A - every draw: overall = weighted age-specific (max abs),2.38697950294409e-15,1e-12,TRUE
+4 identities,hospitalisation_H2 A - age-group N sum to cohort N,0,0,TRUE
+4 overall unchanged,hospitalisation_H2 A - overall risk point vs canonical (max rel),1.1873835248366e-12,1e-06,TRUE
+4 overall unchanged,hospitalisation_H2 A - overall risk 95% CI vs canonical (max rel),5.6621374255883e-14,1e-09,TRUE
+4 overall unchanged,hospitalisation_H2 A - overall RR and CI vs canonical (max rel),7.4762418478258e-13,1e-06,TRUE
+4 overall unchanged,"hospitalisation_H2 A - overall RD CI vs canonical (max abs, pp)",7.91366971952812e-13,1e-09,TRUE
+4 identities,hospitalisation_H2 B - overall point = weighted age-specific (max abs),8.60422844084496e-16,1e-12,TRUE
+4 identities,hospitalisation_H2 B - every draw: overall = weighted age-specific (max abs),2.44249065417534e-15,1e-12,TRUE
+4 identities,hospitalisation_H2 B - age-group N sum to cohort N,0,0,TRUE
+4 overall unchanged,hospitalisation_H2 B - overall risk point vs canonical (max rel),1.1873835248366e-12,1e-06,TRUE
+4 overall unchanged,hospitalisation_H2 B - overall risk 95% CI vs canonical (max rel),5.6621374255883e-14,1e-09,TRUE
+4 overall unchanged,hospitalisation_H2 B - overall RR and CI vs canonical (max rel),7.4762418478258e-13,1e-06,TRUE
+4 overall unchanged,"hospitalisation_H2 B - overall RD CI vs canonical (max abs, pp)",7.91366971952812e-13,1e-09,TRUE
+4 identities,hospitalisation_H2 - overall draws identical across schemes (max abs),0,0,TRUE
+4 reproduction,hospitalisation_H2 - original 5 groups: risk point vs canonical (max rel),2.74358313845369e-12,1e-06,TRUE
+4 reproduction,hospitalisation_H2 - original 5 groups: risk CI vs canonical (max rel),6.27498053518138e-13,1e-09,TRUE
+4 nesting,"hospitalisation_H2 - B(1-4, 5-14) collapses to A(1-14), point and draws",1.88737914186277e-15,1e-12,TRUE
+4 nesting,"hospitalisation_H2 - A(<1, 1-14) collapses to original(0-14), point and draws",1.77635683940025e-15,1e-12,TRUE
+4 nesting,"hospitalisation_H2 - B(<1) identical to A(<1), point and draws",0,0,TRUE
+4 support,hospitalisation_H2 - age x profile cases/events sum to cohort (A and B),776072 25363 | 776072 25363,776072 25363 | 776072 25363,TRUE
+4 identities,mortality_H0 original - overall point = weighted age-specific (max abs),7.45931094670027e-17,1e-12,TRUE
+4 identities,mortality_H0 original - every draw: overall = weighted age-specific (max abs),2.56739074444567e-16,1e-12,TRUE
+4 identities,mortality_H0 original - age-group N sum to cohort N,0,0,TRUE
+4 overall unchanged,mortality_H0 original - overall risk point vs canonical (max rel),3.46454327448953e-08,1e-06,TRUE
+4 overall unchanged,mortality_H0 original - overall risk 95% CI vs canonical (max rel),1.29074528842921e-12,1e-09,TRUE
+4 overall unchanged,mortality_H0 original - overall RR and CI vs canonical (max rel),3.59145178041587e-08,1e-06,TRUE
+4 overall unchanged,"mortality_H0 original - overall RD CI vs canonical (max abs, pp)",1.30540023235426e-12,1e-09,TRUE
+4 identities,mortality_H0 A - overall point = weighted age-specific (max abs),7.28583859910259e-17,1e-12,TRUE
+4 identities,mortality_H0 A - every draw: overall = weighted age-specific (max abs),2.63677968348475e-16,1e-12,TRUE
+4 identities,mortality_H0 A - age-group N sum to cohort N,0,0,TRUE
+4 overall unchanged,mortality_H0 A - overall risk point vs canonical (max rel),3.46454327448953e-08,1e-06,TRUE
+4 overall unchanged,mortality_H0 A - overall risk 95% CI vs canonical (max rel),1.29074528842921e-12,1e-09,TRUE
+4 overall unchanged,mortality_H0 A - overall RR and CI vs canonical (max rel),3.59145178041587e-08,1e-06,TRUE
+4 overall unchanged,"mortality_H0 A - overall RD CI vs canonical (max abs, pp)",1.30540023235426e-12,1e-09,TRUE
+4 identities,mortality_H0 B - overall point = weighted age-specific (max abs),7.11236625150491e-17,1e-12,TRUE
+4 identities,mortality_H0 B - every draw: overall = weighted age-specific (max abs),2.63677968348475e-16,1e-12,TRUE
+4 identities,mortality_H0 B - age-group N sum to cohort N,0,0,TRUE
+4 overall unchanged,mortality_H0 B - overall risk point vs canonical (max rel),3.46454327448953e-08,1e-06,TRUE
+4 overall unchanged,mortality_H0 B - overall risk 95% CI vs canonical (max rel),1.29074528842921e-12,1e-09,TRUE
+4 overall unchanged,mortality_H0 B - overall RR and CI vs canonical (max rel),3.59145178041587e-08,1e-06,TRUE
+4 overall unchanged,"mortality_H0 B - overall RD CI vs canonical (max abs, pp)",1.30540023235426e-12,1e-09,TRUE
+4 identities,mortality_H0 - overall draws identical across schemes (max abs),0,0,TRUE
+4 reproduction,mortality_H0 - original 5 groups: risk point vs canonical (max rel),4.62947815638159e-08,1e-06,TRUE
+4 reproduction,mortality_H0 - original 5 groups: risk CI vs canonical (max rel),3.07531777821168e-12,1e-09,TRUE
+4 nesting,"mortality_H0 - B(1-4, 5-14) collapses to A(1-14), point and draws",1.16226472890446e-16,1e-12,TRUE
+4 nesting,"mortality_H0 - A(<1, 1-14) collapses to original(0-14), point and draws",1.42247325030098e-16,1e-12,TRUE
+4 nesting,"mortality_H0 - B(<1) identical to A(<1), point and draws",0,0,TRUE
+4 support,mortality_H0 - age x profile cases/events sum to cohort (A and B),983947 1050 | 983947 1050,983947 1050 | 983947 1050,TRUE
+4 identities,RR(None) = 1 and RD(None) = 0 in every age group,0,1e-12,TRUE

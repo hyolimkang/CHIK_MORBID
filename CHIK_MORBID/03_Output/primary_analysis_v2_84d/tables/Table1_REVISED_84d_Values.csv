@@ -1,0 +1,27 @@
+"row","characteristic","hospitalisation","mortality","is_section_heading"
+1,"Cohort selection and outcome completeness","","",TRUE
+2,"Eligible core-3 population, N","1,074,796","1,074,796",FALSE
+3,"Outcome status unknown, n (%)","298,724 (27.8%)","90,849 (8.5%)",FALSE
+4,"Excluded: chikungunya-attributed death with invalid timing, n","—","1",FALSE
+5,"Final analysis cohort, N","776,072","983,946",FALSE
+6,"Demographic characteristics","","",TRUE
+7,"Age, median (IQR), years","39 (24–54)","39 (24–54)",FALSE
+8,"Female, n (%)","472,487 (60.9%)","600,128 (61.0%)",FALSE
+9,"Male, n (%)","303,585 (39.1%)","383,818 (39.0%)",FALSE
+10,"Clinical outcomes","","",TRUE
+11,"Hospitalised (SINAN-recorded), n (%)","25,363 (3.3%)","—",FALSE
+12,"Chikungunya-attributed death within 84 days of symptom onset, n (%)","—","1,033 (0.1%)",FALSE
+13,"Chikungunya-attributed death > 84 days after onset (non-event), n","—","16",FALSE
+14,"Core conditions","","",TRUE
+15,"Diabetes mellitus (DM), n (%)","38,661 (5.0%)","45,529 (4.6%)",FALSE
+16,"Hypertension (HTN), n (%)","93,530 (12.1%)","110,349 (11.2%)",FALSE
+17,"Chronic kidney disease (CKD), n (%)","3,739 (0.5%)","4,412 (0.4%)",FALSE
+18,"Joint comorbidity profiles","","",TRUE
+19,"None, n (%)","668,110 (86.1%)","856,342 (87.0%)",FALSE
+20,"DM only, n (%)","12,791 (1.6%)","15,302 (1.6%)",FALSE
+21,"HTN only, n (%)","67,094 (8.6%)","79,511 (8.1%)",FALSE
+22,"CKD only, n (%)","1,379 (0.2%)","1,640 (0.2%)",FALSE
+23,"DM + HTN, n (%)","24,338 (3.1%)","28,379 (2.9%)",FALSE
+24,"DM + CKD, n (%)","262 (0.03%)","313 (0.03%)",FALSE
+25,"HTN + CKD, n (%)","828 (0.11%)","924 (0.09%)",FALSE
+26,"DM + HTN + CKD, n (%)","1,270 (0.2%)","1,535 (0.2%)",FALSE

@@ -1,0 +1,27 @@
+model_id,pass,check,value,tolerance
+hospitalisation_H2,TRUE,AIC relative difference vs script 62,6.661338147750939e-16,1e-6
+hospitalisation_H2,TRUE,Total EDF relative difference vs script 62,1.3880008253863707e-12,1e-6
+hospitalisation_H2,TRUE,Smoothing parameters relative difference (3 s.f. as recorded),0,0.01
+hospitalisation_H2,TRUE,Coefficient names identical (1 = yes),0,0
+hospitalisation_H2,TRUE,Parametric coefficients needing sign change (count),0,0
+hospitalisation_H2,TRUE,"max |z| reconstructed vs original draw mean, after alignment",2.439370559346482,4.5
+hospitalisation_H2,TRUE,"Overall risk point, max relative difference",1.187383524836605e-12,1e-6
+hospitalisation_H2,TRUE,"Overall risk 95% CI, max relative difference",5.6621374255882984e-14,1e-9
+hospitalisation_H2,TRUE,"Overall RR 95% CI, max relative difference",5.617728504603292e-14,1e-9
+hospitalisation_H2,TRUE,"Overall RD (vs None) 95% CI, max absolute difference (pp)",7.913669719528116e-13,1e-10
+hospitalisation_H2,TRUE,"Age-specific (5 groups) risk point, max relative difference",2.743583138453687e-12,1e-6
+hospitalisation_H2,TRUE,"Age-specific (5 groups) risk 95% CI, max relative difference",6.274980535181385e-13,1e-9
+hospitalisation_H2,TRUE,"Age-specific (5 groups) RR 95% CI, max relative difference",1.7530421558831222e-13,1e-9
+mortality_H0,TRUE,AIC relative difference vs script 62,6.98992241865426e-9,1e-6
+mortality_H0,TRUE,Total EDF relative difference vs script 62,6.056754164873723e-8,1e-6
+mortality_H0,TRUE,Smoothing parameters relative difference (3 s.f. as recorded),0,0.01
+mortality_H0,TRUE,Coefficient names identical (1 = yes),0,0
+mortality_H0,TRUE,Parametric coefficients needing sign change (count),0,0
+mortality_H0,TRUE,"max |z| reconstructed vs original draw mean, after alignment",2.7915588435476413,4.5
+mortality_H0,TRUE,"Overall risk point, max relative difference",3.464543274489529e-8,1e-6
+mortality_H0,TRUE,"Overall risk 95% CI, max relative difference",1.290745288429207e-12,1e-9
+mortality_H0,TRUE,"Overall RR 95% CI, max relative difference",4.3076653355456074e-13,1e-9
+mortality_H0,TRUE,"Overall RD (vs None) 95% CI, max absolute difference (pp)",1.305400232354259e-12,1e-10
+mortality_H0,TRUE,"Age-specific (5 groups) risk point, max relative difference",4.6294781563815945e-8,1e-6
+mortality_H0,TRUE,"Age-specific (5 groups) risk 95% CI, max relative difference",3.0753177782116836e-12,1e-9
+mortality_H0,TRUE,"Age-specific (5 groups) RR 95% CI, max relative difference",6.928901896685602e-13,1e-9

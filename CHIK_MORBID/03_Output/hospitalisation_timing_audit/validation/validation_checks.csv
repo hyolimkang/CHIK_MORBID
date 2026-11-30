@@ -1,0 +1,36 @@
+section,check,expected,observed,pass
+1 cohort,Eligible core-3 population,1074796,1074796,TRUE
+1 cohort,Primary hospitalisation cohort N,776072,776072,TRUE
+1 cohort,Hospitalisations,25363,25363,TRUE
+1 cohort,Profile N equal script-62 reconciliation (Table 1),"668110,12791,67094,1379,24338,262,828,1270","668110,12791,67094,1379,24338,262,828,1270",TRUE
+1 cohort,Profile hospitalisations equal script-62 reconciliation,"20134,598,2756,124,1447,27,131,146","20134,598,2756,124,1447,27,131,146",TRUE
+1 cohort,Date-augmented cohort row-identical to pm_build_cohorts() eligible set,TRUE,TRUE,TRUE
+1 cohort,Raw yearly files 2015-2025 present,"2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025","2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025",TRUE
+1 cohort,All non-blank DT_INTERNA values are ISO dates and parse,"0,0","0,0",TRUE
+1 cohort,Raw rows aligned to cleaned file (5 dates + source year identical),TRUE,TRUE,TRUE
+1 cohort,Raw HOSPITALIZ (1/2/9) recode identical to cleaned 'hospitalised',TRUE,TRUE,TRUE
+1 cohort,Row count unchanged after joins,1074796,1074796,TRUE
+1 cohort,Date-augmented hospitalisation cohort row-identical to pm_build_cohorts()$hosp,TRUE,TRUE,TRUE
+2 timing,Timing classes partition hospitalisations,25363,25363,TRUE
+2 timing,Interval bins partition valid intervals,19371,19371,TRUE
+2 timing,Interval uses date_onset only: no valid interval where onset missing,0,0,TRUE
+3 completeness,Year rows sum to hospitalisations,25363,25363,TRUE
+3 completeness,Source-file rows sum to hospitalisations,25363,25363,TRUE
+3 completeness,"Non-hospitalised records with an admission date (reported, not used)",9,9,TRUE
+4 strata,"Age-group rows sum to overall (hosp, valid, >28)",25363 19371 698,25363 19371 698,TRUE
+4 strata,"Profile rows sum to overall (hosp, valid, >28)",25363 19371 698,25363 19371 698,TRUE
+4 strata,Age x profile rows sum to overall hospitalisations,25363,25363,TRUE
+4 strata,Profile hospitalisations equal script-62 events,"20134,598,2756,124,1447,27,131,146","20134,598,2756,124,1447,27,131,146",TRUE
+4 strata,Profile cohort N equal script-62 (Table 1),"668110,12791,67094,1379,24338,262,828,1270","668110,12791,67094,1379,24338,262,828,1270",TRUE
+4 strata,Interval percentages sum to 100 within each group,TRUE,TRUE,TRUE
+4 strata,Within + beyond = valid at each threshold (overall),TRUE,TRUE,TRUE
+5 anatomy,Bands sum to hospitalisations with both dates,20327,20327,TRUE
+6 restriction,"Unrestricted (kept) events equal 25,363",25363,25363,TRUE
+6 restriction,Unrestricted (kept) profile events equal script 62,"20134,598,2756,124,1447,27,131,146","20134,598,2756,124,1447,27,131,146",TRUE
+7 figure,Panel A daily counts + tail = valid intervals,19371,19371,TRUE
+7 figure,Panel D totals equal year table,"4598,1894,2412,997,1449,2894,2832,4533,3754","4598,1894,2412,997,1449,2894,2832,4533,3754",TRUE
+7 figure,"Figure files written (pdf, png)","TRUE,TRUE","TRUE,TRUE",TRUE
+4 strata,Year rows (valid intervals) sum to overall,19371,19371,TRUE
+4 strata,Overall percentiles monotone (p05<=q1<=median<=q3<=p95<=p99<=max),TRUE,TRUE,TRUE
+6 restriction,Kept-as-events: cohort N unchanged in every window,TRUE,TRUE,TRUE
+6 restriction,Kept-as-events: events reclassified at each window equal valid intervals beyond it,"0,3761,1647,698,116,35","0,3761,1647,698,116,35",TRUE

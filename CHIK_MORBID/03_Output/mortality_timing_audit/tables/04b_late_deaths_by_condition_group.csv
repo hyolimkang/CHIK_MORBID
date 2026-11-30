@@ -1,0 +1,7 @@
+grouping,contains_condition,n_valid_deaths,n_after_84,pct_after_84,pct_after_84_lo95,pct_after_84_hi95,share_of_valid_deaths_pct,share_of_deaths_after_84_pct,n_after_168,unadjusted_fisher_or,unadjusted_fisher_p,note
+CKD-containing profiles,Yes,66,1,1.5151515151515151,0.26796405439821136,8.095920262066397,6.291706387035272,6.25,0,0.9928272923853712,1.0000000000000007,"Unadjusted, descriptive; few late deaths - not an adjusted association"
+CKD-containing profiles,No,983,15,1.525940996948118,0.9268904876972767,2.5023795858498676,93.70829361296472,93.75,2,,,"Unadjusted, descriptive; few late deaths - not an adjusted association"
+DM-containing profiles,Yes,266,5,1.8796992481203008,0.8055014927260646,4.3239767131754165,25.357483317445187,31.25,1,1.3440737471996587,0.5686336067724729,"Unadjusted, descriptive; few late deaths - not an adjusted association"
+DM-containing profiles,No,783,11,1.40485312899106,0.7862281163343889,2.497973361740356,74.64251668255481,68.75,1,,,"Unadjusted, descriptive; few late deaths - not an adjusted association"
+HTN-containing profiles,Yes,458,4,0.8733624454148472,0.34014281257626033,2.2238233698732595,43.66062917063871,25,1,0.4254314355910924,0.20279409342061813,"Unadjusted, descriptive; few late deaths - not an adjusted association"
+HTN-containing profiles,No,591,12,2.030456852791878,1.1652517637904547,3.5152321547130314,56.33937082936129,75,1,,,"Unadjusted, descriptive; few late deaths - not an adjusted association"

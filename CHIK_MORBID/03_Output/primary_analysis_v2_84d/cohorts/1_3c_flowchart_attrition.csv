@@ -1,0 +1,9 @@
+step,parent_n,retained_n,events,exclusion_reason,excluded_n,note
+"All SINAN chikungunya records, 2015-2025",,2362820,,,,
+Confirmed chikungunya cases,2362820,1167917,,Not confirmed chikungunya,1194903,
+Notified/onset in 2017 or later,1167917,1076401,,Before 2017 or missing event date,91516,
+Valid age and sex,1076401,1074994,,Invalid/missing age or sex,1407,
+"DM, HTN and CKD status known (core-3 complete case)",1074994,1074796,,At least one core-condition field unknown/missing,198,
+Hospitalisation cohort: status known (all recorded hospitalisations),1074796,776072,25363,Hospitalisation status unknown,298724,
+"Mortality outcome known (EVOLUCAO 1, 2 or 3)",1074796,983947,1050,"Outcome unknown (EVOLUCAO 4, 9, blank or unmapped)",90849,
+Primary mortality cohort: 84-day endpoint,983947,983946,1033,Chikungunya-attributed death with invalid timing (death before symptom onset),1,16 chikungunya-attributed deaths > 84 days after onset reclassified as non-events (not excluded)

@@ -1,0 +1,34 @@
+script,section,check,expected,observed,pass
+72,1.1 cohorts,Eligible core-3 population,1074796,1074796,TRUE
+72,1.2 hospitalisation,Hospitalisation cohort N / events (unchanged),776072 25363,776072 25363,TRUE
+72,1.1 cohorts,Original (unrestricted) mortality cohort N / deaths,983947 1050,983947 1050,TRUE
+72,1.1 cohorts,84-day mortality cohort N / events,983946 1033,983946 1033,TRUE
+72,1.1 cohorts,Original died_from_chik preserved (identical to default pm_build_cohorts),TRUE,TRUE,TRUE
+72,1.1 cohorts,"Chikungunya deaths within 0-84 days (audit: 1,033)",1033,1033,TRUE
+72,1.1 cohorts,"Chikungunya deaths after day 84, reclassified as non-events (audit: 16)",16,16,TRUE
+72,1.1 cohorts,"Chikungunya deaths with invalid/missing timing, excluded (audit: 1)",1,1,TRUE
+72,1.1 cohorts,Deaths with missing onset or death date,0,0,TRUE
+72,1.1 cohorts,Within + late + invalid = original deaths,1050,1050,TRUE
+72,1.1 cohorts,84-day cohort = original cohort minus invalid-timing records,983946,983946,TRUE
+72,1.1 cohorts,84-day cohort is a subset of the original mortality cohort,TRUE,TRUE,TRUE
+72,1.1 cohorts,Records whose outcome differs between endpoints (both cohorts) = late deaths,16,16,TRUE
+72,1.1 cohorts,Day 0 deaths retained as events,TRUE,TRUE,TRUE
+72,1.1 cohorts,Cured cases retained regardless of closure date (all EVOLUCAO 1 are non-events),TRUE,TRUE,TRUE
+72,1.1 cohorts,Interval computed from date_onset (no event_date substitution): deaths with onset missing,0,0,TRUE
+72,1.1 audit,Audit D2 N - EVOLUCAO 4 deaths after day 84 = revised N,983946,983946,TRUE
+72,1.1 audit,EVOLUCAO 4 deaths after day 84 (difference vs audit D2),3,3,TRUE
+72,1.1 audit,Profile events equal audit D2 (all 8),"511,52,227,12,178,4,22,27","511,52,227,12,178,4,22,27",TRUE
+72,1.1 windows,Every 84-day-cohort record has a file snapshot date,0,0,TRUE
+72,1.1 windows,Records with < 84 days between onset and file snapshot,0,0,TRUE
+72,1.3 descriptives,Age groups partition cohort: Hospitalisation A,776072,776072,TRUE
+72,1.3 descriptives,Age groups partition cohort: Hospitalisation B,776072,776072,TRUE
+72,1.3 descriptives,Age groups partition cohort: Death within 84 days (primary) A,983946,983946,TRUE
+72,1.3 descriptives,Age groups partition cohort: Death within 84 days (primary) B,983946,983946,TRUE
+72,1.3 descriptives,"Age groups partition cohort: Death, unrestricted (sensitivity) A",983947,983947,TRUE
+72,1.3 descriptives,"Age groups partition cohort: Death, unrestricted (sensitivity) B",983947,983947,TRUE
+72,1.3 flowchart,Flowchart core-3 N = eligible,1074796,1074796,TRUE
+72,1.3 flowchart,Excluded invalid timing = 1,1,1,TRUE
+72,1.3 Table 1,Table 1 mortality N / deaths,"983,946 1,033 (0.1%)","983,946 1,033 (0.1%)",TRUE
+72,1.3 Table 1,Table 1 hospitalisation N / events unchanged,"776,072 25,363 (3.3%)","776,072 25,363 (3.3%)",TRUE
+72,1.3 Table 1,Table 1 unknown + invalid + final = eligible (mortality),1074796,1074796,TRUE
+72,1.3 Table 1,Table 1 profile counts sum to N (both columns),776072 983946,776072 983946,TRUE

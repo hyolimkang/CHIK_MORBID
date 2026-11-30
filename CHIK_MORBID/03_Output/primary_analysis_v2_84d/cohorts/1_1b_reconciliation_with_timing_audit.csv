@@ -1,0 +1,7 @@
+quantity,audit_value,revised_value,note
+Original mortality cohort N,983947,983947,identical
+Original recorded deaths,1050,1050,identical
+Deaths within 84 days (events),1033,1033,identical
+Deaths after day 84 (non-events),16,16,identical
+Deaths with invalid timing (excluded),1,1,identical
+84-day cohort N,983949,983946,audit D2 additionally counted 3 EVOLUCAO 4 records (death under investigation) whose death date was > 84 d after onset as non-events; the agreed definition excludes every EVOLUCAO 4 record

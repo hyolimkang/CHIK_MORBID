@@ -1,0 +1,97 @@
+outcome,age_group,profile,cases,events,non_events,marginal_risk_pct_95ci,marginal_rr_95ci,marginal_rd_pp_95ci,displayed_in_figure2
+Hospitalisation,<1,None,5963,1182,4781,19.20 (18.35–20.04),1 (reference),0 (reference),Yes
+Hospitalisation,<1,DM,74,7,67,11.11 (7.06–17.18),0.58 (0.36–0.90),−8.09 (−12.27–−1.94),No (sparse)
+Hospitalisation,<1,HTN,216,11,205,8.42 (5.71–12.25),0.44 (0.30–0.64),−10.77 (−13.61–−6.85),Yes
+Hospitalisation,<1,CKD,11,2,9,23.12 (14.69–34.79),1.20 (0.77–1.81),3.92 (−4.51–15.63),No (sparse)
+Hospitalisation,<1,DM + HTN,73,6,67,12.38 (7.45–19.66),0.64 (0.39–1.03),−6.82 (−11.85–0.54),No (sparse)
+Hospitalisation,<1,DM + CKD,2,0,2,18.99 (6.78–42.09),0.99 (0.35–2.20),−0.20 (−12.49–23.00),No (sparse)
+Hospitalisation,<1,HTN + CKD,3,0,3,19.08 (8.43–36.50),0.99 (0.44–1.90),−0.12 (−10.86–17.22),No (sparse)
+Hospitalisation,<1,DM + HTN + CKD,10,2,8,13.99 (7.41–24.95),0.73 (0.38–1.30),−5.21 (−11.93–5.74),No (sparse)
+Hospitalisation,1–14,None,78775,5310,73465,6.69 (6.54–6.86),1 (reference),0 (reference),Yes
+Hospitalisation,1–14,DM,234,18,216,8.90 (6.60–11.89),1.33 (0.98–1.78),2.21 (−0.12–5.22),Yes
+Hospitalisation,1–14,HTN,236,21,215,7.45 (5.54–9.98),1.11 (0.83–1.49),0.75 (−1.15–3.27),Yes
+Hospitalisation,1–14,CKD,118,22,96,15.64 (11.35–21.28),2.34 (1.70–3.19),8.94 (4.64–14.61),Yes
+Hospitalisation,1–14,DM + HTN,32,4,28,9.99 (6.37–15.40),1.49 (0.95–2.32),3.30 (−0.33–8.74),No (sparse)
+Hospitalisation,1–14,DM + CKD,6,1,5,14.21 (5.63–31.05),2.12 (0.84–4.67),7.52 (−1.05–24.42),No (sparse)
+Hospitalisation,1–14,HTN + CKD,12,1,11,15.08 (7.63–26.78),2.25 (1.14–4.02),8.38 (0.96–20.10),No (sparse)
+Hospitalisation,1–14,DM + HTN + CKD,75,8,67,9.33 (5.86–14.71),1.39 (0.87–2.19),2.64 (−0.84–8.02),No (sparse)
+Hospitalisation,15–39,None,293837,6876,286961,2.36 (2.31–2.42),1 (reference),0 (reference),Yes
+Hospitalisation,15–39,DM,2206,113,2093,5.52 (4.64–6.54),2.33 (1.97–2.77),3.15 (2.28–4.18),Yes
+Hospitalisation,15–39,HTN,7086,281,6805,4.42 (3.90–5.04),1.87 (1.64–2.13),2.06 (1.53–2.67),Yes
+Hospitalisation,15–39,CKD,441,33,408,7.81 (6.02–10.18),3.31 (2.55–4.31),5.45 (3.67–7.82),Yes
+Hospitalisation,15–39,DM + HTN,1003,57,946,6.31 (4.93–8.19),2.67 (2.09–3.48),3.95 (2.58–5.83),Yes
+Hospitalisation,15–39,DM + CKD,38,1,37,8.43 (4.26–16.20),3.57 (1.79–6.88),6.07 (1.88–13.83),No (sparse)
+Hospitalisation,15–39,HTN + CKD,87,12,75,9.18 (5.75–14.46),3.89 (2.44–6.10),6.82 (3.40–12.08),Yes
+Hospitalisation,15–39,DM + HTN + CKD,331,15,316,5.72 (4.07–8.11),2.42 (1.72–3.43),3.36 (1.70–5.74),Yes
+Hospitalisation,40–59,None,200502,4106,196396,2.03 (1.98–2.09),1 (reference),0 (reference),Yes
+Hospitalisation,40–59,DM,5710,185,5525,3.23 (2.85–3.67),1.59 (1.39–1.82),1.20 (0.80–1.65),Yes
+Hospitalisation,40–59,HTN,29481,827,28654,2.86 (2.68–3.06),1.41 (1.31–1.52),0.83 (0.64–1.03),Yes
+Hospitalisation,40–59,CKD,477,24,453,4.85 (3.58–6.59),2.38 (1.75–3.22),2.81 (1.54–4.54),Yes
+Hospitalisation,40–59,DM + HTN,8557,317,8240,3.80 (3.42–4.25),1.87 (1.67–2.09),1.77 (1.38–2.22),Yes
+Hospitalisation,40–59,DM + CKD,101,8,93,7.20 (4.37–11.81),3.54 (2.16–5.78),5.16 (2.35–9.75),No (sparse)
+Hospitalisation,40–59,HTN + CKD,283,19,264,7.68 (5.65–10.51),3.78 (2.78–5.17),5.64 (3.62–8.50),Yes
+Hospitalisation,40–59,DM + HTN + CKD,363,25,338,6.73 (5.10–8.94),3.31 (2.50–4.41),4.69 (3.04–6.92),Yes
+Hospitalisation,60–74,None,69404,1720,67684,2.48 (2.38–2.59),1 (reference),0 (reference),Yes
+Hospitalisation,60–74,DM,3573,154,3419,4.14 (3.64–4.75),1.67 (1.46–1.93),1.66 (1.15–2.29),Yes
+Hospitalisation,60–74,HTN,21944,846,21098,3.84 (3.62–4.08),1.55 (1.44–1.67),1.36 (1.11–1.62),Yes
+Hospitalisation,60–74,CKD,231,15,216,8.24 (6.13–11.19),3.32 (2.45–4.52),5.76 (3.64–8.71),Yes
+Hospitalisation,60–74,DM + HTN,10936,602,10334,5.33 (4.96–5.73),2.15 (1.98–2.34),2.85 (2.46–3.27),Yes
+Hospitalisation,60–74,DM + CKD,70,8,62,10.25 (6.62–15.57),4.13 (2.66–6.29),7.77 (4.15–13.08),No (sparse)
+Hospitalisation,60–74,HTN + CKD,238,41,197,14.51 (11.45–18.18),5.85 (4.61–7.34),12.03 (8.99–15.71),Yes
+Hospitalisation,60–74,DM + HTN + CKD,325,52,273,13.78 (11.15–17.15),5.55 (4.47–6.90),11.30 (8.68–14.64),Yes
+Hospitalisation,≥75,None,19629,940,18689,4.88 (4.61–5.17),1 (reference),0 (reference),Yes
+Hospitalisation,≥75,DM,994,121,873,11.95 (10.27–13.85),2.45 (2.08–2.88),7.07 (5.36–8.99),Yes
+Hospitalisation,≥75,HTN,8131,770,7361,9.38 (8.84–9.99),1.92 (1.77–2.10),4.51 (3.87–5.17),Yes
+Hospitalisation,≥75,CKD,101,28,73,22.50 (16.83–29.60),4.61 (3.42–6.13),17.62 (11.92–24.79),Yes
+Hospitalisation,≥75,DM + HTN,3737,461,3276,12.47 (11.55–13.49),2.56 (2.32–2.81),7.60 (6.61–8.63),Yes
+Hospitalisation,≥75,DM + CKD,45,9,36,21.57 (14.01–31.64),4.42 (2.84–6.52),16.69 (9.09–26.75),No (sparse)
+Hospitalisation,≥75,HTN + CKD,205,58,147,26.37 (21.68–31.44),5.41 (4.39–6.50),21.50 (16.79–26.57),Yes
+Hospitalisation,≥75,DM + HTN + CKD,166,44,122,26.62 (21.51–32.36),5.46 (4.36–6.69),21.74 (16.67–27.51),Yes
+Chikungunya-attributed death,<1,None,7253,41,7212,0.342 (0.252–0.477),1 (reference),0 (reference),Yes
+Chikungunya-attributed death,<1,DM,82,0,82,1.313 (0.890–1.995),3.84 (2.92–5.07),0.971 (0.604–1.545),No (sparse)
+Chikungunya-attributed death,<1,HTN,263,0,263,0.861 (0.624–1.229),2.52 (2.13–2.97),0.519 (0.355–0.771),No (sparse)
+Chikungunya-attributed death,<1,CKD,12,0,12,2.723 (1.423–5.216),7.96 (4.55–13.91),2.381 (1.121–4.805),No (sparse)
+Chikungunya-attributed death,<1,DM + HTN,93,0,93,1.720 (1.239–2.466),5.03 (4.20–6.08),1.378 (0.967–2.020),No (sparse)
+Chikungunya-attributed death,<1,DM + CKD,3,0,3,3.363 (1.211–8.808),9.84 (3.64–24.45),3.021 (0.876–8.397),No (sparse)
+Chikungunya-attributed death,<1,HTN + CKD,4,0,4,4.267 (2.609–7.206),12.48 (8.20–19.12),3.925 (2.324–6.814),No (sparse)
+Chikungunya-attributed death,<1,DM + HTN + CKD,11,0,11,5.402 (3.431–8.695),15.80 (10.70–22.69),5.060 (3.137–8.226),No (sparse)
+Chikungunya-attributed death,1–14,None,100511,42,100469,0.054 (0.043–0.072),1 (reference),0 (reference),Yes
+Chikungunya-attributed death,1–14,DM,291,0,291,0.211 (0.150–0.313),3.88 (2.94–5.15),0.156 (0.101–0.248),No (sparse)
+Chikungunya-attributed death,1–14,HTN,294,0,294,0.138 (0.105–0.192),2.53 (2.14–2.99),0.083 (0.059–0.122),No (sparse)
+Chikungunya-attributed death,1–14,CKD,155,1,154,0.443 (0.241–0.839),8.16 (4.60–14.53),0.389 (0.190–0.780),No (sparse)
+Chikungunya-attributed death,1–14,DM + HTN,44,0,44,0.277 (0.207–0.388),5.10 (4.25–6.20),0.223 (0.161–0.320),No (sparse)
+Chikungunya-attributed death,1–14,DM + CKD,7,0,7,0.552 (0.196–1.516),10.16 (3.67–26.61),0.497 (0.143–1.460),No (sparse)
+Chikungunya-attributed death,1–14,HTN + CKD,14,0,14,0.706 (0.432–1.212),13.01 (8.42–20.42),0.652 (0.384–1.152),No (sparse)
+Chikungunya-attributed death,1–14,DM + HTN + CKD,86,0,86,0.905 (0.578–1.434),16.67 (11.13–24.50),0.851 (0.531–1.365),No (sparse)
+Chikungunya-attributed death,15–39,None,374825,113,374712,0.030 (0.026–0.037),1 (reference),0 (reference),Yes
+Chikungunya-attributed death,15–39,DM,2679,5,2674,0.118 (0.087–0.164),3.89 (2.95–5.17),0.088 (0.058–0.133),No (sparse)
+Chikungunya-attributed death,15–39,HTN,8456,10,8446,0.077 (0.063–0.099),2.54 (2.14–3.00),0.047 (0.034–0.064),Yes
+Chikungunya-attributed death,15–39,CKD,536,1,535,0.251 (0.141–0.464),8.23 (4.62–14.76),0.220 (0.112–0.434),No (sparse)
+Chikungunya-attributed death,15–39,DM + HTN,1163,5,1158,0.156 (0.125–0.203),5.13 (4.26–6.24),0.126 (0.097–0.169),No (sparse)
+Chikungunya-attributed death,15–39,DM + CKD,50,0,50,0.312 (0.114–0.854),10.25 (3.68–27.34),0.282 (0.083–0.823),No (sparse)
+Chikungunya-attributed death,15–39,HTN + CKD,107,1,106,0.401 (0.259–0.658),13.17 (8.49–20.84),0.371 (0.230–0.624),No (sparse)
+Chikungunya-attributed death,15–39,DM + HTN + CKD,414,0,414,0.516 (0.344–0.796),16.93 (11.27–25.20),0.485 (0.314–0.762),No (sparse)
+Chikungunya-attributed death,40–59,None,257921,98,257823,0.038 (0.033–0.045),1 (reference),0 (reference),Yes
+Chikungunya-attributed death,40–59,DM,6895,7,6888,0.149 (0.113–0.202),3.89 (2.95–5.17),0.110 (0.075–0.161),No (sparse)
+Chikungunya-attributed death,40–59,HTN,35152,34,35118,0.097 (0.081–0.120),2.53 (2.14–3.00),0.059 (0.045–0.077),Yes
+Chikungunya-attributed death,40–59,CKD,559,0,559,0.314 (0.179–0.577),8.22 (4.62–14.75),0.276 (0.140–0.536),No (sparse)
+Chikungunya-attributed death,40–59,DM + HTN,10113,23,10090,0.196 (0.162–0.247),5.12 (4.26–6.24),0.158 (0.126–0.205),Yes
+Chikungunya-attributed death,40–59,DM + CKD,120,0,120,0.392 (0.143–1.049),10.24 (3.68–27.21),0.353 (0.105–1.012),No (sparse)
+Chikungunya-attributed death,40–59,HTN + CKD,332,3,329,0.503 (0.328–0.807),13.15 (8.48–20.78),0.465 (0.290–0.764),No (sparse)
+Chikungunya-attributed death,40–59,DM + HTN + CKD,452,3,449,0.646 (0.430–0.992),16.90 (11.26–25.10),0.608 (0.392–0.950),No (sparse)
+Chikungunya-attributed death,60–74,None,89825,91,89734,0.094 (0.082–0.111),1 (reference),0 (reference),Yes
+Chikungunya-attributed death,60–74,DM,4207,9,4198,0.365 (0.278–0.489),3.88 (2.94–5.15),0.271 (0.186–0.390),No (sparse)
+Chikungunya-attributed death,60–74,HTN,25723,52,25671,0.239 (0.205–0.286),2.53 (2.14–2.99),0.144 (0.113–0.187),Yes
+Chikungunya-attributed death,60–74,CKD,269,0,269,0.769 (0.436–1.383),8.16 (4.60–14.55),0.675 (0.340–1.287),No (sparse)
+Chikungunya-attributed death,60–74,DM + HTN,12671,67,12604,0.481 (0.411–0.581),5.10 (4.25–6.21),0.387 (0.319–0.483),Yes
+Chikungunya-attributed death,60–74,DM + CKD,77,0,77,0.957 (0.355–2.530),10.15 (3.67–26.57),0.862 (0.259–2.427),No (sparse)
+Chikungunya-attributed death,60–74,HTN + CKD,252,6,246,1.225 (0.801–1.930),12.99 (8.41–20.40),1.130 (0.709–1.830),No (sparse)
+Chikungunya-attributed death,60–74,DM + HTN + CKD,383,8,375,1.569 (1.059–2.342),16.65 (11.12–24.52),1.475 (0.966–2.241),No (sparse)
+Chikungunya-attributed death,≥75,None,26007,137,25870,0.537 (0.479–0.619),1 (reference),0 (reference),Yes
+Chikungunya-attributed death,≥75,DM,1148,32,1116,2.022 (1.578–2.649),3.76 (2.88–4.94),1.484 (1.036–2.108),Yes
+Chikungunya-attributed death,≥75,HTN,9624,132,9492,1.338 (1.182–1.561),2.49 (2.11–2.93),0.801 (0.636–1.005),Yes
+Chikungunya-attributed death,≥75,CKD,109,10,99,4.088 (2.417–6.970),7.61 (4.42–12.88),3.551 (1.870–6.404),Yes
+Chikungunya-attributed death,≥75,DM + HTN,4295,86,4209,2.629 (2.296–3.121),4.89 (4.09–5.90),2.092 (1.756–2.567),Yes
+Chikungunya-attributed death,≥75,DM + CKD,56,4,52,4.999 (1.961–11.558),9.30 (3.57–21.47),4.461 (1.417–11.010),No (sparse)
+Chikungunya-attributed death,≥75,HTN + CKD,215,12,203,6.256 (4.272–9.244),11.64 (7.82–17.33),5.718 (3.739–8.713),Yes
+Chikungunya-attributed death,≥75,DM + HTN + CKD,189,17,172,7.797 (5.534–10.848),14.51 (10.07–20.15),7.260 (4.990–10.297),Yes
