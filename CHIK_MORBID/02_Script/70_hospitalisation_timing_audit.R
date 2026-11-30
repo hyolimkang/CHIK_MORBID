@@ -18,8 +18,8 @@
 #   DT_SIN_PRI. event_date is NOT used (it substitutes the notification date
 #   when onset is missing); records without an onset date are counted, not
 #   imputed.
-# Age groups: revised paediatric scheme A (<1, 1-14, 15-39, 40-59, 60-74, 75+;
-#   script 68 recommendation).
+# Age groups: final seven groups (<1, 1-4, 5-14, 15-39, 40-59, 60-74, 75+;
+#   approved at checkpoint 1).
 #
 # Descriptive only: no model is refitted, no g-computation is rerun and no
 # manuscript output is changed. Crude and Mantel-Haenszel (age group x sex)
@@ -58,7 +58,7 @@ log70 <- function(...) pm_log("70", ...)
 
 data_path <- "01_Data/chik_sinan_individual_2015_2025.rds"
 raw_dir <- "01_Data/sinan_chik_csv"
-AGE_SCHEME <- "A"                       # revised paediatric age groups (script 68)
+AGE_SCHEME <- "B"                       # final seven age groups (approved at checkpoint 1, D1)
 thresholds <- c(7, 14, 28, 84, 168)     # candidate windows, days from onset
 sparse_n <- 10                          # percentiles not interpreted below 10 valid intervals
 
@@ -83,7 +83,7 @@ wilson <- function(k, n, z = stats::qnorm(0.975)) {
        hi = ifelse(n > 0, 100 * pmin(1, ctr + half), NA_real_))
 }
 f1 <- function(x, d = 1) formatC(x, format = "f", digits = d)
-age_display <- c("<1" = "<1", "1-14" = "1–14", "15-39" = "15–39", "40-59" = "40–59", "60-74" = "60–74", "75+" = "≥75")
+age_display <- c("<1" = "<1", "1-4" = "1–4", "5-14" = "5–14", "1-14" = "1–14", "15-39" = "15–39", "40-59" = "40–59", "60-74" = "60–74", "75+" = "≥75")
 age_levels_rev <- age_schemes[[AGE_SCHEME]]$levels
 
 ## ============================================================
@@ -567,21 +567,20 @@ ecdf_panel <- function(dat, cols, tag, title, subtitle, legend_lab) {
     labs(tag = tag, title = title, subtitle = subtitle,
          x = "Days from symptom onset to admission (pseudo-log scale)", y = "Hospitalisations admitted (cumulative %)") +
     theme_rev(bs) + tag_theme +
-    theme(legend.position = "inside", legend.position.inside = c(0.98, 0.04), legend.justification = c(1, 0),
-          legend.background = element_rect(fill = "white", colour = NA), legend.key.height = unit(2.6, "mm"),
-          legend.text = element_text(size = bs - 1),
+    theme(legend.position = "bottom", legend.justification = "left", legend.key.height = unit(2.6, "mm"),
+          legend.text = element_text(size = bs - 1.2), legend.margin = margin(0, 0, 0, 0),
           panel.grid.major.y = element_line(linewidth = 0.2, colour = grid_col)) +
-    guides(colour = guide_legend(ncol = 1, override.aes = list(linewidth = 0.8)))
+    guides(colour = guide_legend(ncol = 3, override.aes = list(linewidth = 0.8)))
 }
 Hv <- dplyr::filter(H, valid)
 b_data <- purrr::map_dfr(age_levels_rev, function(a) ecdf_grid(Hv$days_to_adm[Hv$age_group_rev == a], a)) |>
   dplyr::mutate(group = factor(group, levels = age_levels_rev))
-age_cols <- setNames(c("#9E0142", "#F46D43", "#ABDDA4", "#66C2A5", "#3288BD", "#5E4FA2"), age_levels_rev)
+age_cols <- setNames(c("#9E0142", "#D53E4F", "#F46D43", "#ABDDA4", "#66C2A5", "#3288BD", "#5E4FA2")[seq_along(age_levels_rev)], age_levels_rev)
 lab_b <- setNames(sprintf("%s (n = %s)", age_display[age_levels_rev],
                           fmt_int(by_age$n_valid_interval[match(age_levels_rev, by_age$age_group_rev)])), age_levels_rev)
 readr::write_csv(b_data, file.path(fd_dir, "fig_panelB_ecdf_by_age_group.csv"))
 p_b <- ecdf_panel(b_data, age_cols, tag = "B", title = "By age group",
-                  subtitle = "Revised paediatric age groups; conditional on hospitalisation", legend_lab = lab_b)
+                  subtitle = "Seven age groups; conditional on hospitalisation", legend_lab = lab_b)
 
 c_data <- purrr::map_dfr(core_profile_levels, function(p) ecdf_grid(Hv$days_to_adm[Hv$core_profile == p], p)) |>
   dplyr::mutate(group = factor(group, levels = core_profile_levels))
@@ -618,7 +617,7 @@ p_d <- ggplot(d_data, aes(factor(year_num), prop, fill = timing_class)) +
   guides(fill = guide_legend(nrow = 1))
 
 fig <- patchwork::wrap_plots(list(p_a, p_b, p_c, p_d), ncol = 2, widths = c(1, 1), heights = c(1, 1.08))
-save_figure(fig, "Figure_hospitalisation_timing_audit", width = 183, height = 170, dir = fig_dir,
+save_figure(fig, "Figure_hospitalisation_timing_audit", width = 183, height = 190, dir = fig_dir,
             formats = c("pdf", "png"))
 add_check("7 figure", "Figure files written (pdf, png)", "TRUE,TRUE",
           paste(file.exists(file.path(fig_dir, c("Figure_hospitalisation_timing_audit.pdf",
@@ -657,7 +656,7 @@ leg_fig <- paste0(
   "(DT_SIN_PRI); the notification date is never substituted for a missing onset date. (A) Daily distribution over days 0–",
   x_hist, " for the ", fmt_int(n_v), " hospitalisations with both dates and admission on or after onset; ", fmt_int(n_tail),
   " admissions after day ", x_hist, " are not drawn but are included in the summary statistics. (B, C) Cumulative percentage ",
-  "admitted by days since onset, by revised age group and by multimorbidity profile, on a pseudo-logarithmic day axis; dashed ",
+  "admitted by days since onset, by age group (seven groups) and by multimorbidity profile, on a pseudo-logarithmic day axis; dashed ",
   "lines mark 7, 14, 28, 84 and 168 days. Curves are conditional on hospitalisation and are not cumulative incidence curves. ",
   "(D) Completeness of the admission date and validity of the interval among hospitalisations, by year of symptom onset ",
   "(notification year when onset is missing, as in the cohort definition). Descriptive and unadjusted.")

@@ -843,7 +843,7 @@ p_b <- ggplot(b_data, aes(days, cum_pct)) +
   geom_vline(xintercept = c(84, 168), linetype = "22", linewidth = 0.3, colour = ink_soft) +
   geom_step(direction = "hv", linewidth = 0.55, colour = ccol[["chik"]]) +
   geom_point(data = b_marks, size = 1.6, shape = 21, fill = "white", colour = ink, stroke = 0.5) +
-  geom_text(data = b_marks, aes(label = label), hjust = -0.12, vjust = 1.6, size = 2.3, family = "Arial", colour = ink) +
+  geom_text(data = b_marks, aes(label = label), hjust = -0.15, vjust = 2.4, size = 2.3, family = "Arial", colour = ink) +
   scale_x_continuous(breaks = seq(0, x_max_all, 28), limits = c(0, x_max_all), expand = expansion(mult = c(0.01, 0.02))) +
   scale_y_continuous(breaks = seq(0, 100, 25), labels = function(x) paste0(x, "%"), limits = c(0, 100),
                      expand = expansion(mult = c(0, 0.02))) +
@@ -894,7 +894,7 @@ p_c <- ggplot(c_counts) +
                      expand = expansion(mult = c(0, 0))) +
   coord_cartesian(xlim = c(0, 1), ylim = c(max(row_pos) + 0.5, min(row_pos) - 1.2), clip = "off") +
   scale_fill_manual(values = tcol, drop = FALSE, name = NULL) +
-  labs(tag = "C", title = "Timing of death by comorbidity profile",
+  labs(tag = "C", title = "Timing of death by multimorbidity profile",
        subtitle = "Share of recorded chikungunya-attributed deaths\n† fewer than 10 deaths",
        x = "Recorded deaths in profile (%)", y = NULL) +
   theme_rev(bs) + tag_theme +
@@ -915,7 +915,7 @@ d_marks <- tidyr::expand_grid(days = c(84, 168), group = c(lab_chik, lab_other))
                                  vapply(days, function(t) cum_at(vo, t), numeric(1))))
 readr::write_csv(d_data, file.path(fd_dir, "fig_main_panelD_ecdf_by_attribution.csv"))
 readr::write_csv(d_marks, file.path(fd_dir, "fig_main_panelD_markers.csv"))
-d_note <- sprintf("Within 84 d: %s%% vs %s%%\nWithin 168 d: %s%% vs %s%%\n(chikungunya vs other cause)",
+d_note <- sprintf("Within 84 d: %s%% vs %s%%\nWithin 168 d: %s%% vs %s%%",
                   f1(cum_at(vc, 84)), f1(cum_at(vo, 84)), f1(cum_at(vc, 168)), f1(cum_at(vo, 168)))
 p_d <- ggplot(d_data, aes(days, cum_pct, colour = group)) +
   geom_vline(xintercept = c(84, 168), linetype = "22", linewidth = 0.3, colour = ink_soft) +
@@ -931,8 +931,8 @@ p_d <- ggplot(d_data, aes(days, cum_pct, colour = group)) +
        subtitle = "Deaths with valid dates;\ndescriptive and unadjusted",
        x = "Days from symptom onset to death", y = "Recorded deaths (cumulative %)") +
   theme_rev(bs) + tag_theme +
-  theme(legend.position = "inside", legend.position.inside = c(0.97, 0.50), legend.justification = c(1, 0.5),
-        legend.background = element_rect(fill = "white", colour = NA),
+  theme(legend.position = "bottom", legend.justification = "left", legend.key.size = unit(2.8, "mm"),
+        legend.text = element_text(size = bs - 0.8),
         panel.grid.major.y = element_line(linewidth = 0.2, colour = grid_col)) +
   guides(colour = guide_legend(ncol = 1, override.aes = list(linewidth = 0.8)))
 

@@ -290,21 +290,27 @@ pm_age_table <- function(s, model_id, outcome) {
 
 ## Six within-count contrasts; pointwise 95% and Bonferroni-simultaneous
 ## (6 contrasts per outcome, 1 - 0.05/6) intervals from shared draws.
+## Draw vectors are named *_draws so that no tibble column can shadow them
+## (2026-12 correction: the RR draw vector was named `rr`, the same as the
+## point-estimate column, so rr_lower/rr_upper took quantiles of the scalar
+## point estimate; RD columns were unaffected).
 pm_contrasts <- function(s, model_id, outcome, support) {
   a_s <- 0.05 / nrow(contrast_defs)
   purrr::pmap_dfr(contrast_defs, function(group, profile_a, profile_b) {
-    rd <- 100 * (s$draws[, profile_a] - s$draws[, profile_b])
-    rr <- s$draws[, profile_a] / s$draws[, profile_b]
+    rd_draws <- 100 * (s$draws[, profile_a] - s$draws[, profile_b])
+    rr_draws <- s$draws[, profile_a] / s$draws[, profile_b]
     sa <- support[support$core_profile == profile_a, ]; sb <- support[support$core_profile == profile_b, ]
     dplyr::tibble(
       outcome = outcome, model_id = model_id, group = group, profile_a = profile_a, profile_b = profile_b,
       contrast = paste(profile_a, "vs", profile_b),
       risk_a_pct = 100 * s$point[[profile_a]], risk_b_pct = 100 * s$point[[profile_b]],
       rd_pp = 100 * (s$point[[profile_a]] - s$point[[profile_b]]),
-      rd_lower_pp = qq(rd, 0.025), rd_upper_pp = qq(rd, 0.975),
-      rd_lower_simult_pp = qq(rd, a_s / 2), rd_upper_simult_pp = qq(rd, 1 - a_s / 2),
-      rr = s$point[[profile_a]] / s$point[[profile_b]], rr_lower = qq(rr, 0.025), rr_upper = qq(rr, 0.975),
-      prop_draws_rd_gt0 = mean(rd > 0),
+      rd_lower_pp = qq(rd_draws, 0.025), rd_upper_pp = qq(rd_draws, 0.975),
+      rd_lower_simult_pp = qq(rd_draws, a_s / 2), rd_upper_simult_pp = qq(rd_draws, 1 - a_s / 2),
+      rr = s$point[[profile_a]] / s$point[[profile_b]],
+      rr_lower = qq(rr_draws, 0.025), rr_upper = qq(rr_draws, 0.975),
+      rr_lower_simult = qq(rr_draws, a_s / 2), rr_upper_simult = qq(rr_draws, 1 - a_s / 2),
+      prop_draws_rd_gt0 = mean(rd_draws > 0),
       n_cases_a = sa$n_cases, n_events_a = sa$n_events, n_cases_b = sb$n_cases, n_events_b = sb$n_events,
       sparse = min(sa$n_events, sb$n_events) < 10)
   })

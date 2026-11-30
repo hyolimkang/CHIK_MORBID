@@ -1,0 +1,287 @@
+script,section,check,pass,detail
+72_v2_cohorts_tables,1.1 cohorts,Eligible core-3 population,TRUE,expected 1074796 | observed 1074796
+72_v2_cohorts_tables,1.2 hospitalisation,Hospitalisation cohort N / events (unchanged),TRUE,expected 776072 25363 | observed 776072 25363
+72_v2_cohorts_tables,1.1 cohorts,Original (unrestricted) mortality cohort N / deaths,TRUE,expected 983947 1050 | observed 983947 1050
+72_v2_cohorts_tables,1.1 cohorts,84-day mortality cohort N / events,TRUE,expected 983946 1033 | observed 983946 1033
+72_v2_cohorts_tables,1.1 cohorts,Original died_from_chik preserved (identical to default pm_build_cohorts),TRUE,expected TRUE | observed TRUE
+72_v2_cohorts_tables,1.1 cohorts,"Chikungunya deaths within 0-84 days (audit: 1,033)",TRUE,expected 1033 | observed 1033
+72_v2_cohorts_tables,1.1 cohorts,"Chikungunya deaths after day 84, reclassified as non-events (audit: 16)",TRUE,expected 16 | observed 16
+72_v2_cohorts_tables,1.1 cohorts,"Chikungunya deaths with invalid/missing timing, excluded (audit: 1)",TRUE,expected 1 | observed 1
+72_v2_cohorts_tables,1.1 cohorts,Deaths with missing onset or death date,TRUE,expected 0 | observed 0
+72_v2_cohorts_tables,1.1 cohorts,Within + late + invalid = original deaths,TRUE,expected 1050 | observed 1050
+72_v2_cohorts_tables,1.1 cohorts,84-day cohort = original cohort minus invalid-timing records,TRUE,expected 983946 | observed 983946
+72_v2_cohorts_tables,1.1 cohorts,84-day cohort is a subset of the original mortality cohort,TRUE,expected TRUE | observed TRUE
+72_v2_cohorts_tables,1.1 cohorts,Records whose outcome differs between endpoints (both cohorts) = late deaths,TRUE,expected 16 | observed 16
+72_v2_cohorts_tables,1.1 cohorts,Day 0 deaths retained as events,TRUE,expected TRUE | observed TRUE
+72_v2_cohorts_tables,1.1 cohorts,Cured cases retained regardless of closure date (all EVOLUCAO 1 are non-events),TRUE,expected TRUE | observed TRUE
+72_v2_cohorts_tables,1.1 cohorts,Interval computed from date_onset (no event_date substitution): deaths with onset missing,TRUE,expected 0 | observed 0
+72_v2_cohorts_tables,1.1 audit,Audit D2 N - EVOLUCAO 4 deaths after day 84 = revised N,TRUE,expected 983946 | observed 983946
+72_v2_cohorts_tables,1.1 audit,EVOLUCAO 4 deaths after day 84 (difference vs audit D2),TRUE,expected 3 | observed 3
+72_v2_cohorts_tables,1.1 audit,Profile events equal audit D2 (all 8),TRUE,"expected 511,52,227,12,178,4,22,27 | observed 511,52,227,12,178,4,22,27"
+72_v2_cohorts_tables,1.1 windows,Every 84-day-cohort record has a file snapshot date,TRUE,expected 0 | observed 0
+72_v2_cohorts_tables,1.1 windows,Records with < 84 days between onset and file snapshot,TRUE,expected 0 | observed 0
+72_v2_cohorts_tables,1.3 descriptives,Age groups partition cohort: Hospitalisation A,TRUE,expected 776072 | observed 776072
+72_v2_cohorts_tables,1.3 descriptives,Age groups partition cohort: Hospitalisation B,TRUE,expected 776072 | observed 776072
+72_v2_cohorts_tables,1.3 descriptives,Age groups partition cohort: Death within 84 days (primary) A,TRUE,expected 983946 | observed 983946
+72_v2_cohorts_tables,1.3 descriptives,Age groups partition cohort: Death within 84 days (primary) B,TRUE,expected 983946 | observed 983946
+72_v2_cohorts_tables,1.3 descriptives,"Age groups partition cohort: Death, unrestricted (sensitivity) A",TRUE,expected 983947 | observed 983947
+72_v2_cohorts_tables,1.3 descriptives,"Age groups partition cohort: Death, unrestricted (sensitivity) B",TRUE,expected 983947 | observed 983947
+72_v2_cohorts_tables,1.3 flowchart,Flowchart core-3 N = eligible,TRUE,expected 1074796 | observed 1074796
+72_v2_cohorts_tables,1.3 flowchart,Excluded invalid timing = 1,TRUE,expected 1 | observed 1
+72_v2_cohorts_tables,1.3 Table 1,Table 1 mortality N / deaths,TRUE,"expected 983,946 1,033 (0.1%) | observed 983,946 1,033 (0.1%)"
+72_v2_cohorts_tables,1.3 Table 1,Table 1 hospitalisation N / events unchanged,TRUE,"expected 776,072 25,363 (3.3%) | observed 776,072 25,363 (3.3%)"
+72_v2_cohorts_tables,1.3 Table 1,Table 1 unknown + invalid + final = eligible (mortality),TRUE,expected 1074796 | observed 1074796
+72_v2_cohorts_tables,1.3 Table 1,Table 1 profile counts sum to N (both columns),TRUE,expected 776072 983946 | observed 776072 983946
+73_v2_age_groups_calibration,0 cohorts,Hospitalisation N / events,TRUE,expected 776072 25363 | observed 776072 25363
+73_v2_age_groups_calibration,0 cohorts,84-day mortality N / events,TRUE,expected 983946 1033 | observed 983946 1033
+73_v2_age_groups_calibration,0 cohorts,Cohorts are row subsets of the eligible set,TRUE,expected TRUE | observed TRUE
+73_v2_age_groups_calibration,2.1 age codes,Raw NU_IDADE_N row-aligned and decodes to cleaned age_years exactly,TRUE,expected TRUE | observed TRUE
+73_v2_age_groups_calibration,2.1 age codes,Age-code rows identical to eligible set,TRUE,expected TRUE | observed TRUE
+73_v2_age_groups_calibration,2.1 age codes,Unparseable age codes,TRUE,expected 0 | observed 0
+73_v2_age_groups_calibration,2.1 age codes,Birth-year consistency for ages >= 1 year (% of available),TRUE,expected 100.0 | observed 100.0
+73_v2_age_groups_calibration,2.1 support,Age x profile cells sum to cohort: Hospitalisation A,TRUE,expected 776072 | observed 776072
+73_v2_age_groups_calibration,2.1 support,Age x profile cells sum to cohort: Hospitalisation B,TRUE,expected 776072 | observed 776072
+73_v2_age_groups_calibration,2.1 support,Age x profile cells sum to cohort: Death within 84 days A,TRUE,expected 983946 | observed 983946
+73_v2_age_groups_calibration,2.1 support,Age x profile cells sum to cohort: Death within 84 days B,TRUE,expected 983946 | observed 983946
+73_v2_age_groups_calibration,2.1 support,"Scheme B (1-4, 5-14) collapses exactly to scheme A (1-14)",TRUE,expected TRUE | observed TRUE
+73_v2_age_groups_calibration,2.2 models,Reconstructed H2 matches hospitalisation cohort outcome,TRUE,expected TRUE | observed TRUE
+73_v2_age_groups_calibration,2.2 calibration,"hospitalisation_H2 - total observed = total expected (logistic GAM, rel. diff < 1e-6)",TRUE,expected TRUE | observed TRUE
+73_v2_age_groups_calibration,2.2 calibration,"H2_logage - total observed = total expected (logistic GAM, rel. diff < 1e-6)",TRUE,expected TRUE | observed TRUE
+73_v2_age_groups_calibration,2.2 calibration,"H0_84d - total observed = total expected (logistic GAM, rel. diff < 1e-6)",TRUE,expected TRUE | observed TRUE
+73_v2_age_groups_calibration,2.2 calibration,"H0_84d_k20 - total observed = total expected (logistic GAM, rel. diff < 1e-6)",TRUE,expected TRUE | observed TRUE
+73_v2_age_groups_calibration,2.2 calibration,"H0_84d_logage - total observed = total expected (logistic GAM, rel. diff < 1e-6)",TRUE,expected TRUE | observed TRUE
+73_v2_age_groups_calibration,2.2 infant HTN,Infant HTN records by age code: exactly 1 day / other / total,TRUE,"expected 214,207,421 | observed 214,207,421"
+73_v2_age_groups_calibration,2.2 infant HTN,Concentration shares sum to 100 within each dimension and equal n / total,TRUE,expected TRUE | observed TRUE
+73_v2_age_groups_calibration,2.2 infant HTN,Diagnostic refit excludes exactly the 1-day-coded hospitalisation records,TRUE,expected 774263 | observed 774263
+74_v2_fit_standardise,1 cohorts,Hospitalisation N / events,TRUE,expected 776072 25363 | observed 776072 25363
+74_v2_fit_standardise,1 cohorts,84-day mortality N / events,TRUE,expected 983946 1033 | observed 983946 1033
+74_v2_fit_standardise,1 cohorts,log_age = log1p(age_years) in both cohorts,TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,2 comparability,All compared fits use their full cohort with the identical outcome vector,TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,2 comparability,Same family/link/method/unit weights/no offset across compared fits,TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,2 comparability,mgcv log-likelihood = Bernoulli log-likelihood recomputed from fitted values (abs diff < 1e-6),TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,2 comparability,AIC = -2 logLik + 2 EDF for every fit (abs diff < 1e-6),TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,3 models,Final mortality fit reproduces the checkpoint-1 log-age diagnostic fit (max |coef diff| < 1e-8),TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,3 models,"H2 original draws: 4,000 x coefficient names identical",TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,3 models,Both models converged with positive-definite covariance,TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,5 identities,"Overall = weighted age-specific, point estimates (max abs < 1e-12)",TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,5 identities,"Overall = weighted age-specific, every one of 4,000 draws (max abs < 1e-12)",TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,5 identities,"All probabilities in (0, 1); no non-finite draws",TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,5 identities,Frequency-weighted = individual-level standardisation (rel. diff < 1e-8),TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,5 identities,Overall point estimate inside its 95% CI (all 16),TRUE,expected 16 | observed 16
+74_v2_fit_standardise,5 identities,Overall RR = risk / risk(None) and RD = 100 x (risk - risk(None)) (< 1e-12),TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,5 identities,Age-specific RR = ratio and RD = difference of age-specific risks (< 1e-10),TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,5 identities,"Within-count RD = difference of overall marginal risks (pp, < 1e-10)",TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,5 identities,Simultaneous (Bonferroni) intervals contain pointwise intervals,TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,5 identities,Age groups: target sizes sum to cohort N (both models),TRUE,"expected 776072,983946 | observed 776072,983946"
+74_v2_fit_standardise,5 hospitalisation,H2 overall risk CI equal to canonical (rel. diff < 1e-9),TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,5 hospitalisation,H2 overall RR CI equal to canonical (rel. diff < 1e-9),TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,5 hospitalisation,H2 overall risk point equal to canonical (rel. diff < 1e-6),TRUE,expected TRUE | observed TRUE
+74_v2_fit_standardise,6 comparison,Hospitalisation estimates unchanged vs original (max |RR change| < 1e-6 %),TRUE,expected TRUE | observed TRUE
+75_v2_sensitivity,0 cohorts,Identical cohort: unrestricted endpoint on the 84-day cohort rows,TRUE,"expected 983946,1049 | observed 983946,1049"
+75_v2_sensitivity,0 cohorts,Identical cohort rows = 84-day cohort rows,TRUE,expected TRUE | observed TRUE
+75_v2_sensitivity,0 cohorts,Records coded exactly 1 day (eligible / hosp / 84-day),TRUE,"expected 2645,1809 | observed 2645,1809"
+75_v2_sensitivity,1 comparators,Original H0 draws: names match reconstructed model; no sign flips,TRUE,expected TRUE | observed TRUE
+75_v2_sensitivity,2 fits,Cached fit matches its target data: M_84d_lin,TRUE,expected TRUE | observed TRUE
+75_v2_sensitivity,2 fits,Cached fit matches its target data: H_H2_log,TRUE,expected TRUE | observed TRUE
+75_v2_sensitivity,2 fits,Cached fit matches its target data: H_H2_excl1day,TRUE,expected TRUE | observed TRUE
+75_v2_sensitivity,3 identities,"Overall = weighted age-specific for every sensitivity model (point and every draw, < 1e-12)",TRUE,expected TRUE | observed TRUE
+75_v2_sensitivity,3 identities,"All sensitivity probabilities in (0, 1) and targets complete",TRUE,expected TRUE | observed TRUE
+75_v2_sensitivity,3 identities,"Original H0 (unrestricted, age) on scheme B reproduces canonical overall CIs (rel. < 1e-9)",TRUE,expected TRUE | observed TRUE
+76_v2_corrections_diagnostics,0 tests,"Regression tests (name shadowing, CI = draw quantiles, vectorised pct)",TRUE,expected 9 | observed 9
+76_v2_corrections_diagnostics,A correction,Primary contrasts: RR point estimates unchanged (max abs diff < 1e-12),TRUE,expected TRUE | observed TRUE
+76_v2_corrections_diagnostics,A correction,"Primary contrasts: RD point estimates, pointwise and simultaneous CIs unchanged (< 1e-12)",TRUE,expected TRUE | observed TRUE
+76_v2_corrections_diagnostics,A correction,Primary contrasts: RR intervals with zero width (was 12/12),TRUE,expected 0 | observed 0
+76_v2_corrections_diagnostics,A correction,Sensitivity contrasts: RR points and all RD columns unchanged (< 1e-12),TRUE,expected TRUE | observed TRUE
+76_v2_corrections_diagnostics,A correction,Sensitivity contrasts: RR intervals with zero width (was 108/108),TRUE,expected 0 | observed 0
+76_v2_corrections_diagnostics,A correction,Primary RR limits = 2.5%/97.5% quantiles of paired draw-level RRs (independent recomputation),TRUE,expected 0 | observed 0
+76_v2_corrections_diagnostics,A correction,Overall and age-specific estimates unchanged (recomputed overall table equals estimates file),TRUE,expected TRUE | observed TRUE
+76_v2_corrections_diagnostics,A correction,Original analysis: recomputed RD CIs match the validated file (rel. < 1e-6),TRUE,expected TRUE | observed TRUE
+76_v2_corrections_diagnostics,A correction,Original analysis file had degenerate RR CIs (rr_lower = rr = rr_upper),TRUE,expected 12 | observed 12
+76_v2_corrections_diagnostics,B registry,Target n in registry = rows of the stated target (all models),TRUE,expected TRUE | observed TRUE
+76_v2_corrections_diagnostics,C infant,Eligible population rebuilt for data-quality checks,TRUE,expected 1074796 | observed 1074796
+76_v2_corrections_diagnostics,C infant,Eligible infants with HTN recorded,TRUE,expected 421 | observed 421
+76_v2_corrections_diagnostics,D k20,Log-age k = 20 fit uses the 84-day cohort and the log-age scale,TRUE,expected TRUE | observed TRUE
+76_v2_corrections_diagnostics,E draws,"Extended draw sets: 20,000 draws, point estimates identical to the primary",TRUE,expected TRUE | observed TRUE
+76_v2_corrections_diagnostics,E draws,Extended draws: overall = weighted age-specific for every draw (< 1e-12),TRUE,expected TRUE | observed TRUE
+76_v2_corrections_diagnostics,F recovery,Recovered H_H2_age1plus object reproduces the saved point estimates (< 1e-9),TRUE,expected TRUE | observed TRUE
+77_v2_figures_tables,0 inputs,Overall rows (2 models x 8 profiles),TRUE,expected 16 | observed 16
+77_v2_figures_tables,0 inputs,Age-specific rows (2 models x 7 groups x 8 profiles),TRUE,expected 112 | observed 112
+77_v2_figures_tables,0 inputs,Within-count RR CIs are non-degenerate (corrected file),TRUE,expected 12 | observed 12
+77_v2_figures_tables,Figure 1,Sparse (< 10 events) profiles,TRUE,expected mortality_H0_84d DM+CKD | observed mortality_H0_84d DM+CKD
+77_v2_figures_tables,Figure 2,Display flag = (None or >= 10 events and >= 10 non-events) and not an infant comorbidity profile,TRUE,expected TRUE | observed TRUE
+77_v2_figures_tables,Figure 2,"Points drawn = displayed cells (A, B, C)",TRUE,"expected 22,19,18 | observed 22,19,18"
+77_v2_figures_tables,Figure 2,"Panels A and B: identical y range, y breaks and x range",TRUE,expected TRUE | observed TRUE
+77_v2_figures_tables,Figure 2,"None estimates identical in A and B; None shown in all 7 age groups of A, B and C",TRUE,expected TRUE | observed TRUE
+77_v2_figures_tables,Figure 2,"Only None displayed at < 1 year (A, B, C)",TRUE,expected TRUE | observed TRUE
+77_v2_figures_tables,Figure 2,Lines join adjacent displayed age groups only,TRUE,expected TRUE | observed TRUE
+77_v2_figures_tables,Figure 3,"RD = difference of Figure 1 marginal absolute risks (pp, < 1e-10)",TRUE,expected TRUE | observed TRUE
+77_v2_figures_tables,ST4,Every sensitivity model has a label,TRUE,expected 0 | observed 0
+77_v2_figures_tables,Supplementary,Copied flowchart and audit figures (pdf + png),TRUE,expected 8 | observed 8
+77_v2_figures_tables,Table 2,Every Table 2 column mapped to Figure 1 or ST1,TRUE,expected 0 | observed 0
+77_v2_figures_tables,Cross-output,"Figure 1 plotted values = estimate files (risk, RR, RD and CIs; < 1e-12)",TRUE,expected TRUE | observed TRUE
+77_v2_figures_tables,Cross-output,Figure 2 plotted values = age-specific estimate file (< 1e-12),TRUE,expected TRUE | observed TRUE
+77_v2_figures_tables,Cross-output,ST1 and ST2 reproduce the estimate files (< 1e-12),TRUE,expected TRUE | observed TRUE
+77_v2_figures_tables,Cross-output,ST1 counts sum to cohort N and events,TRUE,"expected 776072,25363,983946,1033 | observed 776072,25363,983946,1033"
+77_v2_figures_tables,Cross-output,"All main and supplementary PNGs are high resolution (>= 3,000 px wide)",TRUE,expected TRUE | observed TRUE
+tests/test_primary_models_functions,T1,No tibble/mutate/summarise column shadows a local variable in 12 pm_* functions,TRUE,
+tests/test_primary_models_functions,T2,Positive control: detector flags the pre-correction pm_contrasts pattern,TRUE,buggy: column 'rr_lower' uses shadowed name(s) rr | buggy: column 'rr_upper' uses shadowed name(s) rr
+tests/test_primary_models_functions,T3,pm_contrasts: RR limits equal quantiles of paired draw-level RRs,TRUE,TRUE
+tests/test_primary_models_functions,T3,pm_contrasts: RR intervals have non-zero width and contain the point estimate,TRUE,TRUE
+tests/test_primary_models_functions,T3,pm_contrasts: RR point estimate = ratio of point risks; RD limits = quantiles of draw-level RDs,TRUE,TRUE
+tests/test_primary_models_functions,T3,pm_contrasts: simultaneous intervals contain pointwise intervals (RD and RR),TRUE,TRUE
+tests/test_primary_models_functions,T3,pm_overall_table: risk and RR limits equal draw quantiles; non-zero width for non-reference profiles,TRUE,FALSE
+tests/test_primary_models_functions,T3,pm_age_table: age-specific risk and RR limits equal draw quantiles,TRUE,TRUE
+tests/test_primary_models_functions,T4,Vectorised pct(): count / scalar total gives distinct shares summing to 100,TRUE,TRUE
+78_v2_final_verification,A cohorts,"Eligible 1,074,796",TRUE,1074796
+78_v2_final_verification,A cohorts,"Hospitalisation cohort 776,072 / 25,363",TRUE,
+78_v2_final_verification,A cohorts,"84-day mortality cohort 983,946 / 1,033",TRUE,
+78_v2_final_verification,A cohorts,"Unrestricted mortality cohort 983,947 / 1,050 (sensitivity)",TRUE,
+78_v2_final_verification,A cohorts,16 late deaths reclassified as non-events; 1 invalid-timing death excluded,TRUE,
+78_v2_final_verification,A cohorts,EVOLUCAO 4/9/blank excluded; EVOLUCAO 1/3 non-events,TRUE,
+78_v2_final_verification,A cohorts,Flowchart attrition matches cohorts,TRUE,
+78_v2_final_verification,A cohorts,Table 1 final N and events,TRUE,
+78_v2_final_verification,B reconciliation,Profile cases/events equal estimate support file: hosp,TRUE,
+78_v2_final_verification,B reconciliation,Table 1 profile counts equal cohort: hosp,TRUE,
+78_v2_final_verification,B reconciliation,Profile cases/events equal estimate support file: death84,TRUE,
+78_v2_final_verification,B reconciliation,Table 1 profile counts equal cohort: death84,TRUE,
+78_v2_final_verification,B reconciliation,Age x profile cases/events equal estimates (seven groups): hosp,TRUE,
+78_v2_final_verification,B reconciliation,Age x profile cases/events equal estimates (seven groups): death84,TRUE,
+78_v2_final_verification,C identities,"Overall = weighted age-specific, point: hospitalisation_H2",TRUE,
+78_v2_final_verification,C identities,"Overall = weighted age-specific, every draw: hospitalisation_H2",TRUE,4000 draws
+78_v2_final_verification,C identities,"Probabilities in (0, 1), finite: hospitalisation_H2",TRUE,
+78_v2_final_verification,D CIs,Overall risk point and CI = saved draws: hospitalisation_H2,TRUE,
+78_v2_final_verification,D CIs,Overall RR and RD CIs = quantiles of paired draws: hospitalisation_H2,TRUE,
+78_v2_final_verification,D CIs,Age-specific risk and RR point/CIs = saved draws ( 56 cells): hospitalisation_H2,TRUE,
+78_v2_final_verification,D CIs,Within-count RD and corrected RR CIs (pointwise and simultaneous) = saved draws: hospitalisation_H2,TRUE,
+78_v2_final_verification,D CIs,Within-count RR intervals non-degenerate: hospitalisation_H2,TRUE,
+78_v2_final_verification,C identities,"Overall = weighted age-specific, point: mortality_H0_84d",TRUE,
+78_v2_final_verification,C identities,"Overall = weighted age-specific, every draw: mortality_H0_84d",TRUE,4000 draws
+78_v2_final_verification,C identities,"Probabilities in (0, 1), finite: mortality_H0_84d",TRUE,
+78_v2_final_verification,D CIs,Overall risk point and CI = saved draws: mortality_H0_84d,TRUE,
+78_v2_final_verification,D CIs,Overall RR and RD CIs = quantiles of paired draws: mortality_H0_84d,TRUE,
+78_v2_final_verification,D CIs,Age-specific risk and RR point/CIs = saved draws ( 56 cells): mortality_H0_84d,TRUE,
+78_v2_final_verification,D CIs,Within-count RD and corrected RR CIs (pointwise and simultaneous) = saved draws: mortality_H0_84d,TRUE,
+78_v2_final_verification,D CIs,Within-count RR intervals non-degenerate: mortality_H0_84d,TRUE,
+78_v2_final_verification,E identities,Overall RR = risk ratio and RD = risk difference (all 16),TRUE,
+78_v2_final_verification,E identities,Age-specific RR/RD = ratio/difference of age-specific risks,TRUE,
+78_v2_final_verification,E identities,Within-count RD = difference and RR = ratio of overall marginal risks,TRUE,
+78_v2_final_verification,F sensitivity,Registry covers every saved sensitivity draw set,TRUE,
+78_v2_final_verification,F sensitivity,Registry target_n = rows of the target population = standardisation n_target (all models),TRUE,
+78_v2_final_verification,F sensitivity,Model-fitting n distinguished from target n (primary-on-restricted-target rows: fit_n > target_n),TRUE,
+78_v2_final_verification,F sensitivity,Every sensitivity model: overall = weighted age-specific (point and every draw),TRUE,
+78_v2_final_verification,F sensitivity,Sensitivity overall RR CIs = quantiles of saved draws (all models),TRUE,
+78_v2_final_verification,F sensitivity,Sensitivity within-count RR intervals non-degenerate (108),TRUE,
+78_v2_final_verification,F sensitivity,Comparators of restricted-target refits use the same target,TRUE,
+78_v2_final_verification,F sensitivity,Original-analysis cell (M_unr_lin) reproduces the validated canonical overall CIs (rel. < 1e-9),TRUE,
+78_v2_final_verification,G cross-output,"Figure 1 values = overall estimate files (risk, RR, RD and CIs)",TRUE,
+78_v2_final_verification,G cross-output,"Figure 1 displayed text reproduces the estimates rounded to one decimal (death risk and RD per 10,000)",TRUE,
+78_v2_final_verification,G cross-output,Figure 2 values = age-specific estimates; only displayed cells drawn; None only at <1,TRUE,
+78_v2_final_verification,G cross-output,Figure 2: Panels A and B carry identical None estimates,TRUE,
+78_v2_final_verification,G cross-output,Figure 3 RD = difference of Figure 1 marginal absolute risks (exact),TRUE,
+78_v2_final_verification,G cross-output,"Figure 3 values = within-count estimate file (RD, CIs, simultaneous CIs, corrected RR CIs)",TRUE,
+78_v2_final_verification,G cross-output,"Figure 3 displayed text = RDs rounded to one decimal (hospitalisation pp; death per 10,000)",TRUE,
+78_v2_final_verification,G cross-output,ST1 = estimates and cohort counts,TRUE,
+78_v2_final_verification,G cross-output,"ST2 = complete age-specific estimates (112 cells, all infant profiles retained and flagged)",TRUE,
+78_v2_final_verification,G cross-output,ST3 = corrected within-count estimates,TRUE,
+78_v2_final_verification,G cross-output,Main figures exported as vector PDF and 600-dpi PNG,TRUE,
+78_v2_final_verification,G cross-output,Standalone legends (docx + md) for Figures 1-3,TRUE,
+78_v2_final_verification,G cross-output,Table 2 crosswalk: every Table 2 column mapped,TRUE,
+78_v2_final_verification,G cross-output,No provisional label in final figure files or legends,TRUE,
+78_v2_final_verification,H preservation,Unchanged vs the committed version: 03_Output/primary_models_H2_H0_final,TRUE,
+78_v2_final_verification,H preservation,Unchanged vs the committed version: 03_Output/primary_models_H2_H0_revision1,TRUE,
+78_v2_final_verification,H preservation,Unchanged vs the committed version: 03_Output/tables/table1_updated,TRUE,
+78_v2_final_verification,H preservation,Unchanged vs the committed version: 03_Output/figures,TRUE,
+78_v2_final_verification,H preservation,Unchanged vs the committed version: 03_Output/figure_revision,TRUE,
+78_v2_final_verification,I objects,All required model objects and draw files present locally,TRUE,
+78_v2_final_verification,I objects,"Mortality draws: 4,000 x coefficient names of the saved model; seed 7202",TRUE,
+78_v2_final_verification,I objects,Saved model object reproduces the saved point estimates (overall and age-specific): hospitalisation_H2,TRUE,
+78_v2_final_verification,I objects,Saved model object reproduces the saved point estimates (overall and age-specific): mortality_H0_84d,TRUE,
+78_v2_final_verification,J tests,Regression tests pass ( 9 ),TRUE,
+78_v2_final_verification,I objects,MODEL_PROVENANCE: every model has a seed and an object location,TRUE,
+66_mortality_timing_audit (audit),1 cohort,Eligible core-3 population,TRUE,expected 1074796 | observed 1074796
+66_mortality_timing_audit (audit),1 cohort,Primary mortality cohort N,TRUE,expected 983947 | observed 983947
+66_mortality_timing_audit (audit),1 cohort,Chikungunya-attributed deaths,TRUE,expected 1050 | observed 1050
+66_mortality_timing_audit (audit),1 cohort,Profile N equal script-62 reconciliation (Table 1),TRUE,"expected 856342,15302,79512,1640,28379,313,924,1535 | observed 856342,15302,79512,1640,28379,313,924,1535"
+66_mortality_timing_audit (audit),1 cohort,Profile deaths equal script-62 reconciliation,TRUE,"expected 522,53,228,12,181,4,22,28 | observed 522,53,228,12,181,4,22,28"
+66_mortality_timing_audit (audit),1 cohort,EVOLUCAO x died_from_chik table equals script 62,TRUE,"expected cured FALSE 982538,death_chik TRUE 1050,death_other FALSE 359,death_under_investigation NA 142,unknown NA 44594,NA NA 46113 | observed cured FALSE 982538,death_chik TRUE 1050,death_other FALSE 359,death_under_investigation NA 142,unknown NA 44594,NA NA 46113"
+66_mortality_timing_audit (audit),1 cohort,Date-augmented cohort row-identical to pm_build_cohorts() eligible set,TRUE,expected TRUE | observed TRUE
+66_mortality_timing_audit (audit),1 cohort,Raw yearly files 2015-2025 present,TRUE,"expected 2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025 | observed 2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025"
+66_mortality_timing_audit (audit),1 cohort,Raw DT_DIGITA rows aligned to cleaned file (5 dates + source year identical),TRUE,expected TRUE | observed TRUE
+66_mortality_timing_audit (audit),1 cohort,Row count unchanged after joins,TRUE,expected 1074796 | observed 1074796
+66_mortality_timing_audit (audit),2 timing,Symptom-onset date missing in eligible cohort (event year = onset year if 0),TRUE,expected 0 | observed 0
+66_mortality_timing_audit (audit),2 timing,Recorded chikungunya-attributed deaths in eligible cohort,TRUE,expected 1050 | observed 1050
+66_mortality_timing_audit (audit),6 endpoints,D1 reproduces primary outcome row by row,TRUE,expected TRUE | observed TRUE
+66_mortality_timing_audit (audit),6 endpoints,D1_unrestricted - categories partition eligible cohort,TRUE,expected 1074796 | observed 1074796
+66_mortality_timing_audit (audit),6 endpoints,D1_unrestricted - no unclassified records,TRUE,expected 0 | observed 0
+66_mortality_timing_audit (audit),6 endpoints,"D1_unrestricted - profile rows sum to overall (analysed, events)",TRUE,expected 983947 1050 | observed 983947 1050
+66_mortality_timing_audit (audit),6 endpoints,D2_84d - categories partition eligible cohort,TRUE,expected 1074796 | observed 1074796
+66_mortality_timing_audit (audit),6 endpoints,D2_84d - no unclassified records,TRUE,expected 0 | observed 0
+66_mortality_timing_audit (audit),6 endpoints,"D2_84d - profile rows sum to overall (analysed, events)",TRUE,expected 983949 1033 | observed 983949 1033
+66_mortality_timing_audit (audit),6 endpoints,D2_84d - events + late reclassified + unresolved timing = recorded chik deaths,TRUE,expected 1050 | observed 1050
+66_mortality_timing_audit (audit),6 endpoints,D3_168d - categories partition eligible cohort,TRUE,expected 1074796 | observed 1074796
+66_mortality_timing_audit (audit),6 endpoints,D3_168d - no unclassified records,TRUE,expected 0 | observed 0
+66_mortality_timing_audit (audit),6 endpoints,"D3_168d - profile rows sum to overall (analysed, events)",TRUE,expected 980851 1047 | observed 980851 1047
+66_mortality_timing_audit (audit),6 endpoints,D3_168d - events + late reclassified + unresolved timing = recorded chik deaths,TRUE,expected 1050 | observed 1050
+66_mortality_timing_audit (audit),6 endpoints,D2s_84d_documented_followup - categories partition eligible cohort,TRUE,expected 1074796 | observed 1074796
+66_mortality_timing_audit (audit),6 endpoints,D2s_84d_documented_followup - no unclassified records,TRUE,expected 0 | observed 0
+66_mortality_timing_audit (audit),6 endpoints,"D2s_84d_documented_followup - profile rows sum to overall (analysed, events)",TRUE,expected 146762 1033 | observed 146762 1033
+66_mortality_timing_audit (audit),6 endpoints,D2s_84d_documented_followup - events + late reclassified + unresolved timing = recorded chik deaths,TRUE,expected 1050 | observed 1050
+66_mortality_timing_audit (audit),6 endpoints,D3s_168d_documented_followup - categories partition eligible cohort,TRUE,expected 1074796 | observed 1074796
+66_mortality_timing_audit (audit),6 endpoints,D3s_168d_documented_followup - no unclassified records,TRUE,expected 0 | observed 0
+66_mortality_timing_audit (audit),6 endpoints,"D3s_168d_documented_followup - profile rows sum to overall (analysed, events)",TRUE,expected 41402 1047 | observed 41402 1047
+66_mortality_timing_audit (audit),6 endpoints,D3s_168d_documented_followup - events + late reclassified + unresolved timing = recorded chik deaths,TRUE,expected 1050 | observed 1050
+66_mortality_timing_audit (audit),6 endpoints,D1 analysed N and events equal primary cohort,TRUE,expected 983947 1050 | observed 983947 1050
+66_mortality_timing_audit (audit),6 endpoints,Events nested: 84d <= 168d <= unrestricted,TRUE,expected TRUE | observed TRUE
+66_mortality_timing_audit (audit),7 figures,Panel A bins (main + tail) sum to valid-timing chik deaths,TRUE,expected 1049 | observed 1049
+66_mortality_timing_audit (audit),7 figures,Panel C totals equal profile table deaths,TRUE,"expected 1050,522,53,228,12,181,4,22,28 | observed 1050,522,53,228,12,181,4,22,28"
+66_mortality_timing_audit (audit),7 figures,Supplementary year data: chik valid deaths sum to overall,TRUE,expected 1049 | observed 1049
+66_mortality_timing_audit (audit),3 timing,Interval bins sum to valid-timing chik deaths,TRUE,expected 1049 | observed 1049
+66_mortality_timing_audit (audit),3 timing,Valid + missing/invalid = recorded chik deaths,TRUE,expected 1050 | observed 1050
+66_mortality_timing_audit (audit),3 timing,Interval percentages of valid deaths sum to 100,TRUE,expected 100.000 | observed 100.000
+66_mortality_timing_audit (audit),3 timing,Final cumulative % of valid deaths = 100,TRUE,expected 100.000 | observed 100.000
+66_mortality_timing_audit (audit),4 strata,Profile shares of valid deaths sum to 100,TRUE,expected 100.000 | observed 100.000
+66_mortality_timing_audit (audit),4 strata,Condition-group shares sum to 100 within grouping,TRUE,"expected 100.000,100.000,100.000 | observed 100.000,100.000,100.000"
+66_mortality_timing_audit (audit),3 timing,Cumulative count at day 365 + after = valid deaths,TRUE,expected 1049 | observed 1049
+66_mortality_timing_audit (audit),4 strata,"Profile rows sum to overall (deaths, valid, >84)",TRUE,expected 1050 1049 16 | observed 1050 1049 16
+66_mortality_timing_audit (audit),4 strata,Profile mortality-cohort N equal script 62,TRUE,"expected 856342,15302,79512,1640,28379,313,924,1535 | observed 856342,15302,79512,1640,28379,313,924,1535"
+66_mortality_timing_audit (audit),4 strata,Age-group rows sum to overall deaths,TRUE,expected 1050 | observed 1050
+66_mortality_timing_audit (audit),4 strata,Year rows sum to overall deaths,TRUE,expected 1050 | observed 1050
+66_mortality_timing_audit (audit),4 strata,Region rows sum to overall deaths,TRUE,expected 1050 | observed 1050
+66_mortality_timing_audit (audit),5 attribution,Other-cause deaths equal script-62 EVOLUCAO table,TRUE,expected 359 | observed 359
+66_mortality_timing_audit (audit),5 attribution,Deaths under investigation equal script-62 EVOLUCAO table,TRUE,expected 142 | observed 142
+66_mortality_timing_audit (audit),6 feasibility,Every eligible case has a file snapshot date,TRUE,expected 0 | observed 0
+70_hospitalisation_timing_audit (audit),1 cohort,Eligible core-3 population,TRUE,expected 1074796 | observed 1074796
+70_hospitalisation_timing_audit (audit),1 cohort,Primary hospitalisation cohort N,TRUE,expected 776072 | observed 776072
+70_hospitalisation_timing_audit (audit),1 cohort,Hospitalisations,TRUE,expected 25363 | observed 25363
+70_hospitalisation_timing_audit (audit),1 cohort,Profile N equal script-62 reconciliation (Table 1),TRUE,"expected 668110,12791,67094,1379,24338,262,828,1270 | observed 668110,12791,67094,1379,24338,262,828,1270"
+70_hospitalisation_timing_audit (audit),1 cohort,Profile hospitalisations equal script-62 reconciliation,TRUE,"expected 20134,598,2756,124,1447,27,131,146 | observed 20134,598,2756,124,1447,27,131,146"
+70_hospitalisation_timing_audit (audit),1 cohort,Date-augmented cohort row-identical to pm_build_cohorts() eligible set,TRUE,expected TRUE | observed TRUE
+70_hospitalisation_timing_audit (audit),1 cohort,Raw yearly files 2015-2025 present,TRUE,"expected 2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025 | observed 2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025"
+70_hospitalisation_timing_audit (audit),1 cohort,All non-blank DT_INTERNA values are ISO dates and parse,TRUE,"expected 0,0 | observed 0,0"
+70_hospitalisation_timing_audit (audit),1 cohort,Raw rows aligned to cleaned file (5 dates + source year identical),TRUE,expected TRUE | observed TRUE
+70_hospitalisation_timing_audit (audit),1 cohort,Raw HOSPITALIZ (1/2/9) recode identical to cleaned 'hospitalised',TRUE,expected TRUE | observed TRUE
+70_hospitalisation_timing_audit (audit),1 cohort,Row count unchanged after joins,TRUE,expected 1074796 | observed 1074796
+70_hospitalisation_timing_audit (audit),1 cohort,Date-augmented hospitalisation cohort row-identical to pm_build_cohorts()$hosp,TRUE,expected TRUE | observed TRUE
+70_hospitalisation_timing_audit (audit),2 timing,Timing classes partition hospitalisations,TRUE,expected 25363 | observed 25363
+70_hospitalisation_timing_audit (audit),2 timing,Interval bins partition valid intervals,TRUE,expected 19371 | observed 19371
+70_hospitalisation_timing_audit (audit),2 timing,Interval uses date_onset only: no valid interval where onset missing,TRUE,expected 0 | observed 0
+70_hospitalisation_timing_audit (audit),3 completeness,Year rows sum to hospitalisations,TRUE,expected 25363 | observed 25363
+70_hospitalisation_timing_audit (audit),3 completeness,Source-file rows sum to hospitalisations,TRUE,expected 25363 | observed 25363
+70_hospitalisation_timing_audit (audit),3 completeness,"Non-hospitalised records with an admission date (reported, not used)",TRUE,expected 9 | observed 9
+70_hospitalisation_timing_audit (audit),4 strata,"Age-group rows sum to overall (hosp, valid, >28)",TRUE,expected 25363 19371 698 | observed 25363 19371 698
+70_hospitalisation_timing_audit (audit),4 strata,"Profile rows sum to overall (hosp, valid, >28)",TRUE,expected 25363 19371 698 | observed 25363 19371 698
+70_hospitalisation_timing_audit (audit),4 strata,Age x profile rows sum to overall hospitalisations,TRUE,expected 25363 | observed 25363
+70_hospitalisation_timing_audit (audit),4 strata,Profile hospitalisations equal script-62 events,TRUE,"expected 20134,598,2756,124,1447,27,131,146 | observed 20134,598,2756,124,1447,27,131,146"
+70_hospitalisation_timing_audit (audit),4 strata,Profile cohort N equal script-62 (Table 1),TRUE,"expected 668110,12791,67094,1379,24338,262,828,1270 | observed 668110,12791,67094,1379,24338,262,828,1270"
+70_hospitalisation_timing_audit (audit),4 strata,Interval percentages sum to 100 within each group,TRUE,expected TRUE | observed TRUE
+70_hospitalisation_timing_audit (audit),4 strata,Within + beyond = valid at each threshold (overall),TRUE,expected TRUE | observed TRUE
+70_hospitalisation_timing_audit (audit),5 anatomy,Bands sum to hospitalisations with both dates,TRUE,expected 20327 | observed 20327
+70_hospitalisation_timing_audit (audit),6 restriction,"Unrestricted (kept) events equal 25,363",TRUE,expected 25363 | observed 25363
+70_hospitalisation_timing_audit (audit),6 restriction,Unrestricted (kept) profile events equal script 62,TRUE,"expected 20134,598,2756,124,1447,27,131,146 | observed 20134,598,2756,124,1447,27,131,146"
+70_hospitalisation_timing_audit (audit),7 figure,Panel A daily counts + tail = valid intervals,TRUE,expected 19371 | observed 19371
+70_hospitalisation_timing_audit (audit),7 figure,Panel D totals equal year table,TRUE,"expected 4598,1894,2412,997,1449,2894,2832,4533,3754 | observed 4598,1894,2412,997,1449,2894,2832,4533,3754"
+70_hospitalisation_timing_audit (audit),7 figure,"Figure files written (pdf, png)",TRUE,"expected TRUE,TRUE | observed TRUE,TRUE"
+70_hospitalisation_timing_audit (audit),4 strata,Year rows (valid intervals) sum to overall,TRUE,expected 19371 | observed 19371
+70_hospitalisation_timing_audit (audit),4 strata,Overall percentiles monotone (p05<=q1<=median<=q3<=p95<=p99<=max),TRUE,expected TRUE | observed TRUE
+70_hospitalisation_timing_audit (audit),6 restriction,Kept-as-events: cohort N unchanged in every window,TRUE,expected TRUE | observed TRUE
+70_hospitalisation_timing_audit (audit),6 restriction,Kept-as-events: events reclassified at each window equal valid intervals beyond it,TRUE,"expected 0,3761,1647,698,116,35 | observed 0,3761,1647,698,116,35"

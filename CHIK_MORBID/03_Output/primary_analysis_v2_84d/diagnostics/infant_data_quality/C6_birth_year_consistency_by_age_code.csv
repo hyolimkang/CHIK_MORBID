@@ -1,0 +1,14 @@
+age_cat,code_class,htn,n,pct_birth_year_missing,pct_birth_year_consistent_of_available
+1-4 years,Months,FALSE,25,100,NA
+1-4 years,Months,TRUE,3,100,NA
+1-4 years,Years,FALSE,17984,32.65124555160142,100
+1-4 years,Years,TRUE,72,34.72222222222222,100
+<1 year,Days: exactly 1 day,FALSE,2431,41.752365281777045,100
+<1 year,Days: exactly 1 day,TRUE,214,35.981308411214954,100
+<1 year,Days: other,FALSE,1398,44.70672389127325,100
+<1 year,Days: other,TRUE,95,34.73684210526316,100
+<1 year,Hours,FALSE,23,43.47826086956522,100
+<1 year,Hours,TRUE,1,100,NA
+<1 year,Months,FALSE,4416,36.5036231884058,100
+<1 year,Months,TRUE,111,52.252252252252255,100
+<1 year,Years,FALSE,7,100,NA

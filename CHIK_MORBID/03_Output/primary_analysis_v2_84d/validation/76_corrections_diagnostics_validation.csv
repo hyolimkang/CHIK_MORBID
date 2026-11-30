@@ -1,0 +1,18 @@
+script,section,check,expected,observed,pass
+76,0 tests,"Regression tests (name shadowing, CI = draw quantiles, vectorised pct)",9,9,TRUE
+76,A correction,Primary contrasts: RR point estimates unchanged (max abs diff < 1e-12),TRUE,TRUE,TRUE
+76,A correction,"Primary contrasts: RD point estimates, pointwise and simultaneous CIs unchanged (< 1e-12)",TRUE,TRUE,TRUE
+76,A correction,Primary contrasts: RR intervals with zero width (was 12/12),0,0,TRUE
+76,A correction,Sensitivity contrasts: RR points and all RD columns unchanged (< 1e-12),TRUE,TRUE,TRUE
+76,A correction,Sensitivity contrasts: RR intervals with zero width (was 108/108),0,0,TRUE
+76,A correction,Primary RR limits = 2.5%/97.5% quantiles of paired draw-level RRs (independent recomputation),0,0,TRUE
+76,A correction,Overall and age-specific estimates unchanged (recomputed overall table equals estimates file),TRUE,TRUE,TRUE
+76,A correction,Original analysis: recomputed RD CIs match the validated file (rel. < 1e-6),TRUE,TRUE,TRUE
+76,A correction,Original analysis file had degenerate RR CIs (rr_lower = rr = rr_upper),12,12,TRUE
+76,B registry,Target n in registry = rows of the stated target (all models),TRUE,TRUE,TRUE
+76,C infant,Eligible population rebuilt for data-quality checks,1074796,1074796,TRUE
+76,C infant,Eligible infants with HTN recorded,421,421,TRUE
+76,D k20,Log-age k = 20 fit uses the 84-day cohort and the log-age scale,TRUE,TRUE,TRUE
+76,E draws,"Extended draw sets: 20,000 draws, point estimates identical to the primary",TRUE,TRUE,TRUE
+76,E draws,Extended draws: overall = weighted age-specific for every draw (< 1e-12),TRUE,TRUE,TRUE
+76,F recovery,Recovered H_H2_age1plus object reproduces the saved point estimates (< 1e-9),TRUE,TRUE,TRUE

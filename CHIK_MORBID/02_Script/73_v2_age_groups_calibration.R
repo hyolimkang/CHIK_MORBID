@@ -45,7 +45,13 @@ add_check <- function(section, check, expected, observed) {
   checks[[length(checks) + 1]] <<- tibble::tibble(script = "73", section = section, check = check,
                                                    expected = e, observed = o, pass = identical(e, o))
 }
-pct <- function(k, n) ifelse(n > 0, 100 * k / n, NA_real_)
+## Vectorised over k and n (2026-12 correction: the previous ifelse() version
+## returned length(n) values, so a vector numerator over a scalar total was
+## recycled to its first share; this affected only 2_2f).
+pct <- function(k, n) {
+  len <- max(length(k), length(n)); k <- rep_len(k, len); n <- rep_len(n, len)
+  ifelse(n > 0, 100 * k / n, NA_real_)
+}
 wilson <- function(k, n, z = stats::qnorm(0.975)) {
   p <- ifelse(n > 0, k / n, NA_real_); den <- 1 + z^2 / n
   ctr <- (p + z^2 / (2 * n)) / den; half <- z * sqrt(p * (1 - p) / n + z^2 / (4 * n^2)) / den
@@ -336,7 +342,13 @@ conc <- dplyr::bind_rows(
   htn_inf |> dplyr::count(level = as.character(file_year)) |> dplyr::mutate(dimension = "File year"),
   htn_inf |> dplyr::count(level = as.character(uf_residence)) |> dplyr::mutate(dimension = "State of residence"),
   htn_inf |> dplyr::count(level = ifelse(one_day, "Coded exactly 1 day", "Other codes")) |> dplyr::mutate(dimension = "Age code")) |>
-  dplyr::group_by(dimension) |> dplyr::mutate(pct = pct(n, sum(n))) |> dplyr::arrange(dimension, dplyr::desc(n)) |> dplyr::ungroup()
+  dplyr::group_by(dimension) |> dplyr::mutate(dimension_total = sum(n), pct = 100 * n / sum(n)) |>
+  dplyr::arrange(dimension, dplyr::desc(n)) |> dplyr::ungroup()
+add_check("2.2 infant HTN", "Infant HTN records by age code: exactly 1 day / other / total", "214,207,421",
+          paste(conc$n[conc$dimension == "Age code" & conc$level == "Coded exactly 1 day"],
+                conc$n[conc$dimension == "Age code" & conc$level == "Other codes"], nrow(htn_inf), sep = ","))
+add_check("2.2 infant HTN", "Concentration shares sum to 100 within each dimension and equal n / total", TRUE,
+          all(abs(tapply(conc$pct, conc$dimension, sum) - 100) < 1e-9) && all(abs(conc$pct - 100 * conc$n / conc$dimension_total) < 1e-12))
 readr::write_csv(conc, file.path(dg_dir, "2_2f_infant_htn_concentration.csv"))
 
 ## Conditional profile log-odds ratios vs None across age, from the fitted

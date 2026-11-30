@@ -2,7 +2,7 @@
 
 Script: `02_Script/70_hospitalisation_timing_audit.R` (descriptive only; no model was refitted and no manuscript output was changed).
 Outputs: `03_Output/hospitalisation_timing_audit/` (tables `tables/`, figure `figures/`, plotting data `figure_data/`, legend `legends/`, checks `validation/`).
-Run date: 2026-11-30. All 35 validation checks pass (`validation/validation_checks.csv`).
+Run date: 2026-11-30; updated 2026-12 to the final seven age groups (<1, 1–4, 5–14, 15–39, 40–59, 60–74, ≥75; approved at checkpoint 1). The age tables, the age group × sex strata of the Mantel–Haenszel comparisons and figure panel B were regenerated; the conclusions are unchanged. All 35 validation checks pass (`validation/validation_checks.csv`).
 Companion to the mortality timing audit (`03_Output/mortality_timing_audit/REPORT.md`).
 
 ## Bottom line
@@ -21,7 +21,7 @@ Companion to the mortality timing audit (`03_Output/mortality_timing_audit/REPOR
   |---|---|---|---|
   | Max RR change | 2.7% | 2.8% | 1.2% |
 
-  Only a 7-day window changes RRs materially (9.8%), and it would discard 15% of events.
+  Only a 7-day window changes RRs materially (9.9%), and it would discard 15% of events.
 - **Late admissions are not spread evenly across profiles or ages.** The share admitted after 28 days is 3.4% in None and 2.9–5.9% in the other profiles, with overlapping CIs. The medians are 3–4 days in every age group and profile. Late intervals are enriched for the chronic clinical form (about 21% beyond 84 days vs 2% within 7 days). Signs of date-entry error are rare (0.1% of intervals fall within 3 days of a whole year).
 - **Recommendation: no time restriction for the primary hospitalisation outcome.** Do not transfer the 84-day mortality cut-off: it would remove 116 events (0.5%) and has no rationale here. If co-authors want an acute-phase sensitivity analysis, use **admission within 14 days of onset, with undated hospitalisations kept as events**. That would reclassify 1,647 events (6.5%) and requires refitting H2.
 
@@ -48,7 +48,7 @@ Companion to the mortality timing audit (`03_Output/mortality_timing_audit/REPOR
 
 **By year of onset** (`tables/03a`; Figure panel D): admission-date completeness was 82.1% (2017), 72.8% (2018), 82.3% (2019), 82.3% (2020), 78.8% (2021), 77.4% (2022), 77.3% (2023), 79.9% (2024) and 84.5% (2025). There is no trend that would make a restriction behave differently by year. The share beyond 28 days is somewhat higher in 2017–2019 and 2021 (4.0–5.6%) than in 2022–2025 (2.7–3.1%).
 
-**By group:** completeness is lowest at ages 15–59 (73.6–76.1%) and highest in infants and at ≥75 years (88.5–90.7%). By profile it is 78.9% in None and 83.4–89.5% in the comorbidity profiles.
+**By group:** completeness is lowest at ages 15–59 (73.6–76.1%) and highest in children under 5 and at ≥75 years (88.5–90.8%). By profile it is 78.9% in None and 83.4–89.5% in the comorbidity profiles.
 
 **Chronology flags** (`tables/05b`):
 
@@ -82,12 +82,13 @@ Overall (`tables/04a`, `04g`):
 | 84 days | 99.4 | 116 (0.6) |
 | 168 days | 99.8 | 35 (0.2) |
 
-**By revised age group** (`tables/04b`; panel B). Valid intervals; Wilson 95% CI for the share beyond 28 days.
+**By age group** (seven groups; `tables/04b`; panel B). Valid intervals; Wilson 95% CI for the share beyond 28 days.
 
 | Age | Valid n | Median (IQR) | >14 d % | >28 d % (95% CI) | >84 d % |
 |---|---|---|---|---|---|
 | <1 | 1,006 | 3 (1–5) | 4.9 | 2.1 (1.4–3.2) | 0.4 |
-| 1–14 | 4,491 | 4 (1–7) | 8.1 | 3.1 (2.6–3.6) | 0.4 |
+| 1–4 | 1,421 | 4 (2–7) | 6.8 | 2.3 (1.7–3.2) | 0.3 |
+| 5–14 | 3,070 | 4 (1–6) | 8.7 | 3.5 (2.9–4.2) | 0.5 |
 | 15–39 | 5,376 | 3 (1–6) | 8.3 | 3.6 (3.1–4.1) | 0.7 |
 | 40–59 | 3,891 | 3 (1–7) | 10.1 | 4.5 (3.8–5.1) | 0.8 |
 | 60–74 | 2,574 | 3 (1–7) | 9.4 | 4.0 (3.3–4.8) | 0.5 |
@@ -135,17 +136,17 @@ The RRs below are crude and Mantel–Haenszel (age group × sex) risk ratios vs 
 | Approach | Window | Events | Reclassified | Max change in MH RR vs unrestricted |
 |---|---|---|---|---|
 | Kept as events | Unrestricted | 25,363 | 0 | — |
-| Kept as events | ≤7 d | 21,602 | 3,761 | 9.8% (DM + CKD) |
+| Kept as events | ≤7 d | 21,602 | 3,761 | 9.9% (DM + CKD) |
 | Kept as events | ≤14 d | 23,716 | 1,647 | 2.7% (DM + CKD) |
 | Kept as events | ≤28 d | 24,665 | 698 | 2.8% (DM + CKD) |
 | Kept as events | ≤84 d | 25,247 | 116 | 1.2% (CKD) |
 | Kept as events | ≤168 d | 25,328 | 35 | 0.6% (HTN + CKD) |
-| Excluded | Unrestricted | 19,371 | 0 | 15.6% (all profiles +10–16%) |
-| Excluded | ≤28 d | 18,673 | 698 | 20.0% |
+| Excluded | Unrestricted | 19,371 | 0 | 15.9% (all profiles +10–16%) |
+| Excluded | ≤28 d | 18,673 | 698 | 20.3% |
 
 - **Kept as events:** excluding the sparse DM + CKD profile (27 events), the RR changes at 14 and 28 days are at most 2.3%.
-- **Excluded:** every RR rises (DM 1.12×, HTN 1.12×, CKD 1.11×, DM + HTN 1.14×, DM + CKD 1.16×, HTN + CKD 1.10×, DM + HTN + CKD 1.13×). This happens because admission dates are missing more often for None hospitalisations than for comorbid ones.
-- **By age** (kept as events): the share of hospitalisations reclassified at 14 days ranges from 4.0% (<1) to 7.1% (40–59). At 28 days it ranges from 1.7% to 3.1%.
+- **Excluded:** every RR rises (DM 1.12×, HTN 1.12×, CKD 1.11×, DM + HTN 1.14×, DM + CKD 1.16×, HTN + CKD 1.10×, DM + HTN + CKD 1.14×). This happens because admission dates are missing more often for None hospitalisations than for comorbid ones.
+- **By age** (kept as events): the share of hospitalisations reclassified at 14 days ranges from 4.0% (<1) to 7.1% (5–14 and 40–59). At 28 days it ranges from 1.7% to 3.1%.
 
 ## 6. Answers to the evaluation questions
 

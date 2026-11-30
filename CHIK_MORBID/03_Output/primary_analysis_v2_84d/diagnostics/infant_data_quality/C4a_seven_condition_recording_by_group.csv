@@ -1,0 +1,36 @@
+group,condition,n,n_yes,n_known,pct_yes_of_known,pct_missing_or_unknown
+1-4 years with HTN,diabetes,75,17,75,22.666666666666668,0
+1-4 years without HTN,diabetes,18009,41,18009,0.22766394580487534,0
+>=15 years with HTN,diabetes,119998,32478,119998,27.065451090851514,0
+Infants with HTN,diabetes,421,117,421,27.790973871733968,0
+Infants without HTN,diabetes,8275,96,8275,1.1601208459214503,0
+1-4 years with HTN,hypertension,75,75,75,100,0
+1-4 years without HTN,hypertension,18009,0,18009,0,0
+>=15 years with HTN,hypertension,119998,119998,119998,100,0
+Infants with HTN,hypertension,421,421,421,100,0
+Infants without HTN,hypertension,8275,0,8275,0,0
+1-4 years with HTN,renal_disease,75,9,75,12,0
+1-4 years without HTN,renal_disease,18009,23,18009,0.1277139208173691,0
+>=15 years with HTN,renal_disease,119998,2606,119998,2.171702861714362,0
+Infants with HTN,renal_disease,421,16,421,3.8004750593824226,0
+Infants without HTN,renal_disease,8275,17,8275,0.2054380664652568,0
+1-4 years with HTN,hepatopathy,75,15,75,20,0
+1-4 years without HTN,hepatopathy,18009,48,18009,0.26653339996668335,0
+>=15 years with HTN,hepatopathy,119998,2149,119997,1.7908781052859655,8.333472224537076e-4
+Infants with HTN,hepatopathy,421,15,421,3.5629453681710213,0
+Infants without HTN,hepatopathy,8275,44,8275,0.5317220543806647,0
+1-4 years with HTN,hematologic,75,13,75,17.333333333333332,0
+1-4 years without HTN,hematologic,18009,62,18009,0.3442723082902993,0
+>=15 years with HTN,hematologic,119998,1880,119997,1.5667058343125244,8.333472224537076e-4
+Infants with HTN,hematologic,421,17,421,4.038004750593824,0
+Infants without HTN,hematologic,8275,27,8275,0.32628398791540786,0
+1-4 years with HTN,peptic_ulcer,75,15,75,20,0
+1-4 years without HTN,peptic_ulcer,18009,50,18009,0.27763895829862845,0
+>=15 years with HTN,peptic_ulcer,119998,2080,119996,1.7333911130371011,0.0016666944449074152
+Infants with HTN,peptic_ulcer,421,18,421,4.275534441805226,0
+Infants without HTN,peptic_ulcer,8275,34,8275,0.4108761329305136,0
+1-4 years with HTN,autoimmune,75,10,75,13.333333333333334,0
+1-4 years without HTN,autoimmune,18009,34,18009,0.18879449164306736,0
+>=15 years with HTN,autoimmune,119998,2328,119993,1.9401131732684407,0.004166736112268538
+Infants with HTN,autoimmune,421,17,421,4.038004750593824,0
+Infants without HTN,autoimmune,8275,29,8275,0.3504531722054381,0

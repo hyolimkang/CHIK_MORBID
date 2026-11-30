@@ -17,4 +17,6 @@ script,section,check,expected,observed,pass
 73,2.2 calibration,"H0_84d - total observed = total expected (logistic GAM, rel. diff < 1e-6)",TRUE,TRUE,TRUE
 73,2.2 calibration,"H0_84d_k20 - total observed = total expected (logistic GAM, rel. diff < 1e-6)",TRUE,TRUE,TRUE
 73,2.2 calibration,"H0_84d_logage - total observed = total expected (logistic GAM, rel. diff < 1e-6)",TRUE,TRUE,TRUE
+73,2.2 infant HTN,Infant HTN records by age code: exactly 1 day / other / total,"214,207,421","214,207,421",TRUE
+73,2.2 infant HTN,Concentration shares sum to 100 within each dimension and equal n / total,TRUE,TRUE,TRUE
 73,2.2 infant HTN,Diagnostic refit excludes exactly the 1-day-coded hospitalisation records,774263,774263,TRUE

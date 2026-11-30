@@ -1,0 +1,61 @@
+model_id,age_group,core_profile,n_cases,n_events,n_nonevents,support_category,display_note
+hospitalisation_H2,<1,DM,74,7,67,Sparse (1-9 events),Infant comorbidity profile: not displayed in Figure 2; comorbidity recording at <1 year may be inaccurate (possible maternal-condition recording or age-coding anomalies); limited interpretability
+hospitalisation_H2,<1,HTN,216,11,205,Adequate (>=10 events and >=10 non-events),Infant comorbidity profile: not displayed in Figure 2; comorbidity recording at <1 year may be inaccurate (possible maternal-condition recording or age-coding anomalies); limited interpretability
+hospitalisation_H2,<1,CKD,11,2,9,Sparse (1-9 events),Infant comorbidity profile: not displayed in Figure 2; comorbidity recording at <1 year may be inaccurate (possible maternal-condition recording or age-coding anomalies); limited interpretability
+hospitalisation_H2,<1,DM+HTN,73,6,67,Sparse (1-9 events),Infant comorbidity profile: not displayed in Figure 2; comorbidity recording at <1 year may be inaccurate (possible maternal-condition recording or age-coding anomalies); limited interpretability
+hospitalisation_H2,<1,DM+CKD,2,0,2,No observed events,Infant comorbidity profile: not displayed in Figure 2; comorbidity recording at <1 year may be inaccurate (possible maternal-condition recording or age-coding anomalies); limited interpretability
+hospitalisation_H2,<1,HTN+CKD,3,0,3,No observed events,Infant comorbidity profile: not displayed in Figure 2; comorbidity recording at <1 year may be inaccurate (possible maternal-condition recording or age-coding anomalies); limited interpretability
+hospitalisation_H2,<1,DM+HTN+CKD,10,2,8,Sparse (1-9 events),Infant comorbidity profile: not displayed in Figure 2; comorbidity recording at <1 year may be inaccurate (possible maternal-condition recording or age-coding anomalies); limited interpretability
+hospitalisation_H2,1-4,DM,29,2,27,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+hospitalisation_H2,1-4,HTN,42,6,36,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+hospitalisation_H2,1-4,CKD,18,6,12,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+hospitalisation_H2,1-4,DM+HTN,4,0,4,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+hospitalisation_H2,1-4,DM+CKD,0,0,0,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+hospitalisation_H2,1-4,HTN+CKD,0,0,0,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+hospitalisation_H2,1-4,DM+HTN+CKD,8,0,8,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+hospitalisation_H2,5-14,DM+HTN,28,4,24,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+hospitalisation_H2,5-14,DM+CKD,6,1,5,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+hospitalisation_H2,5-14,HTN+CKD,12,1,11,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+hospitalisation_H2,5-14,DM+HTN+CKD,67,8,59,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+hospitalisation_H2,15-39,DM+CKD,38,1,37,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+hospitalisation_H2,40-59,DM+CKD,101,8,93,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+hospitalisation_H2,60-74,DM+CKD,70,8,62,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+hospitalisation_H2,75+,DM+CKD,45,9,36,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,<1,DM,82,0,82,No observed events,Infant comorbidity profile: not displayed in Figure 2; comorbidity recording at <1 year may be inaccurate (possible maternal-condition recording or age-coding anomalies); limited interpretability
+mortality_H0_84d,<1,HTN,263,0,263,No observed events,Infant comorbidity profile: not displayed in Figure 2; comorbidity recording at <1 year may be inaccurate (possible maternal-condition recording or age-coding anomalies); limited interpretability
+mortality_H0_84d,<1,CKD,12,0,12,No observed events,Infant comorbidity profile: not displayed in Figure 2; comorbidity recording at <1 year may be inaccurate (possible maternal-condition recording or age-coding anomalies); limited interpretability
+mortality_H0_84d,<1,DM+HTN,93,0,93,No observed events,Infant comorbidity profile: not displayed in Figure 2; comorbidity recording at <1 year may be inaccurate (possible maternal-condition recording or age-coding anomalies); limited interpretability
+mortality_H0_84d,<1,DM+CKD,3,0,3,No observed events,Infant comorbidity profile: not displayed in Figure 2; comorbidity recording at <1 year may be inaccurate (possible maternal-condition recording or age-coding anomalies); limited interpretability
+mortality_H0_84d,<1,HTN+CKD,4,0,4,No observed events,Infant comorbidity profile: not displayed in Figure 2; comorbidity recording at <1 year may be inaccurate (possible maternal-condition recording or age-coding anomalies); limited interpretability
+mortality_H0_84d,<1,DM+HTN+CKD,11,0,11,No observed events,Infant comorbidity profile: not displayed in Figure 2; comorbidity recording at <1 year may be inaccurate (possible maternal-condition recording or age-coding anomalies); limited interpretability
+mortality_H0_84d,1-4,DM,32,0,32,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,1-4,HTN,54,0,54,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,1-4,CKD,19,0,19,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,1-4,DM+HTN,8,0,8,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,1-4,DM+CKD,0,0,0,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,1-4,HTN+CKD,0,0,0,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,1-4,DM+HTN+CKD,9,0,9,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,5-14,DM,259,0,259,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,5-14,HTN,240,0,240,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,5-14,CKD,136,1,135,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,5-14,DM+HTN,36,0,36,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,5-14,DM+CKD,7,0,7,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,5-14,HTN+CKD,14,0,14,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,5-14,DM+HTN+CKD,77,0,77,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,15-39,DM,2679,5,2674,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,15-39,CKD,536,1,535,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,15-39,DM+HTN,1163,5,1158,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,15-39,DM+CKD,50,0,50,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,15-39,HTN+CKD,107,1,106,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,15-39,DM+HTN+CKD,414,0,414,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,40-59,DM,6895,7,6888,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,40-59,CKD,559,0,559,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,40-59,DM+CKD,120,0,120,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,40-59,HTN+CKD,332,3,329,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,40-59,DM+HTN+CKD,452,3,449,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,60-74,DM,4207,9,4198,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,60-74,CKD,269,0,269,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,60-74,DM+CKD,77,0,77,No observed events,Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,60-74,HTN+CKD,252,6,246,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,60-74,DM+HTN+CKD,383,7,376,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)
+mortality_H0_84d,75+,DM+CKD,56,4,52,Sparse (1-9 events),Not displayed: fewer than 10 events or 10 non-events (model-based estimate with limited empirical support)

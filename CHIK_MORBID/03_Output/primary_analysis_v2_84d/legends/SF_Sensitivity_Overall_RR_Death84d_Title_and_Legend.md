@@ -1,0 +1,3 @@
+**Supplementary Figure. Sensitivity analyses: overall marginal risk ratios of chikungunya-attributed death**
+
+Marginal RR (95% CI) vs None by profile across the primary model (blue) and sensitivity models (grey): endpoint x age-scale 2 x 2 (the unrestricted x age model is the original analysis), identical cohort, a richer age smooth (k = 20), age-by-profile interaction models, and refits excluding ages coded as exactly 1 day or infants, each beside the primary model standardised to the same restricted target. The qualitative ordering is stable; the magnitude of some profile-specific RRs depends on whether age-by-profile interaction is allowed. Axis truncated at 130.

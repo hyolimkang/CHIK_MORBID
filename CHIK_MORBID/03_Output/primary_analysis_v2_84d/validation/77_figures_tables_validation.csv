@@ -1,0 +1,20 @@
+script,section,check,expected,observed,pass
+77,0 inputs,Overall rows (2 models x 8 profiles),16,16,TRUE
+77,0 inputs,Age-specific rows (2 models x 7 groups x 8 profiles),112,112,TRUE
+77,0 inputs,Within-count RR CIs are non-degenerate (corrected file),12,12,TRUE
+77,Figure 1,Sparse (< 10 events) profiles,mortality_H0_84d DM+CKD,mortality_H0_84d DM+CKD,TRUE
+77,Figure 2,Display flag = (None or >= 10 events and >= 10 non-events) and not an infant comorbidity profile,TRUE,TRUE,TRUE
+77,Figure 2,"Points drawn = displayed cells (A, B, C)","22,19,18","22,19,18",TRUE
+77,Figure 2,"Panels A and B: identical y range, y breaks and x range",TRUE,TRUE,TRUE
+77,Figure 2,"None estimates identical in A and B; None shown in all 7 age groups of A, B and C",TRUE,TRUE,TRUE
+77,Figure 2,"Only None displayed at < 1 year (A, B, C)",TRUE,TRUE,TRUE
+77,Figure 2,Lines join adjacent displayed age groups only,TRUE,TRUE,TRUE
+77,Figure 3,"RD = difference of Figure 1 marginal absolute risks (pp, < 1e-10)",TRUE,TRUE,TRUE
+77,ST4,Every sensitivity model has a label,0,0,TRUE
+77,Supplementary,Copied flowchart and audit figures (pdf + png),8,8,TRUE
+77,Table 2,Every Table 2 column mapped to Figure 1 or ST1,0,0,TRUE
+77,Cross-output,"Figure 1 plotted values = estimate files (risk, RR, RD and CIs; < 1e-12)",TRUE,TRUE,TRUE
+77,Cross-output,Figure 2 plotted values = age-specific estimate file (< 1e-12),TRUE,TRUE,TRUE
+77,Cross-output,ST1 and ST2 reproduce the estimate files (< 1e-12),TRUE,TRUE,TRUE
+77,Cross-output,ST1 counts sum to cohort N and events,"776072,25363,983946,1033","776072,25363,983946,1033",TRUE
+77,Cross-output,"All main and supplementary PNGs are high resolution (>= 3,000 px wide)",TRUE,TRUE,TRUE

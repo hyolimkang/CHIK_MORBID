@@ -1,0 +1,15 @@
+table2_column,new_location
+outcome,Figure 1 panel; ST1 outcome
+model_id,Figure 1 panel; ST1 outcome
+core_profile,Figure 1 rows (profile labels); ST1 profile
+profile_label,Figure 1 rows (profile labels); ST1 profile
+n_cases,ST1 cases
+n_events,ST1 events / non-events
+std_risk_pct,"Figure 1 column 1 (marginal absolute risk, % (95% CI)); ST1 marginal_absolute_risk_*"
+std_risk_lower_pct,"Figure 1 column 1 (marginal absolute risk, % (95% CI)); ST1 marginal_absolute_risk_*"
+std_risk_upper_pct,"Figure 1 column 1 (marginal absolute risk, % (95% CI)); ST1 marginal_absolute_risk_*"
+rr,Figure 1 forest and column 2 (marginal RR (95% CI)); ST1 marginal_rr_*
+rr_lower,Figure 1 forest and column 2 (marginal RR (95% CI)); ST1 marginal_rr_*
+rr_upper,Figure 1 forest and column 2 (marginal RR (95% CI)); ST1 marginal_rr_*
+risk_display,"Figure 1 column 1 (marginal absolute risk, % (95% CI)); ST1 marginal_absolute_risk_*"
+rr_display,Figure 1 forest and column 2 (marginal RR (95% CI)); ST1 marginal_rr_*

@@ -1,0 +1,3 @@
+**Supplementary Figure. Calibration of the primary and alternative models: observed versus fitted risk by age**
+
+Observed risks (black, 95% Wilson CIs) and mean fitted risks from each case's own profile and covariates. (A) Hospitalisation: primary H2 (age in years) and H2 on log(1 + age). (B) Death within 84 days: primary H0 with s(log(1 + age), k = 10), the same with k = 20, and H0 with an age (years) smooth (the age scale of the original analysis). The log(1 + age) scale reproduces the steep fall in mortality from infancy to school age; at reporting-group level both hospitalisation models are well calibrated.
