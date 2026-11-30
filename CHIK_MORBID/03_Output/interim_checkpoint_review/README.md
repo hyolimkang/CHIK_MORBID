@@ -1,4 +1,4 @@
-# Interim checkpoint review (중간 단계 점검)
+# Interim checkpoint review 
 
 This folder records the review stages of the 2026-11 co-author revision, up to Checkpoint 2. The analysis is **interim**:
 - Final manuscript figures have not been generated.
