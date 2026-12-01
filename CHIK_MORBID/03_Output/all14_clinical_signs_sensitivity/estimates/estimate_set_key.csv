@@ -1,0 +1,11 @@
+set_id,model,target,role,model_label,target_label,column_suffix,model_cohort,fitted_n_hosp,fitted_n_death,target_n_hosp,target_n_death
+A_TA,A,TA,Scenario estimate (own target); canonical primary,A: primary analysis (no additional exclusion),Primary outcome cohort (A),__A_TA,A: primary analysis (no additional exclusion),776072,983947,776072,983947
+B_TB,B,TB,Scenario estimate (own target),B: all-seven-positive comorbidity records excluded,All-seven-excluded cohort (B),__B_TB,B: all-seven-positive comorbidity records excluded,775451,983151,775451,983151
+C_TC,C,TC,Scenario estimate (own target),C: all-fourteen-positive clinical-sign records excluded,All-fourteen-excluded cohort (C),__C_TC,C: all-fourteen-positive clinical-sign records excluded,775769,983146,775769,983146
+D_TD,D,TD,Scenario estimate (own target),D: all-seven-positive OR all-fourteen-positive records excluded,Combined-exclusion cohort (D),__D_TD,D: all-seven-positive OR all-fourteen-positive records excluded,775202,982428,775202,982428
+A_TB,A,TB,Target change only (primary model),A: primary analysis (no additional exclusion),All-seven-excluded cohort (B),__A_TB,A: primary analysis (no additional exclusion),776072,983947,775451,983151
+A_TC,A,TC,Target change only (primary model),A: primary analysis (no additional exclusion),All-fourteen-excluded cohort (C),__A_TC,A: primary analysis (no additional exclusion),776072,983947,775769,983146
+A_TD,A,TD,Target change only (primary model),A: primary analysis (no additional exclusion),Combined-exclusion cohort (D),__A_TD,A: primary analysis (no additional exclusion),776072,983947,775202,982428
+B_TA,B,TA,Common primary target,B: all-seven-positive comorbidity records excluded,Primary outcome cohort (A),__B_TA,B: all-seven-positive comorbidity records excluded,775451,983151,776072,983947
+C_TA,C,TA,Common primary target,C: all-fourteen-positive clinical-sign records excluded,Primary outcome cohort (A),__C_TA,C: all-fourteen-positive clinical-sign records excluded,775769,983146,776072,983947
+D_TA,D,TA,Common primary target,D: all-seven-positive OR all-fourteen-positive records excluded,Primary outcome cohort (A),__D_TA,D: all-seven-positive OR all-fourteen-positive records excluded,775202,982428,776072,983947

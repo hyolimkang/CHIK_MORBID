@@ -1,0 +1,26 @@
+check,n_compared,n_mismatch,pass
+Source year,2362820,0,TRUE
+Notification date,2362820,0,TRUE
+Onset date,2362820,0,TRUE
+Death date (DT_OBITO),2362820,0,TRUE
+Decoded age (exact),2362820,0,TRUE
+Sex,2362820,0,TRUE
+Residence state,2362820,0,TRUE
+Residence municipality (6-digit),2362820,0,TRUE
+Notifying municipality (6-digit),2362820,0,TRUE
+Sign FEBRE -> fever,2362820,0,TRUE
+Sign ARTRALGIA -> arthralgia,2362820,0,TRUE
+Sign EXANTEMA -> rash,2362820,0,TRUE
+Sign MIALGIA -> myalgia,2362820,0,TRUE
+Sign CEFALEIA -> headache,2362820,0,TRUE
+Condition DIABETES -> diabetes,2362820,0,TRUE
+Condition HIPERTENSA -> hypertension,2362820,0,TRUE
+Condition RENAL -> renal_disease,2362820,0,TRUE
+Condition HEPATOPAT -> hepatopathy,2362820,0,TRUE
+Condition HEMATOLOG -> hematologic,2362820,0,TRUE
+Condition ACIDO_PEPT -> peptic_ulcer,2362820,0,TRUE
+Condition AUTO_IMUNE -> autoimmune,2362820,0,TRUE
+HOSPITALIZ -> hospitalised,2362820,0,TRUE
+CLASSI_FIN = 13 <-> is_confirmed_chik,2362820,0,TRUE
+CRITERIO -> criterion,2362820,0,TRUE
+EVOLUCAO -> evolution,2362820,0,TRUE

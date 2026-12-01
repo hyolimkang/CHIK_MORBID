@@ -1,0 +1,33 @@
+script,section,check,expected,observed,pass
+90,1 checksums,Eleven annual raw files CHIKBR15-25,"CHIKBR15.csv.zip,CHIKBR16.csv.zip,CHIKBR17.csv.zip,CHIKBR18.csv.zip,CHIKBR19.csv.zip,CHIKBR20.csv.zip,CHIKBR21.csv.zip,CHIKBR22.csv.zip,CHIKBR23.csv.zip,CHIKBR24.csv.zip,CHIKBR25.csv.zip","CHIKBR15.csv.zip,CHIKBR16.csv.zip,CHIKBR17.csv.zip,CHIKBR18.csv.zip,CHIKBR19.csv.zip,CHIKBR20.csv.zip,CHIKBR21.csv.zip,CHIKBR22.csv.zip,CHIKBR23.csv.zip,CHIKBR24.csv.zip,CHIKBR25.csv.zip",TRUE
+90,1 checksums,Historical audits 70 and 84 used identical raw files,TRUE,TRUE,TRUE
+90,1 checksums,"Raw zips identical to the v2 timing audit (script 66), all 11",11,11,TRUE
+90,1 checksums,Raw zips identical to the historical noncore-branch audits,10,10,TRUE
+90,1 checksums,Only zip differing from the historical audits,CHIKBR25.csv.zip,CHIKBR25.csv.zip,TRUE
+90,2 dictionary,"14 sign fields found, items 24-37, section 'Sinais clinicos', coded 1 = Sim / 2 = Nao",TRUE,TRUE,TRUE
+90,2 dictionary,"7 underlying-condition fields found, items 38-44, coded 1 = Sim / 2 = Nao",TRUE,TRUE,TRUE
+90,2 dictionary,Dictionary items identical to the historical audit (21 fields),24;25;26;27;28;29;30;31;32;33;34;35;36;37;38;42;41;40;39;43;44,24;25;26;27;28;29;30;31;32;33;34;35;36;37;38;42;41;40;39;43;44,TRUE
+90,3 raw fields,Rows per file identical to the historical audit (11 files),TRUE,TRUE,TRUE
+90,3 raw fields,Field availability and code counts identical to the historical readr audit (231 file x field cells),231,231,TRUE
+90,3 raw fields,Sign and condition fields absent only in CHIKBR15-16,CHIKBR15.csv.zip;CHIKBR16.csv.zip,CHIKBR15.csv.zip;CHIKBR16.csv.zip,TRUE
+90,3 raw fields,"Codes outside {1, 2, 9, blank} (21 fields): count identical to historical audit, CHIKBR21 only",82;CHIKBR21.csv.zip,82;CHIKBR21.csv.zip,TRUE
+90,3 raw fields,"Total raw rows (historical audit: 2,366,688)",2366688,2366688,TRUE
+90,4 alignment,Rows after reproduced cleaning filter = cleaned rows,2362820,2362820,TRUE
+90,4 alignment,Row-by-row alignment checks passed (of 28),25,25,TRUE
+90,5 flags,"all7_yes from raw codes = cleaned-value rule (all seven exactly 'yes'), every record",TRUE,TRUE,TRUE
+90,5 flags,all14_yes requires all fourteen fields available and recorded,TRUE,TRUE,TRUE
+90,5 flags,No flag in files without the fields (CHIKBR15-16),0,0,TRUE
+90,5 flags,Core-3 eligible records (v2),1074796,1074796,TRUE
+90,5 flags,"Records with an out-of-range code: none confirmed, none core-3 eligible, none flagged",0;0;0,0;0;0,TRUE
+90,5 historical,"All-seven-positive, cleaned file",1540,1540,TRUE
+90,5 historical,"All-seven-positive, confirmed cases",877,877,TRUE
+90,5 historical,"All-seven-positive, core-3 eligible",875,875,TRUE
+90,5 historical,"All-fourteen-positive, cleaned file",1320,1320,TRUE
+90,5 historical,"All fourteen sign fields recorded, cleaned file",1928117,1928117,TRUE
+90,5 historical,"All-fourteen-positive, core-3 eligible",848,848,TRUE
+90,5 historical,"All-fourteen-positive among all-seven-positive, cleaned file",184,184,TRUE
+90,5 historical,"Other records with all seven conditions recorded, cleaned file",1926223,1926223,TRUE
+90,5 historical,All-fourteen-positive among those other records,1136,1136,TRUE
+90,5 flags,Five-symptom rule differs from the fourteen-field rule (not substituted),TRUE,TRUE,TRUE
+90,5 flags,All-seven-positive eligible: <1 year + >=1 year = total,875,875,TRUE
+90,5 flags,Every all-seven-positive eligible record is DM+HTN+CKD,TRUE,TRUE,TRUE

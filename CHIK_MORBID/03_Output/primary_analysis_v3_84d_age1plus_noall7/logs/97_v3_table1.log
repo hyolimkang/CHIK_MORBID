@@ -1,0 +1,76 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.5.2 
+2: package ‘officer’ was built under R version 4.5.2 
+[1] "03_Output/primary_analysis_v3_84d_age1plus_noall7/tables/Table1_v3.png"
+   characteristic                                           hospitalisation
+1  Cohort selection and outcome completeness                               
+2  Primary eligible population, N                           1,065,236      
+3  Outcome status unknown, n (% of eligible)                296,128 (27.8%)
+4  Excluded: chikungunya-attributed death before onset, n   —              
+5  Final analysis cohort, N                                 769,108        
+6  Demographic characteristics                                             
+7  Age, median (IQR), years                                 40 (25–55)     
+8  Age 1–4 years, n (%)                                     13,168 (1.7%)  
+9  Age 5–14 years, n (%)                                    66,254 (8.6%)  
+10 Age 15–39 years, n (%)                                   304,759 (39.6%)
+11 Age 40–59 years, n (%)                                   245,270 (31.9%)
+12 Age 60–74 years, n (%)                                   106,658 (13.9%)
+13 Age ≥75 years, n (%)                                     32,999 (4.3%)  
+14 Female, n (%)                                            468,872 (61.0%)
+15 Male, n (%)                                              300,236 (39.0%)
+16 Clinical outcomes                                                       
+17 Hospitalised (SINAN-recorded), n (%)                     24,134 (3.1%)  
+18 Chikungunya-attributed death within 84 days, n (%)       —              
+19 Chikungunya-attributed death after day 84 (non-event), n —              
+20 Core conditions                                                         
+21 Diabetes mellitus (DM), n (%)                            37,890 (4.9%)  
+22 Hypertension (HTN), n (%)                                92,616 (12.0%) 
+23 Chronic kidney disease (CKD), n (%)                      3,101 (0.40%)  
+24 Joint comorbidity profiles                                              
+25 None (no DM, HTN or CKD recorded), n (%)                 662,147 (86.1%)
+26 DM only, n (%)                                           12,717 (1.7%)  
+27 HTN only, n (%)                                          66,878 (8.7%)  
+28 CKD only, n (%)                                          1,368 (0.18%)  
+29 DM + HTN, n (%)                                          24,265 (3.2%)  
+30 DM + CKD, n (%)                                          260 (0.034%)   
+31 HTN + CKD, n (%)                                         825 (0.107%)   
+32 DM + HTN + CKD, n (%)                                    648 (0.084%)   
+   mortality      
+1                 
+2  1,065,236      
+3  89,796 (8.4%)  
+4  1              
+5  975,439        
+6                 
+7  39 (25–54)     
+8  16,494 (1.7%)  
+9  84,831 (8.7%)  
+10 387,879 (39.8%)
+11 311,279 (31.9%)
+12 133,329 (13.7%)
+13 41,627 (4.3%)  
+14 595,702 (61.1%)
+15 379,737 (38.9%)
+16                
+17 —              
+18 992 (0.10%)    
+19 16             
+20                
+21 44,554 (4.6%)  
+22 109,192 (11.2%)
+23 3,596 (0.37%)  
+24                
+25 849,089 (87.0%)
+26 15,220 (1.6%)  
+27 79,248 (8.1%)  
+28 1,628 (0.17%)  
+29 28,286 (2.9%)  
+30 310 (0.032%)   
+31 920 (0.094%)   
+32 738 (0.076%)   
+
+ The primary analytical population comprised 1,065,236 confirmed chikungunya cases aged ≥1 year with recorded diabetes (DM), hypertension (HTN) and chronic kidney disease (CKD) status, after the exclusion of 9,560 records identified in post hoc data-quality assessments (8,685 infants aged <1 year, 864 records with all seven underlying-condition fields recorded as yes, and 11 meeting both criteria; Supplementary Figure [flowchart]). Hospitalisation status was recorded for 769,108 cases (72.2% of the primary population), of whom 24,134 (3.1%) were hospitalised. The mortality cohort comprised 975,439 cases with a recorded final outcome, among whom 992 (0.10%) chikungunya-attributed deaths were recorded within 84 days of symptom onset; 16 later deaths were classified as non-events and 1 record with death recorded before symptom onset was excluded. The median age was 40 years (IQR 25–55) in the hospitalisation cohort and 39 years (IQR 25–54) in the mortality cohort, and 61.0% and 61.1% of cases, respectively, were female. Children aged 1–14 years accounted for 10.3% of the hospitalisation cohort and adults aged ≥60 years for 18.2%. In the hospitalisation cohort, HTN was recorded in 12.0% of cases, DM in 4.9% and CKD in 0.40%; 86.1% had none of the three core conditions recorded (corresponding figures in the mortality cohort: 11.2%, 4.6%, 0.37% and 87.0%). Multimorbidity profiles involving CKD were rare: DM + CKD, HTN + CKD and DM + HTN + CKD comprised 260 (0.034%), 825 (0.107%) and 648 (0.084%) cases in the hospitalisation cohort and 310, 920 and 738 cases in the mortality cohort (Table 1). The None profile denotes the absence of the three recorded core conditions, not the absence of all underlying conditions. 
+[1] section  check    expected observed
+<0 rows> (or 0-length row.names)
+[97_table1 16:01:49] 22 / 22 validation checks passed
+[97_table1 16:01:49] done

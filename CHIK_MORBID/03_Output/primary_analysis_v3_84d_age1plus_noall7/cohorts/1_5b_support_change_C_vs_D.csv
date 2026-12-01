@@ -1,0 +1,97 @@
+outcome,age_group,core_profile,n_cases_D,n_cases_C,n_events_D,n_events_C,n_nonevents_D,n_nonevents_C,support_class_D,support_class_C,changed_class,cases_removed,events_removed
+Hospitalisation,1-4,None,13073,13073,1621,1621,11452,11452,adequate,adequate,FALSE,0,0
+Hospitalisation,1-4,DM,29,29,2,2,27,27,sparse,sparse,FALSE,0,0
+Hospitalisation,1-4,HTN,42,42,6,6,36,36,sparse,sparse,FALSE,0,0
+Hospitalisation,1-4,CKD,18,18,6,6,12,12,sparse,sparse,FALSE,0,0
+Hospitalisation,1-4,DM+HTN,4,4,0,0,4,4,no events,no events,FALSE,0,0
+Hospitalisation,1-4,DM+CKD,0,0,0,0,0,0,no events,no events,FALSE,0,0
+Hospitalisation,1-4,HTN+CKD,0,0,0,0,0,0,no events,no events,FALSE,0,0
+Hospitalisation,1-4,DM+HTN+CKD,2,8,0,0,2,8,no events,no events,FALSE,6,0
+Hospitalisation,5-14,None,65702,65702,3689,3689,62013,62013,adequate,adequate,FALSE,0,0
+Hospitalisation,5-14,DM,205,205,16,16,189,189,adequate,adequate,FALSE,0,0
+Hospitalisation,5-14,HTN,194,194,15,15,179,179,adequate,adequate,FALSE,0,0
+Hospitalisation,5-14,CKD,100,100,16,16,84,84,adequate,adequate,FALSE,0,0
+Hospitalisation,5-14,DM+HTN,28,28,4,4,24,24,sparse,sparse,FALSE,0,0
+Hospitalisation,5-14,DM+CKD,6,6,1,1,5,5,sparse,sparse,FALSE,0,0
+Hospitalisation,5-14,HTN+CKD,12,12,1,1,11,11,sparse,sparse,FALSE,0,0
+Hospitalisation,5-14,DM+HTN+CKD,7,67,3,8,4,59,sparse,sparse,FALSE,60,5
+Hospitalisation,15-39,None,293837,293837,6876,6876,286961,286961,adequate,adequate,FALSE,0,0
+Hospitalisation,15-39,DM,2206,2206,113,113,2093,2093,adequate,adequate,FALSE,0,0
+Hospitalisation,15-39,HTN,7086,7086,281,281,6805,6805,adequate,adequate,FALSE,0,0
+Hospitalisation,15-39,CKD,441,441,33,33,408,408,adequate,adequate,FALSE,0,0
+Hospitalisation,15-39,DM+HTN,1003,1003,57,57,946,946,adequate,adequate,FALSE,0,0
+Hospitalisation,15-39,DM+CKD,38,38,1,1,37,37,sparse,sparse,FALSE,0,0
+Hospitalisation,15-39,HTN+CKD,87,87,12,12,75,75,adequate,adequate,FALSE,0,0
+Hospitalisation,15-39,DM+HTN+CKD,61,331,8,15,53,316,sparse,adequate,TRUE,270,7
+Hospitalisation,40-59,None,200502,200502,4106,4106,196396,196396,adequate,adequate,FALSE,0,0
+Hospitalisation,40-59,DM,5710,5710,185,185,5525,5525,adequate,adequate,FALSE,0,0
+Hospitalisation,40-59,HTN,29481,29481,827,827,28654,28654,adequate,adequate,FALSE,0,0
+Hospitalisation,40-59,CKD,477,477,24,24,453,453,adequate,adequate,FALSE,0,0
+Hospitalisation,40-59,DM+HTN,8557,8557,317,317,8240,8240,adequate,adequate,FALSE,0,0
+Hospitalisation,40-59,DM+CKD,101,101,8,8,93,93,sparse,sparse,FALSE,0,0
+Hospitalisation,40-59,HTN+CKD,283,283,19,19,264,264,adequate,adequate,FALSE,0,0
+Hospitalisation,40-59,DM+HTN+CKD,159,363,21,25,138,338,adequate,adequate,FALSE,204,4
+Hospitalisation,60-74,None,69404,69404,1720,1720,67684,67684,adequate,adequate,FALSE,0,0
+Hospitalisation,60-74,DM,3573,3573,154,154,3419,3419,adequate,adequate,FALSE,0,0
+Hospitalisation,60-74,HTN,21944,21944,846,846,21098,21098,adequate,adequate,FALSE,0,0
+Hospitalisation,60-74,CKD,231,231,15,15,216,216,adequate,adequate,FALSE,0,0
+Hospitalisation,60-74,DM+HTN,10936,10936,602,602,10334,10334,adequate,adequate,FALSE,0,0
+Hospitalisation,60-74,DM+CKD,70,70,8,8,62,62,sparse,sparse,FALSE,0,0
+Hospitalisation,60-74,HTN+CKD,238,238,41,41,197,197,adequate,adequate,FALSE,0,0
+Hospitalisation,60-74,DM+HTN+CKD,262,325,50,52,212,273,adequate,adequate,FALSE,63,2
+Hospitalisation,75+,None,19629,19629,940,940,18689,18689,adequate,adequate,FALSE,0,0
+Hospitalisation,75+,DM,994,994,121,121,873,873,adequate,adequate,FALSE,0,0
+Hospitalisation,75+,HTN,8131,8131,770,770,7361,7361,adequate,adequate,FALSE,0,0
+Hospitalisation,75+,CKD,101,101,28,28,73,73,adequate,adequate,FALSE,0,0
+Hospitalisation,75+,DM+HTN,3737,3737,461,461,3276,3276,adequate,adequate,FALSE,0,0
+Hospitalisation,75+,DM+CKD,45,45,9,9,36,36,sparse,sparse,FALSE,0,0
+Hospitalisation,75+,HTN+CKD,205,205,58,58,147,147,adequate,adequate,FALSE,0,0
+Hospitalisation,75+,DM+HTN+CKD,157,166,43,44,114,122,adequate,adequate,FALSE,9,1
+"Mortality, 84-day",1-4,None,16379,16379,16,16,16363,16363,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",1-4,DM,32,32,0,0,32,32,no events,no events,FALSE,0,0
+"Mortality, 84-day",1-4,HTN,54,54,0,0,54,54,no events,no events,FALSE,0,0
+"Mortality, 84-day",1-4,CKD,19,19,0,0,19,19,no events,no events,FALSE,0,0
+"Mortality, 84-day",1-4,DM+HTN,8,8,0,0,8,8,no events,no events,FALSE,0,0
+"Mortality, 84-day",1-4,DM+CKD,0,0,0,0,0,0,no events,no events,FALSE,0,0
+"Mortality, 84-day",1-4,HTN+CKD,0,0,0,0,0,0,no events,no events,FALSE,0,0
+"Mortality, 84-day",1-4,DM+HTN+CKD,2,9,0,0,2,9,no events,no events,FALSE,7,0
+"Mortality, 84-day",5-14,None,84132,84132,26,26,84106,84106,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",5-14,DM,259,259,0,0,259,259,no events,no events,FALSE,0,0
+"Mortality, 84-day",5-14,HTN,240,240,0,0,240,240,no events,no events,FALSE,0,0
+"Mortality, 84-day",5-14,CKD,136,136,1,1,135,135,sparse,sparse,FALSE,0,0
+"Mortality, 84-day",5-14,DM+HTN,36,36,0,0,36,36,no events,no events,FALSE,0,0
+"Mortality, 84-day",5-14,DM+CKD,7,7,0,0,7,7,no events,no events,FALSE,0,0
+"Mortality, 84-day",5-14,HTN+CKD,14,14,0,0,14,14,no events,no events,FALSE,0,0
+"Mortality, 84-day",5-14,DM+HTN+CKD,7,77,0,0,7,77,no events,no events,FALSE,70,0
+"Mortality, 84-day",15-39,None,374825,374825,112,112,374713,374713,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",15-39,DM,2679,2679,5,5,2674,2674,sparse,sparse,FALSE,0,0
+"Mortality, 84-day",15-39,HTN,8456,8456,10,10,8446,8446,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",15-39,CKD,536,536,1,1,535,535,sparse,sparse,FALSE,0,0
+"Mortality, 84-day",15-39,DM+HTN,1163,1163,5,5,1158,1158,sparse,sparse,FALSE,0,0
+"Mortality, 84-day",15-39,DM+CKD,50,50,0,0,50,50,no events,no events,FALSE,0,0
+"Mortality, 84-day",15-39,HTN+CKD,107,107,1,1,106,106,sparse,sparse,FALSE,0,0
+"Mortality, 84-day",15-39,DM+HTN+CKD,63,414,0,0,63,414,no events,no events,FALSE,351,0
+"Mortality, 84-day",40-59,None,257921,257921,97,97,257824,257824,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",40-59,DM,6895,6895,7,7,6888,6888,sparse,sparse,FALSE,0,0
+"Mortality, 84-day",40-59,HTN,35152,35152,34,34,35118,35118,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",40-59,CKD,559,559,0,0,559,559,no events,no events,FALSE,0,0
+"Mortality, 84-day",40-59,DM+HTN,10113,10113,22,22,10091,10091,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",40-59,DM+CKD,120,120,0,0,120,120,no events,no events,FALSE,0,0
+"Mortality, 84-day",40-59,HTN+CKD,332,332,3,3,329,329,sparse,sparse,FALSE,0,0
+"Mortality, 84-day",40-59,DM+HTN+CKD,187,452,3,3,184,449,sparse,sparse,FALSE,265,0
+"Mortality, 84-day",60-74,None,89825,89825,86,86,89739,89739,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",60-74,DM,4207,4207,9,9,4198,4198,sparse,sparse,FALSE,0,0
+"Mortality, 84-day",60-74,HTN,25723,25723,52,52,25671,25671,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",60-74,CKD,269,269,0,0,269,269,no events,no events,FALSE,0,0
+"Mortality, 84-day",60-74,DM+HTN,12671,12671,66,66,12605,12605,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",60-74,DM+CKD,77,77,0,0,77,77,no events,no events,FALSE,0,0
+"Mortality, 84-day",60-74,HTN+CKD,252,252,6,6,246,246,sparse,sparse,FALSE,0,0
+"Mortality, 84-day",60-74,DM+HTN+CKD,305,383,7,7,298,376,sparse,sparse,FALSE,78,0
+"Mortality, 84-day",75+,None,26007,26007,133,133,25874,25874,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",75+,DM,1148,1148,31,31,1117,1117,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",75+,HTN,9623,9623,131,131,9492,9492,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",75+,CKD,109,109,10,10,99,99,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",75+,DM+HTN,4295,4295,85,85,4210,4210,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",75+,DM+CKD,56,56,4,4,52,52,sparse,sparse,FALSE,0,0
+"Mortality, 84-day",75+,HTN+CKD,215,215,12,12,203,203,adequate,adequate,FALSE,0,0
+"Mortality, 84-day",75+,DM+HTN+CKD,174,189,17,17,157,172,adequate,adequate,FALSE,15,0

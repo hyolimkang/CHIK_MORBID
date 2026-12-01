@@ -1,0 +1,13 @@
+cohort,pct_all14,restriction,n,n_all14,events_all14
+Core-3 eligible,0.07153344423207628,Neither (retained),1065236,762,NA
+Core-3 eligible,0.04605641911341393,Infant only (<1 year),8685,4,NA
+Core-3 eligible,9.49074074074074,All-seven-positive only,864,82,NA
+Core-3 eligible,0,Both infant and all-seven-positive,11,0,0
+Hospitalisation,0.032115125574041614,Neither (retained),769108,247,8
+Hospitalisation,0.031530821377896895,Infant only (<1 year),6343,2,0
+Hospitalisation,8.823529411764707,All-seven-positive only,612,54,4
+Hospitalisation,0,Both infant and all-seven-positive,9,0,0
+"Mortality, 84-day",0.07371040116296355,Neither (retained),975439,719,0
+"Mortality, 84-day",0.05187394631046557,Infant only (<1 year),7711,4,0
+"Mortality, 84-day",9.923664122137405,All-seven-positive only,786,78,0
+"Mortality, 84-day",0,Both infant and all-seven-positive,10,0,0

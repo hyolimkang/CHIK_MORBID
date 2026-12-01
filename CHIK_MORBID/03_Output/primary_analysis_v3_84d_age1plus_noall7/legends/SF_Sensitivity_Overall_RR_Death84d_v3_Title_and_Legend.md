@@ -1,0 +1,3 @@
+**Supplementary Figure. Sensitivity analyses: overall marginal risk ratios of chikungunya-attributed death within 84 days**
+
+Marginal RR (95% CI) vs None by profile across the primary model (blue) and sensitivity sets (grey): the 2 × 2 population / all-seven exclusion scenarios (own populations), unrestricted endpoint, identical cohort, age (years) smooth, k = 20, two age-by-profile interaction models, all-fourteen-positive exclusion and non-core adjustment (Model B). Ordering is stable; magnitudes of multimorbidity RRs depend on the population restrictions and on whether age-by-profile interaction is allowed. Axis truncated at 150.

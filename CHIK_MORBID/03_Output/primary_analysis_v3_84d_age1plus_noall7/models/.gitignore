@@ -1,0 +1,2 @@
+# Fitted GAMs embed the individual-level model frame: never commit.
+*.rds

@@ -1,0 +1,24 @@
+script,section,check,expected,observed,pass
+98,0 inputs,Overall rows (2 models x 8 profiles); age-specific rows (2 x 6 x 8); within-count rows (2 x 6),"16,96,12","16,96,12",TRUE
+98,0 inputs,Inputs are the v3 primary models,TRUE,TRUE,TRUE
+98,0 inputs,Within-count RR CIs non-degenerate,12,12,TRUE
+98,Figure 1,Sparse (< 10 events) profiles,mortality_H0_84d_v3 DM+CKD,mortality_H0_84d_v3 DM+CKD,TRUE
+98,Figure 2,Display flag = None or (>= 10 events and >= 10 non-events),TRUE,TRUE,TRUE
+98,Figure 2,"Points drawn = displayed cells (A, B, C)","21,17,17","21,17,17",TRUE
+98,Figure 2,"Panels A and B: identical y range, y breaks and x range",TRUE,TRUE,TRUE
+98,Figure 2,"None estimates identical in A and B; None shown in all six age groups of A, B and C",TRUE,TRUE,TRUE
+98,Figure 2,"Six age groups, no infant group",TRUE,TRUE,TRUE
+98,Figure 2,Lines join adjacent displayed age groups only,TRUE,TRUE,TRUE
+98,Figure 3,"RD = difference of Figure 1 marginal absolute risks (pp, < 1e-10)",TRUE,TRUE,TRUE
+98,Flowchart,Final flowchart counts = cohorts/1_3c_attrition_v3.csv and key counts,769108 24134 975439 992 16,769108 24134 975439 992 16,TRUE
+98,ST4,Every sensitivity set labelled,0,0,TRUE
+98,ST8,"Age contributions to the change sum to the change in overall risk C_TD -> D_TD (all profiles, < 1e-9)",TRUE,TRUE,TRUE
+98,ST10,All-age descriptive table covers v2 cohorts (N),776072 983946,776072 983946,TRUE
+98,Supplementary,Copied figures present (pdf + png),16,16,TRUE
+98,Cross-output,"Figure 1 plotted values = estimate files (risk, RR, RD and CIs; < 1e-12)",TRUE,TRUE,TRUE
+98,Cross-output,"Figure 1 displayed text = rounded estimates (one decimal; death per 10,000)",TRUE,TRUE,TRUE
+98,Cross-output,Figure 2 plotted values = age-specific estimate file (< 1e-12),TRUE,TRUE,TRUE
+98,Cross-output,ST1 counts sum to v3 cohort N and events,"769108,24134,975439,992","769108,24134,975439,992",TRUE
+98,Cross-output,ST1/ST2/ST3 reproduce the estimate files (< 1e-12),TRUE,TRUE,TRUE
+98,Cross-output,"All main and supplementary PNGs are high resolution (>= 3,000 px wide)",TRUE,TRUE,TRUE
+98,Cross-output,Table 1 (tables/) not modified by this script,TRUE,TRUE,TRUE

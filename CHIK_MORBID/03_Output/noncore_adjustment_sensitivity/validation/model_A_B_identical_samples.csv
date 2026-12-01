@@ -1,0 +1,3 @@
+outcome,n_A,n_B,n_complete_case,events_A,events_B,events_complete_case,rows_identical_A_B,rows_identical_A_cc,noncore_identical_B_cc
+hosp,776058,776058,776058,25362,25362,25362,TRUE,TRUE,TRUE
+death,983934,983934,983934,1050,1050,1050,TRUE,TRUE,TRUE

@@ -1,0 +1,9 @@
+scenario,outcome,source,n_draws,seed,names_match_fit
+A,hosp,primary saved draws (script 62),4000,6201,TRUE
+B,hosp,all-seven saved draws (script 72),4000,7211,TRUE
+C,hosp,script 85,4000,8521,TRUE
+D,hosp,script 85,4000,8531,TRUE
+A,death,primary saved draws (script 62),4000,6202,TRUE
+B,death,all-seven saved draws (script 72),4000,7212,TRUE
+C,death,script 85,4000,8522,TRUE
+D,death,script 85,4000,8532,TRUE

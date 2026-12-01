@@ -1,0 +1,24 @@
+script,section,check,expected,observed,pass
+95,0 cohorts,Scenario cohorts (hosp A-D N),776072 775451 769720 769108,776072 775451 769720 769108,TRUE
+95,0 cohorts,Scenario cohorts (84-day mortality A-D N),983946 983150 976225 975439,983946 983150 976225 975439,TRUE
+95,0 cohorts,"Identical cohort: unrestricted endpoint on the v3 84-day rows (N, deaths = 992 + 16)",975439 1008,975439 1008,TRUE
+95,0 cohorts,Identical cohort rows in the same order as the 84-day cohort,TRUE,TRUE,TRUE
+95,1 reuse,"hosp_A (v2 H2, reconstructed) : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,1 reuse,"death84_A (v2 mortality_H0_84d) : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,1 reuse,"A draws: 4,000 each, column count = coefficients",TRUE,TRUE,TRUE
+95,1 reuse,"hosp_C (v2 H_H2_age1plus) : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,1 reuse,"H_H2_age1plus : first 1,000 draws (v2 seed 7311 ) reproduce the v2 standardised draws (max abs < 1e-10)",TRUE,TRUE,TRUE
+95,1 reuse,"death84_C (v2 M_84d_log_age1plus) : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,1 reuse,"M_84d_log_age1plus : first 1,000 draws (v2 seed 7308 ) reproduce the v2 standardised draws (max abs < 1e-10)",TRUE,TRUE,TRUE
+95,1 reuse,"hosp_D (v3 primary) : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,1 reuse,"death84_D (v3 primary) : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,2 2x2,hosp : A_TA reproduces the v2 published overall estimates and draws exactly,TRUE,TRUE,TRUE
+95,2 2x2,hosp : D_TD reproduces the v3 primary estimates exactly,TRUE,TRUE,TRUE
+95,2 2x2,death84 : A_TA reproduces the v2 published overall estimates and draws exactly,TRUE,TRUE,TRUE
+95,2 2x2,death84 : D_TD reproduces the v3 primary estimates exactly,TRUE,TRUE,TRUE
+95,2 2x2,All 2x2 sets: overall = weighted age-specific (point and draw < 1e-12); probabilities valid,TRUE,TRUE,TRUE
+95,2 2x2,Decomposition multiplies out: target x infant refit x all-seven refit = total (all profiles),TRUE,TRUE,TRUE
+95,1 reuse,"M_84d_age : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,1 reuse,"H_H2_log : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,4.4 sensitivity,"All sensitivity sets: identities < 1e-12, probabilities valid, target complete",TRUE,TRUE,TRUE
+95,4.4 sensitivity,All sensitivity fits converged,TRUE,TRUE,TRUE

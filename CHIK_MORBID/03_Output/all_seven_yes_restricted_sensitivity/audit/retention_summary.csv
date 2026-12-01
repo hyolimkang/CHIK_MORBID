@@ -1,0 +1,4 @@
+cohort,n_original,events_original,n_excluded,events_excluded,n_restricted,events_restricted,pct_excluded,pct_events_excluded,crude_risk_original_pct,crude_risk_restricted_pct,crude_risk_excluded_pct
+Core-3 eligible,1074796,NA,875,NA,1073921,NA,0.08141079795607725,NA,NA,NA,NA
+Hospitalisation,776072,25363,621,21,775451,25342,0.08001834881299673,0.08279777628829398,3.2681246069952272,3.268033699098976,3.3816425120772946
+Mortality,983947,1050,796,0,983151,1050,0.08089866628995261,0,0.10671306482971135,0.10679946417183118,0

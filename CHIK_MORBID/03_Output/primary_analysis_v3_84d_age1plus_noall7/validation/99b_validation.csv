@@ -1,0 +1,3 @@
+script,section,check,expected,observed,pass
+99b,Provenance,Every model in MODEL_PROVENANCE.csv has its object present locally,TRUE,TRUE,TRUE
+99b,Provenance,All validation checks across scripts pass,TRUE,TRUE,TRUE

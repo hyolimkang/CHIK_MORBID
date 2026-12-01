@@ -1,0 +1,161 @@
+panel,cohort,condition,core_profile,n_denominator,n_yes,prevalence_pct,lower_pct,upper_pct,cohort_label,condition_label,profile_label,count,n_profile,col,label,flag,n_not_recorded,n_unknown,n_missing
+A,death,autoimmune,None,856338,3427,0.4001924473747516,0.3870413472571028,0.4137885464612775,Chikungunya-attributed death,Autoimmune,None,0,NA,NA,NA,NA,NA,NA,NA
+A,death,autoimmune,DM,15300,207,1.3529411764705883,1.181712333596592,1.5485920801351798,Chikungunya-attributed death,Autoimmune,DM,1,NA,NA,NA,NA,NA,NA,NA
+A,death,autoimmune,HTN,79511,872,1.0967036007596431,1.0266383960507508,1.171493961071372,Chikungunya-attributed death,Autoimmune,HTN,1,NA,NA,NA,NA,NA,NA,NA
+A,death,autoimmune,CKD,1640,105,6.402439024390244,5.3165666209119555,7.692075889790126,Chikungunya-attributed death,Autoimmune,CKD,1,NA,NA,NA,NA,NA,NA,NA
+A,death,autoimmune,DM+HTN,28376,426,1.50126867775585,1.3662035947435698,1.6494632124953807,Chikungunya-attributed death,Autoimmune,DM + HTN,2,NA,NA,NA,NA,NA,NA,NA
+A,death,autoimmune,DM+CKD,313,39,12.46006389776358,9.25027862867474,16.580134829625102,Chikungunya-attributed death,Autoimmune,DM + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,death,autoimmune,HTN+CKD,924,75,8.116883116883116,6.524542617747095,10.05603344491665,Chikungunya-attributed death,Autoimmune,HTN + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,death,autoimmune,DM+HTN+CKD,1535,846,55.11400651465798,52.616143543707494,57.586336971752374,Chikungunya-attributed death,Autoimmune,DM + HTN + CKD,3,NA,NA,NA,NA,NA,NA,NA
+A,death,hematologic,None,856342,2098,0.24499557419815915,0.2347458290416798,0.2556917086318949,Chikungunya-attributed death,Haematological,None,0,NA,NA,NA,NA,NA,NA,NA
+A,death,hematologic,DM,15302,358,2.339563455757417,2.1117593901693006,2.591291146172512,Chikungunya-attributed death,Haematological,DM,1,NA,NA,NA,NA,NA,NA,NA
+A,death,hematologic,HTN,79511,551,0.6929858761680774,0.6376585740569412,0.7530773420718604,Chikungunya-attributed death,Haematological,HTN,1,NA,NA,NA,NA,NA,NA,NA
+A,death,hematologic,CKD,1640,97,5.914634146341464,4.872649207771895,7.162663428924057,Chikungunya-attributed death,Haematological,CKD,1,NA,NA,NA,NA,NA,NA,NA
+A,death,hematologic,DM+HTN,28379,287,1.0113111808027062,0.9013522078593542,1.1345308437338302,Chikungunya-attributed death,Haematological,DM + HTN,2,NA,NA,NA,NA,NA,NA,NA
+A,death,hematologic,DM+CKD,313,53,16.93290734824281,13.184811093715396,21.482829697212548,Chikungunya-attributed death,Haematological,DM + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,death,hematologic,HTN+CKD,924,76,8.225108225108226,6.621780541467199,10.174349588218089,Chikungunya-attributed death,Haematological,HTN + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,death,hematologic,DM+HTN+CKD,1535,888,57.85016286644951,55.363305251594475,60.29782725939808,Chikungunya-attributed death,Haematological,DM + HTN + CKD,3,NA,NA,NA,NA,NA,NA,NA
+A,death,hepatopathy,None,856342,2169,0.2532866541638738,0.24286165720740704,0.2641579660121309,Chikungunya-attributed death,Hepatopathy,None,0,NA,NA,NA,NA,NA,NA,NA
+A,death,hepatopathy,DM,15302,320,2.0912299045876357,1.8762459938987384,2.330262093571689,Chikungunya-attributed death,Hepatopathy,DM,1,NA,NA,NA,NA,NA,NA,NA
+A,death,hepatopathy,HTN,79511,588,0.7395203179434292,0.6823018683063324,0.8014984351020731,Chikungunya-attributed death,Hepatopathy,HTN,1,NA,NA,NA,NA,NA,NA,NA
+A,death,hepatopathy,CKD,1640,113,6.890243902439025,5.762421451968455,8.219550932739757,Chikungunya-attributed death,Hepatopathy,CKD,1,NA,NA,NA,NA,NA,NA,NA
+A,death,hepatopathy,DM+HTN,28379,436,1.5363472990591636,1.3996684475271832,1.6861447191757015,Chikungunya-attributed death,Hepatopathy,DM + HTN,2,NA,NA,NA,NA,NA,NA,NA
+A,death,hepatopathy,DM+CKD,313,69,22.04472843450479,17.806503744871076,26.96082542620327,Chikungunya-attributed death,Hepatopathy,DM + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,death,hepatopathy,HTN+CKD,924,87,9.415584415584416,7.696964504285475,11.47026036263676,Chikungunya-attributed death,Hepatopathy,HTN + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,death,hepatopathy,DM+HTN+CKD,1535,903,58.82736156351792,56.34630234719755,61.2643487336281,Chikungunya-attributed death,Hepatopathy,DM + HTN + CKD,3,NA,NA,NA,NA,NA,NA,NA
+A,death,peptic_ulcer,None,856342,2776,0.32416954908202567,0.31235093502336664,0.3364338420891243,Chikungunya-attributed death,Peptic ulcer,None,0,NA,NA,NA,NA,NA,NA,NA
+A,death,peptic_ulcer,DM,15302,182,1.1893870082342175,1.0294566188355565,1.3738183648387885,Chikungunya-attributed death,Peptic ulcer,DM,1,NA,NA,NA,NA,NA,NA,NA
+A,death,peptic_ulcer,HTN,79511,800,1.0061500924400395,0.9391086247266064,1.0779254652568273,Chikungunya-attributed death,Peptic ulcer,HTN,1,NA,NA,NA,NA,NA,NA,NA
+A,death,peptic_ulcer,CKD,1640,136,8.292682926829269,7.053474660642857,9.726821111832985,Chikungunya-attributed death,Peptic ulcer,CKD,1,NA,NA,NA,NA,NA,NA,NA
+A,death,peptic_ulcer,DM+HTN,28379,246,0.8668381549737482,0.7654385660479968,0.9815375411190282,Chikungunya-attributed death,Peptic ulcer,DM + HTN,2,NA,NA,NA,NA,NA,NA,NA
+A,death,peptic_ulcer,DM+CKD,313,42,13.4185303514377,10.082820430803768,17.64128459877352,Chikungunya-attributed death,Peptic ulcer,DM + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,death,peptic_ulcer,HTN+CKD,924,92,9.956709956709958,8.188763204126493,12.056231997903446,Chikungunya-attributed death,Peptic ulcer,HTN + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,death,peptic_ulcer,DM+HTN+CKD,1535,868,56.5472312703583,54.0541780616703,59.007596356211465,Chikungunya-attributed death,Peptic ulcer,DM + HTN + CKD,3,NA,NA,NA,NA,NA,NA,NA
+A,hosp,autoimmune,None,668106,2936,0.43945122480564464,0.42387289677793366,0.4555994735123721,Hospitalisation,Autoimmune,None,0,NA,NA,NA,NA,NA,NA,NA
+A,hosp,autoimmune,DM,12789,180,1.4074595355383532,1.2174012153199965,1.6267007771253534,Hospitalisation,Autoimmune,DM,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,autoimmune,HTN,67093,741,1.104437124588258,1.028108930806605,1.1863641002862202,Hospitalisation,Autoimmune,HTN,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,autoimmune,CKD,1379,81,5.873821609862219,4.751051315136647,7.241752181088145,Hospitalisation,Autoimmune,CKD,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,autoimmune,DM+HTN,24334,377,1.549272622667872,1.4015714456120782,1.7122686215235057,Hospitalisation,Autoimmune,DM + HTN,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,autoimmune,DM+CKD,262,38,14.50381679389313,10.752751171111363,19.280735394483333,Hospitalisation,Autoimmune,DM + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,autoimmune,HTN+CKD,828,66,7.971014492753623,6.314352647348451,10.015857560408836,Hospitalisation,Autoimmune,HTN + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,autoimmune,DM+HTN+CKD,1270,668,52.59842519685039,49.84854203103908,55.33263648556392,Hospitalisation,Autoimmune,DM + HTN + CKD,3,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hematologic,None,668110,1726,0.2583406924009519,0.2464514556388848,0.2708019290949046,Hospitalisation,Haematological,None,0,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hematologic,DM,12791,285,2.2281291533109218,1.986324697160164,2.4986191817269865,Hospitalisation,Haematological,DM,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hematologic,HTN,67093,468,0.6975392365820577,0.6373246801065839,0.7633991667789694,Hospitalisation,Haematological,HTN,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hematologic,CKD,1379,71,5.148658448150834,4.1018634444054,6.44464265652317,Hospitalisation,Haematological,CKD,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hematologic,DM+HTN,24338,251,1.0313090640151203,0.9118863890830272,1.1661875301659763,Hospitalisation,Haematological,DM + HTN,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hematologic,DM+CKD,262,47,17.938931297709924,13.766857683085725,23.037581795515933,Hospitalisation,Haematological,DM + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hematologic,HTN+CKD,828,61,7.367149758454106,5.777892970890815,9.350165084679071,Hospitalisation,Haematological,HTN + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hematologic,DM+HTN+CKD,1270,707,55.669291338582674,52.9241021112292,58.380287379540974,Hospitalisation,Haematological,DM + HTN + CKD,3,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hepatopathy,None,668110,1792,0.2682193052042328,0.2561001541895739,0.28091034255251923,Hospitalisation,Hepatopathy,None,0,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hepatopathy,DM,12791,258,2.0170432335235713,1.7874314988647146,2.275467291196636,Hospitalisation,Hepatopathy,DM,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hepatopathy,HTN,67093,499,0.7437437586633479,0.6814915427527941,0.8116360576508009,Hospitalisation,Hepatopathy,HTN,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hepatopathy,CKD,1379,90,6.5264684554024655,5.339842624779098,7.954628527212296,Hospitalisation,Hepatopathy,CKD,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hepatopathy,DM+HTN,24338,399,1.6394116196893749,1.487337123656837,1.8067499739737032,Hospitalisation,Hepatopathy,DM + HTN,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hepatopathy,DM+CKD,262,63,24.04580152671756,19.269904447134916,29.57178465459024,Hospitalisation,Hepatopathy,DM + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hepatopathy,HTN+CKD,828,77,9.29951690821256,7.504926116479088,11.470018826090469,Hospitalisation,Hepatopathy,HTN + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,hepatopathy,DM+HTN+CKD,1270,711,55.98425196850393,53.24013620756504,58.69227492158126,Hospitalisation,Hepatopathy,DM + HTN + CKD,3,NA,NA,NA,NA,NA,NA,NA
+A,hosp,peptic_ulcer,None,668110,2283,0.34171019742258013,0.3279998792485983,0.3559915568279969,Hospitalisation,Peptic ulcer,None,0,NA,NA,NA,NA,NA,NA,NA
+A,hosp,peptic_ulcer,DM,12791,150,1.1726995543741694,1.0002481362712832,1.3744702984868704,Hospitalisation,Peptic ulcer,DM,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,peptic_ulcer,HTN,67093,648,0.9658235583443876,0.8945764998436346,1.042685270695065,Hospitalisation,Peptic ulcer,HTN,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,peptic_ulcer,CKD,1379,95,6.889050036258158,5.668569377156535,8.349050472482972,Hospitalisation,Peptic ulcer,CKD,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,peptic_ulcer,DM+HTN,24337,227,0.9327361630439248,0.8194714344037047,1.0614884313234534,Hospitalisation,Peptic ulcer,DM + HTN,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,peptic_ulcer,DM+CKD,262,36,13.740458015267176,10.092898428785658,18.435931933918603,Hospitalisation,Peptic ulcer,DM + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,peptic_ulcer,HTN+CKD,828,79,9.541062801932368,7.722758933948032,11.733046869496484,Hospitalisation,Peptic ulcer,HTN + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,peptic_ulcer,DM+HTN+CKD,1270,690,54.330708661417326,51.58219000082689,57.053107526844784,Hospitalisation,Peptic ulcer,DM + HTN + CKD,3,NA,NA,NA,NA,NA,NA,NA
+A,hosp,all_four,None,668106,2,2.993536953716925e-4,8.209361908315376e-5,0.0010915844700724057,Hospitalisation,All four 'yes',None,0,NA,NA,NA,NA,NA,NA,NA
+A,hosp,all_four,DM,12789,2,0.01563843928375948,0.004288728878427782,0.05700694844185527,Hospitalisation,All four 'yes',DM,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,all_four,HTN,67090,0,0,0,0.005725501383091689,Hospitalisation,All four 'yes',HTN,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,all_four,CKD,1379,24,1.7403915881073242,1.172293323626645,2.5766150194096724,Hospitalisation,All four 'yes',CKD,1,NA,NA,NA,NA,NA,NA,NA
+A,hosp,all_four,DM+HTN,24334,4,0.016437905810799704,0.006392560362504927,0.04226195503784279,Hospitalisation,All four 'yes',DM + HTN,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,all_four,DM+CKD,262,23,8.778625954198473,5.920807123006766,12.827757920909654,Hospitalisation,All four 'yes',DM + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,all_four,HTN+CKD,828,18,2.1739130434782608,1.3794558204293919,3.410093726328901,Hospitalisation,All four 'yes',HTN + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,hosp,all_four,DM+HTN+CKD,1270,621,48.89763779527559,46.15588123751237,51.64604302817119,Hospitalisation,All four 'yes',DM + HTN + CKD,3,NA,NA,NA,NA,NA,NA,NA
+A,death,all_four,None,856338,1,1.1677631963079999e-4,2.0613890823988283e-5,6.615271115055149e-4,Chikungunya-attributed death,All four 'yes',None,0,NA,NA,NA,NA,NA,NA,NA
+A,death,all_four,DM,15300,2,0.013071895424836602,0.0035848584138542332,0.04765364168295991,Chikungunya-attributed death,All four 'yes',DM,1,NA,NA,NA,NA,NA,NA,NA
+A,death,all_four,HTN,79508,0,0,0,0.004831304055111867,Chikungunya-attributed death,All four 'yes',HTN,1,NA,NA,NA,NA,NA,NA,NA
+A,death,all_four,CKD,1640,36,2.1951219512195124,1.5897635519800681,3.0239087954191404,Chikungunya-attributed death,All four 'yes',CKD,1,NA,NA,NA,NA,NA,NA,NA
+A,death,all_four,DM+HTN,28376,8,0.028192839018889203,0.014286681178309803,0.05562723588667517,Chikungunya-attributed death,All four 'yes',DM + HTN,2,NA,NA,NA,NA,NA,NA,NA
+A,death,all_four,DM+CKD,313,25,7.987220447284345,5.468412611402705,11.52477351426903,Chikungunya-attributed death,All four 'yes',DM + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,death,all_four,HTN+CKD,924,25,2.705627705627706,1.8392594734937162,3.963613238092996,Chikungunya-attributed death,All four 'yes',HTN + CKD,2,NA,NA,NA,NA,NA,NA,NA
+A,death,all_four,DM+HTN+CKD,1535,796,51.85667752442997,49.35559608258851,54.348489200094384,Chikungunya-attributed death,All four 'yes',DM + HTN + CKD,3,NA,NA,NA,NA,NA,NA,NA
+B,death,NA,None,NA,NA,NA,NA,NA,Mortality cohort,NA,None,NA,856342,Patients (N),"856,342",FALSE,NA,NA,NA
+B,death,NA,DM,NA,NA,NA,NA,NA,Mortality cohort,NA,DM,NA,15302,Patients (N),"15,302",FALSE,NA,NA,NA
+B,death,NA,HTN,NA,NA,NA,NA,NA,Mortality cohort,NA,HTN,NA,79512,Patients (N),"79,512",FALSE,NA,NA,NA
+B,death,NA,CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,CKD,NA,1640,Patients (N),"1,640",FALSE,NA,NA,NA
+B,death,NA,DM+HTN,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + HTN,NA,28379,Patients (N),"28,379",FALSE,NA,NA,NA
+B,death,NA,DM+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + CKD,NA,313,Patients (N),313,FALSE,NA,NA,NA
+B,death,NA,HTN+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,HTN + CKD,NA,924,Patients (N),924,FALSE,NA,NA,NA
+B,death,NA,DM+HTN+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + HTN + CKD,NA,1535,Patients (N),"1,535",FALSE,NA,NA,NA
+B,hosp,NA,None,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,None,NA,668110,Patients (N),"668,110",FALSE,NA,NA,NA
+B,hosp,NA,DM,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM,NA,12791,Patients (N),"12,791",FALSE,NA,NA,NA
+B,hosp,NA,HTN,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,HTN,NA,67094,Patients (N),"67,094",FALSE,NA,NA,NA
+B,hosp,NA,CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,CKD,NA,1379,Patients (N),"1,379",FALSE,NA,NA,NA
+B,hosp,NA,DM+HTN,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + HTN,NA,24338,Patients (N),"24,338",FALSE,NA,NA,NA
+B,hosp,NA,DM+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + CKD,NA,262,Patients (N),262,FALSE,NA,NA,NA
+B,hosp,NA,HTN+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,HTN + CKD,NA,828,Patients (N),828,FALSE,NA,NA,NA
+B,hosp,NA,DM+HTN+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + HTN + CKD,NA,1270,Patients (N),"1,270",FALSE,NA,NA,NA
+B,death,autoimmune,None,NA,NA,NA,NA,NA,Mortality cohort,NA,None,NA,856342,Autoimmune,4,TRUE,4,4,0
+B,death,autoimmune,DM,NA,NA,NA,NA,NA,Mortality cohort,NA,DM,NA,15302,Autoimmune,2,TRUE,2,2,0
+B,death,autoimmune,HTN,NA,NA,NA,NA,NA,Mortality cohort,NA,HTN,NA,79512,Autoimmune,1,TRUE,1,1,0
+B,death,autoimmune,CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,CKD,NA,1640,Autoimmune,0,FALSE,0,0,0
+B,death,autoimmune,DM+HTN,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + HTN,NA,28379,Autoimmune,3,TRUE,3,3,0
+B,death,autoimmune,DM+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + CKD,NA,313,Autoimmune,0,FALSE,0,0,0
+B,death,autoimmune,HTN+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,HTN + CKD,NA,924,Autoimmune,0,FALSE,0,0,0
+B,death,autoimmune,DM+HTN+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + HTN + CKD,NA,1535,Autoimmune,0,FALSE,0,0,0
+B,death,hematologic,None,NA,NA,NA,NA,NA,Mortality cohort,NA,None,NA,856342,Haematological,0,FALSE,0,0,0
+B,death,hematologic,DM,NA,NA,NA,NA,NA,Mortality cohort,NA,DM,NA,15302,Haematological,0,FALSE,0,0,0
+B,death,hematologic,HTN,NA,NA,NA,NA,NA,Mortality cohort,NA,HTN,NA,79512,Haematological,1,TRUE,1,1,0
+B,death,hematologic,CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,CKD,NA,1640,Haematological,0,FALSE,0,0,0
+B,death,hematologic,DM+HTN,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + HTN,NA,28379,Haematological,0,FALSE,0,0,0
+B,death,hematologic,DM+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + CKD,NA,313,Haematological,0,FALSE,0,0,0
+B,death,hematologic,HTN+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,HTN + CKD,NA,924,Haematological,0,FALSE,0,0,0
+B,death,hematologic,DM+HTN+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + HTN + CKD,NA,1535,Haematological,0,FALSE,0,0,0
+B,death,hepatopathy,None,NA,NA,NA,NA,NA,Mortality cohort,NA,None,NA,856342,Hepatopathy,0,FALSE,0,0,0
+B,death,hepatopathy,DM,NA,NA,NA,NA,NA,Mortality cohort,NA,DM,NA,15302,Hepatopathy,0,FALSE,0,0,0
+B,death,hepatopathy,HTN,NA,NA,NA,NA,NA,Mortality cohort,NA,HTN,NA,79512,Hepatopathy,1,TRUE,1,1,0
+B,death,hepatopathy,CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,CKD,NA,1640,Hepatopathy,0,FALSE,0,0,0
+B,death,hepatopathy,DM+HTN,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + HTN,NA,28379,Hepatopathy,0,FALSE,0,0,0
+B,death,hepatopathy,DM+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + CKD,NA,313,Hepatopathy,0,FALSE,0,0,0
+B,death,hepatopathy,HTN+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,HTN + CKD,NA,924,Hepatopathy,0,FALSE,0,0,0
+B,death,hepatopathy,DM+HTN+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + HTN + CKD,NA,1535,Hepatopathy,0,FALSE,0,0,0
+B,death,peptic_ulcer,None,NA,NA,NA,NA,NA,Mortality cohort,NA,None,NA,856342,Peptic ulcer,0,FALSE,0,0,0
+B,death,peptic_ulcer,DM,NA,NA,NA,NA,NA,Mortality cohort,NA,DM,NA,15302,Peptic ulcer,0,FALSE,0,0,0
+B,death,peptic_ulcer,HTN,NA,NA,NA,NA,NA,Mortality cohort,NA,HTN,NA,79512,Peptic ulcer,1,TRUE,1,1,0
+B,death,peptic_ulcer,CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,CKD,NA,1640,Peptic ulcer,0,FALSE,0,0,0
+B,death,peptic_ulcer,DM+HTN,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + HTN,NA,28379,Peptic ulcer,0,FALSE,0,0,0
+B,death,peptic_ulcer,DM+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + CKD,NA,313,Peptic ulcer,0,FALSE,0,0,0
+B,death,peptic_ulcer,HTN+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,HTN + CKD,NA,924,Peptic ulcer,0,FALSE,0,0,0
+B,death,peptic_ulcer,DM+HTN+CKD,NA,NA,NA,NA,NA,Mortality cohort,NA,DM + HTN + CKD,NA,1535,Peptic ulcer,0,FALSE,0,0,0
+B,hosp,autoimmune,None,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,None,NA,668110,Autoimmune,4,TRUE,4,4,0
+B,hosp,autoimmune,DM,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM,NA,12791,Autoimmune,2,TRUE,2,2,0
+B,hosp,autoimmune,HTN,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,HTN,NA,67094,Autoimmune,1,TRUE,1,1,0
+B,hosp,autoimmune,CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,CKD,NA,1379,Autoimmune,0,FALSE,0,0,0
+B,hosp,autoimmune,DM+HTN,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + HTN,NA,24338,Autoimmune,4,TRUE,4,4,0
+B,hosp,autoimmune,DM+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + CKD,NA,262,Autoimmune,0,FALSE,0,0,0
+B,hosp,autoimmune,HTN+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,HTN + CKD,NA,828,Autoimmune,0,FALSE,0,0,0
+B,hosp,autoimmune,DM+HTN+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + HTN + CKD,NA,1270,Autoimmune,0,FALSE,0,0,0
+B,hosp,hematologic,None,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,None,NA,668110,Haematological,0,FALSE,0,0,0
+B,hosp,hematologic,DM,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM,NA,12791,Haematological,0,FALSE,0,0,0
+B,hosp,hematologic,HTN,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,HTN,NA,67094,Haematological,1,TRUE,1,1,0
+B,hosp,hematologic,CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,CKD,NA,1379,Haematological,0,FALSE,0,0,0
+B,hosp,hematologic,DM+HTN,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + HTN,NA,24338,Haematological,0,FALSE,0,0,0
+B,hosp,hematologic,DM+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + CKD,NA,262,Haematological,0,FALSE,0,0,0
+B,hosp,hematologic,HTN+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,HTN + CKD,NA,828,Haematological,0,FALSE,0,0,0
+B,hosp,hematologic,DM+HTN+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + HTN + CKD,NA,1270,Haematological,0,FALSE,0,0,0
+B,hosp,hepatopathy,None,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,None,NA,668110,Hepatopathy,0,FALSE,0,0,0
+B,hosp,hepatopathy,DM,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM,NA,12791,Hepatopathy,0,FALSE,0,0,0
+B,hosp,hepatopathy,HTN,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,HTN,NA,67094,Hepatopathy,1,TRUE,1,1,0
+B,hosp,hepatopathy,CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,CKD,NA,1379,Hepatopathy,0,FALSE,0,0,0
+B,hosp,hepatopathy,DM+HTN,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + HTN,NA,24338,Hepatopathy,0,FALSE,0,0,0
+B,hosp,hepatopathy,DM+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + CKD,NA,262,Hepatopathy,0,FALSE,0,0,0
+B,hosp,hepatopathy,HTN+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,HTN + CKD,NA,828,Hepatopathy,0,FALSE,0,0,0
+B,hosp,hepatopathy,DM+HTN+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + HTN + CKD,NA,1270,Hepatopathy,0,FALSE,0,0,0
+B,hosp,peptic_ulcer,None,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,None,NA,668110,Peptic ulcer,0,FALSE,0,0,0
+B,hosp,peptic_ulcer,DM,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM,NA,12791,Peptic ulcer,0,FALSE,0,0,0
+B,hosp,peptic_ulcer,HTN,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,HTN,NA,67094,Peptic ulcer,1,TRUE,1,1,0
+B,hosp,peptic_ulcer,CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,CKD,NA,1379,Peptic ulcer,0,FALSE,0,0,0
+B,hosp,peptic_ulcer,DM+HTN,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + HTN,NA,24338,Peptic ulcer,1,TRUE,1,1,0
+B,hosp,peptic_ulcer,DM+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + CKD,NA,262,Peptic ulcer,0,FALSE,0,0,0
+B,hosp,peptic_ulcer,HTN+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,HTN + CKD,NA,828,Peptic ulcer,0,FALSE,0,0,0
+B,hosp,peptic_ulcer,DM+HTN+CKD,NA,NA,NA,NA,NA,Hospitalisation cohort,NA,DM + HTN + CKD,NA,1270,Peptic ulcer,0,FALSE,0,0,0

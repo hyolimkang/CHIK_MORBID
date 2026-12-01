@@ -1,0 +1,33 @@
+"row","characteristic","hospitalisation","mortality","is_section_heading"
+1,"Cohort selection and outcome completeness","","",TRUE
+2,"Primary eligible population, N","1,065,236","1,065,236",FALSE
+3,"Outcome status unknown, n (% of eligible)","296,128 (27.8%)","89,796 (8.4%)",FALSE
+4,"Excluded: chikungunya-attributed death before onset, n","—","1",FALSE
+5,"Final analysis cohort, N","769,108","975,439",FALSE
+6,"Demographic characteristics","","",TRUE
+7,"Age, median (IQR), years","40 (25–55)","39 (25–54)",FALSE
+8,"Age 1–4 years, n (%)","13,168 (1.7%)","16,494 (1.7%)",FALSE
+9,"Age 5–14 years, n (%)","66,254 (8.6%)","84,831 (8.7%)",FALSE
+10,"Age 15–39 years, n (%)","304,759 (39.6%)","387,879 (39.8%)",FALSE
+11,"Age 40–59 years, n (%)","245,270 (31.9%)","311,279 (31.9%)",FALSE
+12,"Age 60–74 years, n (%)","106,658 (13.9%)","133,329 (13.7%)",FALSE
+13,"Age ≥75 years, n (%)","32,999 (4.3%)","41,627 (4.3%)",FALSE
+14,"Female, n (%)","468,872 (61.0%)","595,702 (61.1%)",FALSE
+15,"Male, n (%)","300,236 (39.0%)","379,737 (38.9%)",FALSE
+16,"Clinical outcomes","","",TRUE
+17,"Hospitalised (SINAN-recorded), n (%)","24,134 (3.1%)","—",FALSE
+18,"Chikungunya-attributed death within 84 days, n (%)","—","992 (0.10%)",FALSE
+19,"Chikungunya-attributed death after day 84 (non-event), n","—","16",FALSE
+20,"Core conditions","","",TRUE
+21,"Diabetes mellitus (DM), n (%)","37,890 (4.9%)","44,554 (4.6%)",FALSE
+22,"Hypertension (HTN), n (%)","92,616 (12.0%)","109,192 (11.2%)",FALSE
+23,"Chronic kidney disease (CKD), n (%)","3,101 (0.40%)","3,596 (0.37%)",FALSE
+24,"Joint comorbidity profiles","","",TRUE
+25,"None (no DM, HTN or CKD recorded), n (%)","662,147 (86.1%)","849,089 (87.0%)",FALSE
+26,"DM only, n (%)","12,717 (1.7%)","15,220 (1.6%)",FALSE
+27,"HTN only, n (%)","66,878 (8.7%)","79,248 (8.1%)",FALSE
+28,"CKD only, n (%)","1,368 (0.18%)","1,628 (0.17%)",FALSE
+29,"DM + HTN, n (%)","24,265 (3.2%)","28,286 (2.9%)",FALSE
+30,"DM + CKD, n (%)","260 (0.034%)","310 (0.032%)",FALSE
+31,"HTN + CKD, n (%)","825 (0.107%)","920 (0.094%)",FALSE
+32,"DM + HTN + CKD, n (%)","648 (0.084%)","738 (0.076%)",FALSE

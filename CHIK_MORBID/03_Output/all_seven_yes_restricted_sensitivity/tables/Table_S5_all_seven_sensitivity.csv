@@ -1,0 +1,17 @@
+outcome,core_profile,cases_events_primary,cases_events_restricted,rr_primary,rr_restricted,rr_change_pct
+Hospitalisation,None,"668,110 / 20,134","668,110 / 20,134",1 (reference),1 (reference),—
+Hospitalisation,DM,"12,791 / 598","12,791 / 598",1.78 (1.60–1.99),1.78 (1.61–2.01),+0.1
+Hospitalisation,HTN,"67,094 / 2,756","67,094 / 2,756",1.49 (1.37–1.63),1.49 (1.37–1.63),+0.1
+Hospitalisation,CKD,"1,379 / 124","1,379 / 124",2.86 (2.45–3.40),2.87 (2.44–3.42),+0.2
+Hospitalisation,DM+HTN,"24,338 / 1,447","24,338 / 1,447",2.05 (1.77–2.44),2.06 (1.75–2.47),+0.4
+Hospitalisation,DM+CKD,262 / 27,262 / 27,3.22 (2.10–5.13),3.28 (2.13–5.30),+2.0
+Hospitalisation,HTN+CKD,828 / 131,828 / 131,3.66 (2.82–4.86),3.70 (2.89–4.92),+1.1
+Hospitalisation,DM+HTN+CKD,"1,270 / 146",649 / 125,2.86 (2.43–3.44),5.22 (4.07–6.89),+82.6
+Chikungunya-attributed death,None,"856,342 / 522","856,342 / 522",1 (reference),1 (reference),—
+Chikungunya-attributed death,DM,"15,302 / 53","15,302 / 53",3.84 (2.92–5.08),3.87 (2.91–5.14),+0.8
+Chikungunya-attributed death,HTN,"79,512 / 228","79,512 / 228",2.52 (2.13–2.97),2.55 (2.16–3.00),+1.1
+Chikungunya-attributed death,CKD,"1,640 / 12","1,640 / 12",7.99 (4.56–14.02),8.04 (4.53–13.87),+0.6
+Chikungunya-attributed death,DM+HTN,"28,379 / 181","28,379 / 181",5.04 (4.20–6.11),5.10 (4.21–6.15),+1.2
+Chikungunya-attributed death,DM+CKD,313 / 4†,313 / 4†,9.89 (3.64–24.87),10.01 (3.87–25.70),+1.2
+Chikungunya-attributed death,HTN+CKD,924 / 22,924 / 22,12.58 (8.24–19.49),12.75 (8.22–19.61),+1.3
+Chikungunya-attributed death,DM+HTN+CKD,"1,535 / 28",739 / 28,16.00 (10.80–23.20),21.73 (14.48–31.90),+35.8

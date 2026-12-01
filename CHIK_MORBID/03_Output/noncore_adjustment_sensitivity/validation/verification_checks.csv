@@ -1,0 +1,100 @@
+section,check,required,pass,detail
+A,"Core-3 eligible N = 1,074,796",TRUE,TRUE,1074796
+A,"Hospitalisation cohort N = 776,072 and events = 25,363",TRUE,TRUE,776072 25363
+A,"Mortality cohort N = 983,947 and deaths = 1,050",TRUE,TRUE,983947 1050
+A,Profile N and events equal primary profile_event_support.csv: hosp,TRUE,TRUE,
+A,Profile N and events equal primary profile_event_support.csv: death,TRUE,TRUE,
+A,Script 66/67 reconciliation (row-by-row identity with primary model frames) all passed,TRUE,TRUE,41 + 41 checks
+B,"Profile labels: exactly 8 mutually exclusive profiles, none missing",TRUE,TRUE,
+B,"Core profile in Model A frame = independently derived profile, row by row: hosp",TRUE,TRUE,
+C,"Non-core factors in Model B frame = raw recorded values, row by row: hosp",TRUE,TRUE,
+C,Non-core reference level is 'no' (coefficients are '<condition>yes'): hosp,TRUE,TRUE,
+C,Unknown/blank never coded as 'no': no such value enters Model B; excluded = patients with >= 1 unknown/blank: hosp,TRUE,TRUE,14 patients with an unknown/blank value excluded
+D,Complete-case N and events = model frames = audit table: hosp,TRUE,TRUE,"776058 patients, 25362 events"
+D,"Outcome, age, sex, year, state in Model A frame = independent derivation, row by row: hosp",TRUE,TRUE,
+D,Profile-specific complete-case events = estimate table counts: hosp,TRUE,TRUE,
+E,"Models A and B fitted to identical patients (all shared columns, row by row): hosp",TRUE,TRUE,
+F,Standardisation target identical for A and B and equal to the complete-case sample: hosp,TRUE,TRUE,39512 combinations; digest 90a39af2a941c0ffb233bda9a8a98660
+B,"Core profile in Model A frame = independently derived profile, row by row: death",TRUE,TRUE,
+C,"Non-core factors in Model B frame = raw recorded values, row by row: death",TRUE,TRUE,
+C,Non-core reference level is 'no' (coefficients are '<condition>yes'): death,TRUE,TRUE,
+C,Unknown/blank never coded as 'no': no such value enters Model B; excluded = patients with >= 1 unknown/blank: death,TRUE,TRUE,13 patients with an unknown/blank value excluded
+D,Complete-case N and events = model frames = audit table: death,TRUE,TRUE,"983934 patients, 1050 events"
+D,"Outcome, age, sex, year, state in Model A frame = independent derivation, row by row: death",TRUE,TRUE,
+D,Profile-specific complete-case events = estimate table counts: death,TRUE,TRUE,
+E,"Models A and B fitted to identical patients (all shared columns, row by row): death",TRUE,TRUE,
+F,Standardisation target identical for A and B and equal to the complete-case sample: death,TRUE,TRUE,41969 combinations; digest ba5ce3633e890fef72838205d19b4bdb
+G,Model A formula = primary formula: hosp,TRUE,TRUE,
+G,Model B formula = primary formula + four non-core terms: hosp,TRUE,TRUE,
+G,Model A coefficient structure identical to primary model: hosp,TRUE,TRUE,
+G,Model B = Model A coefficients + exactly four non-core coefficients: hosp,TRUE,TRUE,
+G,"Smooth terms (class, label, basis dimension) identical to primary in A and B: hosp",TRUE,TRUE,"random.effect|s(uf_residence)|27 ; ts.smooth|s(age_years)|10 ; fs.interaction|s(age_years,core_profile)|80"
+G,Profile-by-age factor smooth present only for hospitalisation: hosp,TRUE,TRUE,
+G,"bam, binomial logit, fREML, discrete = TRUE: hosp_A",TRUE,TRUE,
+G,"bam, binomial logit, fREML, discrete = TRUE: hosp_B",TRUE,TRUE,
+G,Model A formula = primary formula: death,TRUE,TRUE,
+G,Model B formula = primary formula + four non-core terms: death,TRUE,TRUE,
+G,Model A coefficient structure identical to primary model: death,TRUE,TRUE,
+G,Model B = Model A coefficients + exactly four non-core coefficients: death,TRUE,TRUE,
+G,"Smooth terms (class, label, basis dimension) identical to primary in A and B: death",TRUE,TRUE,random.effect|s(uf_residence)|27 ; ts.smooth|s(age_years)|10
+G,Profile-by-age factor smooth present only for hospitalisation: death,TRUE,TRUE,
+G,"bam, binomial logit, fREML, discrete = TRUE: death_A",TRUE,TRUE,
+G,"bam, binomial logit, fREML, discrete = TRUE: death_B",TRUE,TRUE,
+G,All four models converged with positive-definite covariance,TRUE,TRUE,
+H,"All draw-level standardised risks finite and in (0, 1): H2_A_complete_case",TRUE,TRUE,cell range 6.29e-03-0.851
+I,Risk point and 95% CI = recomputed from draws: H2_A_complete_case,TRUE,TRUE,
+I,RR = risk / risk(None) and RR CI = quantiles of within-draw ratios: H2_A_complete_case,TRUE,TRUE,
+I,RD vs None (pp) and CI recomputed from draws: H2_A_complete_case,TRUE,TRUE,
+I,"Within-count RD = 100 x [risk(a) - risk(b)], paired-draw CIs: H2_A_complete_case",TRUE,TRUE,
+I,Within-count contrast RR CIs come from draws (not collapsed to the point estimate): H2_A_complete_case,TRUE,TRUE,
+I,"CIs contain point estimates (risk, non-reference RR, RD): H2_A_complete_case",TRUE,TRUE,
+H,"All draw-level standardised risks finite and in (0, 1): H2_B_noncore_adjusted",TRUE,TRUE,cell range 4.47e-03-0.885
+I,Risk point and 95% CI = recomputed from draws: H2_B_noncore_adjusted,TRUE,TRUE,
+I,RR = risk / risk(None) and RR CI = quantiles of within-draw ratios: H2_B_noncore_adjusted,TRUE,TRUE,
+I,RD vs None (pp) and CI recomputed from draws: H2_B_noncore_adjusted,TRUE,TRUE,
+I,"Within-count RD = 100 x [risk(a) - risk(b)], paired-draw CIs: H2_B_noncore_adjusted",TRUE,TRUE,
+I,Within-count contrast RR CIs come from draws (not collapsed to the point estimate): H2_B_noncore_adjusted,TRUE,TRUE,
+I,"CIs contain point estimates (risk, non-reference RR, RD): H2_B_noncore_adjusted",TRUE,TRUE,
+H,"All draw-level standardised risks finite and in (0, 1): H0_A_complete_case",TRUE,TRUE,cell range 1.98e-05-0.646
+I,Risk point and 95% CI = recomputed from draws: H0_A_complete_case,TRUE,TRUE,
+I,RR = risk / risk(None) and RR CI = quantiles of within-draw ratios: H0_A_complete_case,TRUE,TRUE,
+I,RD vs None (pp) and CI recomputed from draws: H0_A_complete_case,TRUE,TRUE,
+I,"Within-count RD = 100 x [risk(a) - risk(b)], paired-draw CIs: H0_A_complete_case",TRUE,TRUE,
+I,Within-count contrast RR CIs come from draws (not collapsed to the point estimate): H0_A_complete_case,TRUE,TRUE,
+I,"CIs contain point estimates (risk, non-reference RR, RD): H0_A_complete_case",TRUE,TRUE,
+H,"All draw-level standardised risks finite and in (0, 1): H0_B_noncore_adjusted",TRUE,TRUE,cell range 1.99e-06-0.755
+I,Risk point and 95% CI = recomputed from draws: H0_B_noncore_adjusted,TRUE,TRUE,
+I,RR = risk / risk(None) and RR CI = quantiles of within-draw ratios: H0_B_noncore_adjusted,TRUE,TRUE,
+I,RD vs None (pp) and CI recomputed from draws: H0_B_noncore_adjusted,TRUE,TRUE,
+I,"Within-count RD = 100 x [risk(a) - risk(b)], paired-draw CIs: H0_B_noncore_adjusted",TRUE,TRUE,
+I,Within-count contrast RR CIs come from draws (not collapsed to the point estimate): H0_B_noncore_adjusted,TRUE,TRUE,
+I,"CIs contain point estimates (risk, non-reference RR, RD): H0_B_noncore_adjusted",TRUE,TRUE,
+I,"Adjustment-effect % change = 100 x (RR_B / RR_A - 1), Model A as denominator",TRUE,TRUE,
+I,Selection-effect % change uses the primary RR as denominator,TRUE,TRUE,
+I,Primary RRs in the selection comparison = unmodified primary estimate file,TRUE,TRUE,
+I,No interval is reported for between-model percentage changes,TRUE,TRUE,
+J,Figure S2 RRs and CIs = estimate file (32 points),TRUE,TRUE,
+J,"Table S2 RRs, risks and event counts = estimate file",TRUE,TRUE,
+J,Figure S3 % changes = 100 x (RR_B / RR_A - 1) from the estimate file (14 profiles),TRUE,TRUE,
+J,Figure S4 RDs and CIs = estimate file (24 points),TRUE,TRUE,
+J,Table S3 RDs = estimate file (12 contrasts x 2 models),TRUE,TRUE,
+J,Figure S1 prevalences = audit table,TRUE,TRUE,
+J,Table S1 prevalences = audit table,TRUE,TRUE,
+J,Script 68 figure-table consistency checks all passed,TRUE,TRUE,
+J,"Each figure exists as PDF, SVG and PNG",TRUE,TRUE,"FigureS1_noncore_distribution_by_profile, FigureS2_RR_model_A_vs_B, FigureS3_RR_percentage_change_A_to_B, FigureS4_within_count_RD_A_vs_B, FigureS5_exploratory_all_yes_excluded_RR"
+J,"Each table exists as CSV, XLSX and DOCX",TRUE,TRUE,"TableS1_noncore_recording_prevalence, TableS2_standardised_risks_RRs_sensitivity, TableS3_within_count_contrasts_sensitivity, TableS4_retention_and_model_diagnostics, TableS5_exploratory_all_yes_pattern"
+K,"Primary outputs, primary/descriptive scripts, theme and cleaned data unchanged since script 66 started",TRUE,TRUE,73 files unchanged (size + mtime comparison for files locked when hashed: Table2_Joint_Profiles_FINAL.docx)
+K,"Protected files byte-identical to the analysis-session-start checksums (independent baseline, md5)",TRUE,TRUE,73 files identical
+K,OBSERVATION: protected files locked by another process when re-hashed,FALSE,TRUE,Table2_Joint_Profiles_FINAL.docx external md5sum (file locked for R)
+K,No new files written into the primary output folder,TRUE,TRUE,
+K,No sensitivity output written outside 03_Output/noncore_adjustment_sensitivity (models folder git-ignored),TRUE,TRUE,
+L,"Only documented model warnings (H2 repeated 1-d smooths of age, as in the primary H2 fit)",TRUE,TRUE,model has repeated 1-d smooths of same variable.
+L,"Monte Carlo: 1,000- vs 4,000-draw risk/RR CI limits within 5% (profiles with >= 10 events)",TRUE,TRUE,max 0.037; profiles < 10 events max 0.069 (reported only)
+L,"Monte Carlo benchmark (reported): within-count RD CI width, 1,000 vs 4,000 draws, within 5% (contrasts with >= 10 events)",FALSE,FALSE,"NOT MET for 7 of 20 contrast-model pairs (max 0.079: H2_A_complete_case CKD vs HTN, H2_A_complete_case DM+CKD vs DM+HTN, H2_A_complete_case HTN+CKD vs DM+CKD, H2_B_noncore_adjusted CKD vs HTN, H2_B_noncore_adjusted DM+CKD vs DM+HTN, H2_B_noncore_adjusted HTN+CKD vs DM+HTN, H2_B_noncore_adjusted HTN+CKD vs DM+CKD). 1,000 draws are insufficient for RD tails of contrasts involving small CKD profiles; final estimates use 4,000 draws (see batch-means check). Sparse contrasts max 0.067."
+L,"Monte Carlo error of final 4,000-draw CI limits < 5% of CI width (batch means; RR and RD, >= 10 events)",TRUE,TRUE,max 0.033 (H0_A_complete_case HTN+CKD); sparse max 0.042 (reported only)
+L,DM+CKD mortality (4 deaths): interval reported with asymmetry on the log scale: H0_A_complete_case,FALSE,TRUE,RR 9.89 (3.77-25.74); upper/point 2.60 vs point/lower 2.63; CI ratio 6.8
+L,DM+CKD mortality (4 deaths): interval reported with asymmetry on the log scale: H0_B_noncore_adjusted,FALSE,TRUE,RR 8.42 (3.17-22.03); upper/point 2.62 vs point/lower 2.65; CI ratio 6.9
+L,"Non-core covariates with < 10 events among patients with the condition (documented, retained)",FALSE,TRUE,"death peptic_ulcer: 6 events, OR 0.09 (0.03-0.25)"
+L,Bounding: setting the unrecorded values to any extreme changes no Model B RR by more than 1%,FALSE,TRUE,max |change| 0.489%
+M,OBSERVATION (primary pipeline): contrast-RR intervals in primary within_count_standardised_RDs.csv equal the point estimate,FALSE,TRUE,12 of 12 rows have rr_lower == rr == rr_upper; cause: pm_contrasts() evaluates qq(rr) after the scalar column rr is created inside tibble(). RD intervals (used in Figure 3) are unaffected.
+M,"OBSERVATION: primary Table2_Joint_Profiles_Validated.csv differs from git HEAD (pre-existing working-copy change, not made by this analysis)",FALSE,TRUE,"Working copy has truncated precision, garbled en-dashes and trailing blank rows (consistent with re-saving in Excel); this analysis reads primary estimates from estimates/*.csv instead."

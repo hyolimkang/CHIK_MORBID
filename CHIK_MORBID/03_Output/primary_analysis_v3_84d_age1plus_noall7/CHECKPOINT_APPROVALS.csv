@@ -1,0 +1,4 @@
+"checkpoint","approved","date","note"
+1,TRUE,2026-12-01,"Cohorts, data quality, empirical support. Approved by the investigator ('phase 2 로 넘어가줘'); proposed Phase 3 support additions (age decomposition, >=40-year supplementary target) proceed without objection"
+2,TRUE,2026-12-01,"Models, g-computation, sensitivity. Approved by the investigator: retain v3 primary models (H2 age scale; H0 log(1 + age), 84-day), population, six groups, full targets; keep log-age H2 and >=40-year results; defer >=60-year standardisation; proceed to Phases 5-7 without refitting"
+3,TRUE,2026-12-01,"Final figures, tables, supplementary materials and validation. Approved by the investigator with the instruction to commit and push the final results ('최종 정리된 모델 결과들과 업데이트를 푸쉬해줘'); no branch merged into main"

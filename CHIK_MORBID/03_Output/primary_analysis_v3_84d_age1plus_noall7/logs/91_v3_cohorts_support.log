@@ -1,0 +1,74 @@
+Warning message:
+package ‘dplyr’ was built under R version 4.5.2 
+[91 13:16:39] building cohorts with flags
+[91 13:17:05] v3 cohorts: eligible 1065236; hosp 769108 / 24134; death84 975439 / 992
+                                                quantity   value
+1                                   Core-3 eligible (v2) 1074796
+2                                            Infant only    8685
+3                                All-seven-positive only     864
+4                                                   Both      11
+5                                  v3 primary population 1065236
+6                                   Hospitalisation v3 N  769108
+7                              Hospitalisation v3 events   24134
+8                                  Mortality 84-day v3 N  975439
+9                             Mortality 84-day v3 events     992
+10                           Mortality unrestricted v3 N  975440
+11                      Mortality unrestricted v3 events    1009
+12                           v3 late deaths reclassified      16
+13                            v3 invalid timing excluded       1
+14    All-fourteen-positive in v3 hospitalisation cohort     247
+15   All-fourteen-positive in v3 84-day mortality cohort     719
+16 Hospitalisation events among v3 all-fourteen-positive       8
+17                 Deaths among v3 all-fourteen-positive       0
+                                  cohort pct_of_cohort crude_risk_pct
+1                        Core-3 eligible  99.110528882             NA
+2                        Core-3 eligible   0.808060320             NA
+3                        Core-3 eligible   0.080387348             NA
+4                        Core-3 eligible   0.001023450             NA
+5                        Hospitalisation  99.102660578      3.1379208
+6                        Hospitalisation   0.817321073     19.0446161
+7                        Hospitalisation   0.078858663      3.1045752
+8                        Hospitalisation   0.001159686     22.2222222
+9            Mortality, 84-day (primary)  99.135420033      0.1016978
+10           Mortality, 84-day (primary)   0.783681218      0.5317079
+11           Mortality, 84-day (primary)   0.079882433      0.0000000
+12           Mortality, 84-day (primary)   0.001016316      0.0000000
+13 Mortality, unrestricted (sensitivity)  99.135420912      0.1034405
+14 Mortality, unrestricted (sensitivity)   0.783680422      0.5317079
+15 Mortality, unrestricted (sensitivity)   0.079882351      0.0000000
+16 Mortality, unrestricted (sensitivity)   0.001016315      0.0000000
+                          restriction       n events n_all14_yes
+1                  Neither (retained) 1065236     NA         762
+2               Infant only (<1 year)    8685     NA           4
+3             All-seven-positive only     864     NA          82
+4  Both infant and all-seven-positive      11     NA           0
+5                  Neither (retained)  769108  24134         247
+6               Infant only (<1 year)    6343   1208           2
+7             All-seven-positive only     612     19          54
+8  Both infant and all-seven-positive       9      2           0
+9                  Neither (retained)  975439    992         719
+10              Infant only (<1 year)    7711     41           4
+11            All-seven-positive only     786      0          78
+12 Both infant and all-seven-positive      10      0           0
+13                 Neither (retained)  975440   1009         719
+14              Infant only (<1 year)    7711     41           4
+15            All-seven-positive only     786      0          78
+16 Both infant and all-seven-positive      10      0           0
+            outcome scenario scheme n_cells n_nonref_cells n_nonref_adequate
+1   Hospitalisation        A     v2      56             49                28
+2   Hospitalisation        C     v3      48             42                27
+3   Hospitalisation        D     v3      48             42                26
+4 Mortality, 84-day        A     v2      56             49                11
+5 Mortality, 84-day        C     v3      48             42                11
+6 Mortality, 84-day        D     v3      48             42                11
+  n_nonref_sparse n_nonref_no_events n_displayed
+1              15                  6          35
+2              11                  4          33
+3              12                  4          32
+4              12                 26          18
+5              12                 19          17
+6              12                 19          17
+[1] section  check    expected observed
+<0 rows> (or 0-length row.names)
+[91 13:17:14] 46 / 46 validation checks passed
+[91 13:17:14] done

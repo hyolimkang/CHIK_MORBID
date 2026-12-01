@@ -1,0 +1,81 @@
+outcome,nonevents_original,nonevents_restricted,support_original,support_restricted,support_changed,crude_risk_original_pct,crude_risk_restricted_pct,pct_excluded,age_group,core_profile,n_original,events_original,n_excluded,events_excluded,n_restricted,events_restricted
+hosp,78246,78246,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,7.6612617715782765,7.6612617715782765,0,0-14,None,84738,6492,0,0,84738,6492
+hosp,283,283,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,8.116883116883116,8.116883116883116,0,0-14,DM,308,25,0,0,308,25
+hosp,420,420,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,7.079646017699115,7.079646017699115,0,0-14,HTN,452,32,0,0,452,32
+hosp,105,105,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,18.6046511627907,18.6046511627907,0,0-14,CKD,129,24,0,0,129,24
+hosp,95,95,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,9.523809523809524,9.523809523809524,0,0-14,DM+HTN,105,10,0,0,105,10
+hosp,7,7,Sparse (1-9 events),Sparse (1-9 events),FALSE,12.5,12.5,0,0-14,DM+CKD,8,1,0,0,8,1
+hosp,14,14,Sparse (1-9 events),Sparse (1-9 events),FALSE,6.666666666666667,6.666666666666667,0,0-14,HTN+CKD,15,1,0,0,15,1
+hosp,75,7,Adequate (>=10 events and >=10 non-events),Sparse (1-9 events),TRUE,11.764705882352942,30,88.23529411764706,0-14,DM+HTN+CKD,85,10,75,7,10,3
+hosp,286961,286961,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,2.3400728975588505,2.3400728975588505,0,15-39,None,293837,6876,0,0,293837,6876
+hosp,2093,2093,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,5.122393472348142,5.122393472348142,0,15-39,DM,2206,113,0,0,2206,113
+hosp,6805,6805,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,3.965565904600621,3.965565904600621,0,15-39,HTN,7086,281,0,0,7086,281
+hosp,408,408,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,7.482993197278912,7.482993197278912,0,15-39,CKD,441,33,0,0,441,33
+hosp,946,946,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,5.682951146560319,5.682951146560319,0,15-39,DM+HTN,1003,57,0,0,1003,57
+hosp,37,37,Sparse (1-9 events),Sparse (1-9 events),FALSE,2.6315789473684212,2.6315789473684212,0,15-39,DM+CKD,38,1,0,0,38,1
+hosp,75,75,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,13.793103448275861,13.793103448275861,0,15-39,HTN+CKD,87,12,0,0,87,12
+hosp,316,53,Adequate (>=10 events and >=10 non-events),Sparse (1-9 events),TRUE,4.531722054380665,13.114754098360656,81.57099697885197,15-39,DM+HTN+CKD,331,15,270,7,61,8
+hosp,196396,196396,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,2.047859871721978,2.047859871721978,0,40-59,None,200502,4106,0,0,200502,4106
+hosp,5525,5525,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,3.2399299474605954,3.2399299474605954,0,40-59,DM,5710,185,0,0,5710,185
+hosp,28654,28654,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,2.8051965672806216,2.8051965672806216,0,40-59,HTN,29481,827,0,0,29481,827
+hosp,453,453,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,5.031446540880503,5.031446540880503,0,40-59,CKD,477,24,0,0,477,24
+hosp,8240,8240,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,3.7045693584200072,3.7045693584200072,0,40-59,DM+HTN,8557,317,0,0,8557,317
+hosp,93,93,Sparse (1-9 events),Sparse (1-9 events),FALSE,7.920792079207921,7.920792079207921,0,40-59,DM+CKD,101,8,0,0,101,8
+hosp,264,264,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,6.713780918727915,6.713780918727915,0,40-59,HTN+CKD,283,19,0,0,283,19
+hosp,338,138,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,6.887052341597796,13.20754716981132,56.19834710743802,40-59,DM+HTN+CKD,363,25,204,4,159,21
+hosp,67684,67684,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,2.47824332891476,2.47824332891476,0,60-74,None,69404,1720,0,0,69404,1720
+hosp,3419,3419,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,4.310103554436048,4.310103554436048,0,60-74,DM,3573,154,0,0,3573,154
+hosp,21098,21098,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,3.855267954794021,3.855267954794021,0,60-74,HTN,21944,846,0,0,21944,846
+hosp,216,216,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,6.4935064935064934,6.4935064935064934,0,60-74,CKD,231,15,0,0,231,15
+hosp,10334,10334,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,5.504754937820044,5.504754937820044,0,60-74,DM+HTN,10936,602,0,0,10936,602
+hosp,62,62,Sparse (1-9 events),Sparse (1-9 events),FALSE,11.428571428571429,11.428571428571429,0,60-74,DM+CKD,70,8,0,0,70,8
+hosp,197,197,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,17.22689075630252,17.22689075630252,0,60-74,HTN+CKD,238,41,0,0,238,41
+hosp,273,212,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,16,19.083969465648856,19.384615384615383,60-74,DM+HTN+CKD,325,52,63,2,262,50
+hosp,18689,18689,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,4.788832849355545,4.788832849355545,0,75+,None,19629,940,0,0,19629,940
+hosp,873,873,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,12.173038229376257,12.173038229376257,0,75+,DM,994,121,0,0,994,121
+hosp,7361,7361,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,9.469929897921535,9.469929897921535,0,75+,HTN,8131,770,0,0,8131,770
+hosp,73,73,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,27.722772277227723,27.722772277227723,0,75+,CKD,101,28,0,0,101,28
+hosp,3276,3276,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,12.336098474712337,12.336098474712337,0,75+,DM+HTN,3737,461,0,0,3737,461
+hosp,36,36,Sparse (1-9 events),Sparse (1-9 events),FALSE,20,20,0,75+,DM+CKD,45,9,0,0,45,9
+hosp,147,147,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,28.29268292682927,28.29268292682927,0,75+,HTN+CKD,205,58,0,0,205,58
+hosp,122,114,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,26.50602409638554,27.388535031847134,5.421686746987952,75+,DM+HTN+CKD,166,44,9,1,157,43
+death,107681,107681,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,0.07702015515385471,0.07702015515385471,0,0-14,None,107764,83,0,0,107764,83
+death,373,373,No observed events,No observed events,FALSE,0,0,0,0-14,DM,373,0,0,0,373,0
+death,557,557,No observed events,No observed events,FALSE,0,0,0,0-14,HTN,557,0,0,0,557,0
+death,166,166,Sparse (1-9 events),Sparse (1-9 events),FALSE,0.5988023952095808,0.5988023952095808,0,0-14,CKD,167,1,0,0,167,1
+death,137,137,No observed events,No observed events,FALSE,0,0,0,0-14,DM+HTN,137,0,0,0,137,0
+death,10,10,No observed events,No observed events,FALSE,0,0,0,0-14,DM+CKD,10,0,0,0,10,0
+death,18,18,No observed events,No observed events,FALSE,0,0,0,0-14,HTN+CKD,18,0,0,0,18,0
+death,97,10,No observed events,No observed events,FALSE,0,0,89.69072164948453,0-14,DM+HTN+CKD,97,0,87,0,10,0
+death,374712,374712,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,0.030147402120989795,0.030147402120989795,0,15-39,None,374825,113,0,0,374825,113
+death,2674,2674,Sparse (1-9 events),Sparse (1-9 events),FALSE,0.1866368047779022,0.1866368047779022,0,15-39,DM,2679,5,0,0,2679,5
+death,8446,8446,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,0.11825922421948912,0.11825922421948912,0,15-39,HTN,8456,10,0,0,8456,10
+death,535,535,Sparse (1-9 events),Sparse (1-9 events),FALSE,0.1865671641791045,0.1865671641791045,0,15-39,CKD,536,1,0,0,536,1
+death,1158,1158,Sparse (1-9 events),Sparse (1-9 events),FALSE,0.4299226139294927,0.4299226139294927,0,15-39,DM+HTN,1163,5,0,0,1163,5
+death,50,50,No observed events,No observed events,FALSE,0,0,0,15-39,DM+CKD,50,0,0,0,50,0
+death,106,106,Sparse (1-9 events),Sparse (1-9 events),FALSE,0.9345794392523364,0.9345794392523364,0,15-39,HTN+CKD,107,1,0,0,107,1
+death,414,63,No observed events,No observed events,FALSE,0,0,84.78260869565217,15-39,DM+HTN+CKD,414,0,351,0,63,0
+death,257823,257823,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,0.03799613059812888,0.03799613059812888,0,40-59,None,257921,98,0,0,257921,98
+death,6888,6888,Sparse (1-9 events),Sparse (1-9 events),FALSE,0.10152284263959391,0.10152284263959391,0,40-59,DM,6895,7,0,0,6895,7
+death,35118,35118,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,0.09672280382339554,0.09672280382339554,0,40-59,HTN,35152,34,0,0,35152,34
+death,559,559,No observed events,No observed events,FALSE,0,0,0,40-59,CKD,559,0,0,0,559,0
+death,10090,10090,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,0.2274300405418768,0.2274300405418768,0,40-59,DM+HTN,10113,23,0,0,10113,23
+death,120,120,No observed events,No observed events,FALSE,0,0,0,40-59,DM+CKD,120,0,0,0,120,0
+death,329,329,Sparse (1-9 events),Sparse (1-9 events),FALSE,0.9036144578313253,0.9036144578313253,0,40-59,HTN+CKD,332,3,0,0,332,3
+death,449,184,Sparse (1-9 events),Sparse (1-9 events),FALSE,0.6637168141592921,1.6042780748663101,58.6283185840708,40-59,DM+HTN+CKD,452,3,265,0,187,3
+death,89734,89734,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,0.10130809908154745,0.10130809908154745,0,60-74,None,89825,91,0,0,89825,91
+death,4198,4198,Sparse (1-9 events),Sparse (1-9 events),FALSE,0.21392916567625386,0.21392916567625386,0,60-74,DM,4207,9,0,0,4207,9
+death,25671,25671,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,0.20215371457450532,0.20215371457450532,0,60-74,HTN,25723,52,0,0,25723,52
+death,269,269,No observed events,No observed events,FALSE,0,0,0,60-74,CKD,269,0,0,0,269,0
+death,12604,12604,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,0.5287664746271012,0.5287664746271012,0,60-74,DM+HTN,12671,67,0,0,12671,67
+death,77,77,No observed events,No observed events,FALSE,0,0,0,60-74,DM+CKD,77,0,0,0,77,0
+death,246,246,Sparse (1-9 events),Sparse (1-9 events),FALSE,2.380952380952381,2.380952380952381,0,60-74,HTN+CKD,252,6,0,0,252,6
+death,375,297,Sparse (1-9 events),Sparse (1-9 events),FALSE,2.088772845953003,2.622950819672131,20.365535248041777,60-74,DM+HTN+CKD,383,8,78,0,305,8
+death,25870,25870,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,0.5267812512015996,0.5267812512015996,0,75+,None,26007,137,0,0,26007,137
+death,1116,1116,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,2.7874564459930316,2.7874564459930316,0,75+,DM,1148,32,0,0,1148,32
+death,9492,9492,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,1.371571072319202,1.371571072319202,0,75+,HTN,9624,132,0,0,9624,132
+death,99,99,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,9.174311926605505,9.174311926605505,0,75+,CKD,109,10,0,0,109,10
+death,4209,4209,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,2.0023282887077998,2.0023282887077998,0,75+,DM+HTN,4295,86,0,0,4295,86
+death,52,52,Sparse (1-9 events),Sparse (1-9 events),FALSE,7.142857142857143,7.142857142857143,0,75+,DM+CKD,56,4,0,0,56,4
+death,203,203,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,5.5813953488372094,5.5813953488372094,0,75+,HTN+CKD,215,12,0,0,215,12
+death,172,157,Adequate (>=10 events and >=10 non-events),Adequate (>=10 events and >=10 non-events),FALSE,8.994708994708995,9.770114942528735,7.936507936507937,75+,DM+HTN+CKD,189,17,15,0,174,17

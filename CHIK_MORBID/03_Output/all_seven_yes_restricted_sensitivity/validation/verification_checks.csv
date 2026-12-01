@@ -1,0 +1,77 @@
+item,check,required,pass,detail
+1,"Core-3 eligible cohort N = 1,074,796",TRUE,TRUE,1074796
+2,Core-3 eligible all-seven-yes records removed = 875,TRUE,TRUE,875
+2,"All-seven-yes in cleaned file = 1,540; confirmed = 877",TRUE,TRUE,1540 877
+1,"Primary cohort reconstructed row by row (y, profile, age, sex, year, state): hosp",TRUE,TRUE,
+3,Records removed: hosp = 621,TRUE,TRUE,621
+4,Events removed and retained: hosp,TRUE,TRUE,"21 removed; 775451 patients, 25342 events retained"
+5,"Restricted model frame = primary frame minus flagged rows only, row by row: hosp",TRUE,TRUE,
+5,Excluded rows are exactly those with all seven fields 'yes' (none with 5-6 'yes' or four non-core only): hosp,TRUE,TRUE,retained with 5-6 'yes': 188; retained with all four non-core 'yes': 73
+6,"Eight profiles, independent derivation = model-frame profile (restricted): hosp",TRUE,TRUE,
+8,Restricted formula identical to primary H2 : hosp,TRUE,TRUE,
+7,No non-core covariate in restricted model: hosp,TRUE,TRUE,
+8,"bam, binomial logit, fREML, discrete; converged; covariance PD: hosp",TRUE,TRUE,
+9,"B and C standardised over the same target = restricted cohort (N, combinations, age-group sizes): hosp",TRUE,TRUE,29700 combinations
+1,"Primary cohort reconstructed row by row (y, profile, age, sex, year, state): death",TRUE,TRUE,
+3,Records removed: death = 796,TRUE,TRUE,796
+4,Events removed and retained: death,TRUE,TRUE,"0 removed; 983151 patients, 1050 events retained"
+5,"Restricted model frame = primary frame minus flagged rows only, row by row: death",TRUE,TRUE,
+5,Excluded rows are exactly those with all seven fields 'yes' (none with 5-6 'yes' or four non-core only): death,TRUE,TRUE,retained with 5-6 'yes': 225; retained with all four non-core 'yes': 97
+6,"Eight profiles, independent derivation = model-frame profile (restricted): death",TRUE,TRUE,
+8,Restricted formula identical to primary H0 : death,TRUE,TRUE,
+7,No non-core covariate in restricted model: death,TRUE,TRUE,
+8,"bam, binomial logit, fREML, discrete; converged; covariance PD: death",TRUE,TRUE,
+9,"B and C standardised over the same target = restricted cohort (N, combinations, age-group sizes): death",TRUE,TRUE,30727 combinations
+15,"Restricted-model draws: 4,000, seeds 7211/7212 recorded; B uses primary saved draws (seeds 6201/6202)",TRUE,TRUE,
+10,"All standardised risks (overall and age-specific, every draw) finite and in (0, 1): hosp_A",TRUE,TRUE,
+11,"Risk, RR = risk/risk(None), RD vs None reproduce the draws: hosp_A",TRUE,TRUE,
+12,"Risk, RR and RD intervals = draw quantiles: hosp_A",TRUE,TRUE,
+12,Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): hosp_A,TRUE,TRUE,
+11,Age-specific risks and RRs reproduce draws: hosp_A,TRUE,TRUE,
+13,Overall = target-weighted mean of age-specific risks (point and all draws): hosp_A,TRUE,TRUE,
+10,"All standardised risks (overall and age-specific, every draw) finite and in (0, 1): hosp_B",TRUE,TRUE,
+11,"Risk, RR = risk/risk(None), RD vs None reproduce the draws: hosp_B",TRUE,TRUE,
+12,"Risk, RR and RD intervals = draw quantiles: hosp_B",TRUE,TRUE,
+12,Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): hosp_B,TRUE,TRUE,
+11,Age-specific risks and RRs reproduce draws: hosp_B,TRUE,TRUE,
+13,Overall = target-weighted mean of age-specific risks (point and all draws): hosp_B,TRUE,TRUE,
+10,"All standardised risks (overall and age-specific, every draw) finite and in (0, 1): hosp_C",TRUE,TRUE,
+11,"Risk, RR = risk/risk(None), RD vs None reproduce the draws: hosp_C",TRUE,TRUE,
+12,"Risk, RR and RD intervals = draw quantiles: hosp_C",TRUE,TRUE,
+12,Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): hosp_C,TRUE,TRUE,
+11,Age-specific risks and RRs reproduce draws: hosp_C,TRUE,TRUE,
+13,Overall = target-weighted mean of age-specific risks (point and all draws): hosp_C,TRUE,TRUE,
+10,"All standardised risks (overall and age-specific, every draw) finite and in (0, 1): death_A",TRUE,TRUE,
+11,"Risk, RR = risk/risk(None), RD vs None reproduce the draws: death_A",TRUE,TRUE,
+12,"Risk, RR and RD intervals = draw quantiles: death_A",TRUE,TRUE,
+12,Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): death_A,TRUE,TRUE,
+11,Age-specific risks and RRs reproduce draws: death_A,TRUE,TRUE,
+13,Overall = target-weighted mean of age-specific risks (point and all draws): death_A,TRUE,TRUE,
+10,"All standardised risks (overall and age-specific, every draw) finite and in (0, 1): death_B",TRUE,TRUE,
+11,"Risk, RR = risk/risk(None), RD vs None reproduce the draws: death_B",TRUE,TRUE,
+12,"Risk, RR and RD intervals = draw quantiles: death_B",TRUE,TRUE,
+12,Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): death_B,TRUE,TRUE,
+11,Age-specific risks and RRs reproduce draws: death_B,TRUE,TRUE,
+13,Overall = target-weighted mean of age-specific risks (point and all draws): death_B,TRUE,TRUE,
+10,"All standardised risks (overall and age-specific, every draw) finite and in (0, 1): death_C",TRUE,TRUE,
+11,"Risk, RR = risk/risk(None), RD vs None reproduce the draws: death_C",TRUE,TRUE,
+12,"Risk, RR and RD intervals = draw quantiles: death_C",TRUE,TRUE,
+12,Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): death_C,TRUE,TRUE,
+11,Age-specific risks and RRs reproduce draws: death_C,TRUE,TRUE,
+13,Overall = target-weighted mean of age-specific risks (point and all draws): death_C,TRUE,TRUE,
+11,Comparison A equals the canonical primary estimates (RR and CI),TRUE,TRUE,
+11,Between-model changes computed with the stated denominators; no interval reported for them,TRUE,TRUE,
+14,DQ Figures 2-3 values = estimate file (48 points),TRUE,TRUE,
+14,DQ Figure 4 values = estimate file (24 points),TRUE,TRUE,
+14,DQ Figure 5 values and support counts = estimate file (160 cells),TRUE,TRUE,
+14,DQ Table 2 = estimate file,TRUE,TRUE,
+14,DQ Table 3 = estimate file,TRUE,TRUE,
+14,DQ Table 4 covers 2 outcomes x 5 age groups x 8 profiles,TRUE,TRUE,
+14,Script 73 figure-table checks passed,TRUE,TRUE,
+14,"Every figure exists as PDF, SVG and PNG",TRUE,TRUE,
+14,"Every table exists as CSV, XLSX and DOCX",TRUE,TRUE,
+15,"Provenance records formula, seeds, draws, data md5, R and package versions",TRUE,TRUE,
+15,Only the documented H2 warning (repeated 1-d smooths of age); none for H0,TRUE,TRUE,model has repeated 1-d smooths of same variable.
+16,"Primary outputs/scripts, cleaned data, raw SINAN files and the non-core analysis unchanged since script 71 started",TRUE,TRUE,215 files unchanged 
+16,No file written into the primary or non-core output folders,TRUE,TRUE,
+16,Patient-level models and draws are git-ignored,TRUE,TRUE,

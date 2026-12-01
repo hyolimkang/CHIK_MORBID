@@ -1,0 +1,47 @@
+script,section,check,expected,observed,pass
+91,1.2 flag attachment,"Flag file built from this cleaned file (row count, row index, md5)",TRUE,TRUE,TRUE
+91,1.2 flag attachment,"Eligible rows aligned on exact age, sex and onset date",TRUE,TRUE,TRUE
+91,1.2 flag attachment,Flag-file decoded raw age = cleaned age (eligible rows),TRUE,TRUE,TRUE
+91,1.1 v2 cohorts,Core-3 eligible,1074796,1074796,TRUE
+91,1.1 v2 cohorts,Hospitalisation N / events,776072 25363,776072 25363,TRUE
+91,1.1 v2 cohorts,84-day mortality N / events,983946 1033,983946 1033,TRUE
+91,1.1 v2 cohorts,Unrestricted mortality N / events (sensitivity),983947 1050,983947 1050,TRUE
+91,1.1 v2 cohorts,Late chikungunya deaths reclassified as non-events / invalid timing excluded,16;1,16;1,TRUE
+91,1.1 v2 cohorts,84-day interval uses the actual onset date: chikungunya deaths with onset missing,0,0,TRUE
+91,1.1 v2 cohorts,"Year covariate = year of onset, else notification (event_date)",TRUE,TRUE,TRUE
+91,1.1 v2 cohorts,Profile cases/events identical to v2 1_3a: Hospitalisation,668110 20134;12791 598;67094 2756;1379 124;24338 1447;262 27;828 131;1270 146,668110 20134;12791 598;67094 2756;1379 124;24338 1447;262 27;828 131;1270 146,TRUE
+91,1.1 v2 cohorts,Profile cases/events identical to v2 1_3a: Death within 84 days (primary),856342 511;15302 52;79511 227;1640 12;28379 178;313 4;924 22;1535 27,856342 511;15302 52;79511 227;1640 12;28379 178;313 4;924 22;1535 27,TRUE
+91,1.2 historical,all7_yes in eligible cohort (unrestricted endpoint; N events),875,875,TRUE
+91,1.2 historical,all7_yes in hosp cohort (unrestricted endpoint; N events),621 21,621 21,TRUE
+91,1.2 historical,all7_yes in death cohort (unrestricted endpoint; N events),796 0,796 0,TRUE
+91,1.2 historical,all14_yes in eligible cohort (unrestricted endpoint; N events),848,848,TRUE
+91,1.2 historical,all14_yes in hosp cohort (unrestricted endpoint; N events),303 12,303 12,TRUE
+91,1.2 historical,all14_yes in death cohort (unrestricted endpoint; N events),801 0,801 0,TRUE
+91,1.2 flags,Every all-seven-positive record is DM+HTN+CKD: eligible,TRUE,TRUE,TRUE
+91,1.2 flags,Every all-seven-positive record is DM+HTN+CKD: hosp,TRUE,TRUE,TRUE
+91,1.2 flags,Every all-seven-positive record is DM+HTN+CKD: death84,TRUE,TRUE,TRUE
+91,1.3 restriction,Categories partition the cohort: Core-3 eligible,1074796,1074796,TRUE
+91,1.3 restriction,Categories partition the cohort: Hospitalisation,776072,776072,TRUE
+91,1.3 restriction,"Categories partition the cohort: Mortality, 84-day (primary)",983946,983946,TRUE
+91,1.3 restriction,"Categories partition the cohort: Mortality, unrestricted (sensitivity)",983947,983947,TRUE
+91,1.3 targets,Core-3 eligible after infant exclusion,1066100,1066100,TRUE
+91,1.3 targets,Core-3 eligible after both restrictions,1065236,1065236,TRUE
+91,1.3 targets,Hospitalisation after infant exclusion: N / events,769720 24153,769720 24153,TRUE
+91,1.3 targets,84-day mortality after infant exclusion: N / events,976225 992,976225 992,TRUE
+91,1.3 targets,84-day mortality: deaths among all-seven-positive records aged >= 1 year,0,0,TRUE
+91,1.3 final,"v3 cohorts = 'Neither' category (eligible, hosp, death84, death)",1065236;769108;975439;975440,1065236;769108;975439;975440,TRUE
+91,1.3 final,No infant and no all-seven-positive record in any v3 cohort,0,0,TRUE
+91,1.3 final,Outcome cohorts are subsets of the v3 eligible population (N check),TRUE,TRUE,TRUE
+91,1.3 final,v3: 84-day cohort = known-outcome cohort - invalid timing,975439,975439,TRUE
+91,1.3 final,v3: unrestricted deaths = 84-day deaths + late + invalid,1009,1009,TRUE
+91,1.3 flowchart,Core-3 = primary + infant only + all-seven only + both,1074796,1074796,TRUE
+91,1.3 flowchart,Primary = hospitalisation + hospitalisation unknown,1065236,1065236,TRUE
+91,1.3 flowchart,Primary = mortality known + unknown; known = 84-day + invalid,1065236 975440,1065236 975440,TRUE
+91,1.3 profiles,All-seven exclusion removes only DM+HTN+CKD records: Hospitalisation,DM+HTN+CKD,DM+HTN+CKD,TRUE
+91,1.3 profiles,"All-seven exclusion removes only DM+HTN+CKD records: Mortality, 84-day",DM+HTN+CKD,DM+HTN+CKD,TRUE
+91,1.3 profiles,All-seven exclusion removes only DM+HTN+CKD records: Core-3 eligible,DM+HTN+CKD,DM+HTN+CKD,TRUE
+91,1.5 support,Six age groups partition the cohort: Hospitalisation D,769108,769108,TRUE
+91,1.5 support,Six age groups partition the cohort: Hospitalisation C,769720,769720,TRUE
+91,1.5 support,"Six age groups partition the cohort: Mortality, 84-day D",975439,975439,TRUE
+91,1.5 support,"Six age groups partition the cohort: Mortality, 84-day C",976225,976225,TRUE
+91,1.5 support,No missing age group in the v3 cohorts,0,0,TRUE

@@ -1,0 +1,12 @@
+file,source_year,n_columns_in_file,rows_readr,readr_parsing_problems,sign_fields_present,comorbidity_fields_present,alarm_fields_present
+CHIKBR15.csv.zip,2015,38,53271,0,0,0,0
+CHIKBR16.csv.zip,2016,38,316602,0,0,0,0
+CHIKBR17.csv.zip,2017,116,247662,0,14,7,9
+CHIKBR18.csv.zip,2018,116,118779,0,14,7,9
+CHIKBR19.csv.zip,2019,116,178147,0,14,7,9
+CHIKBR20.csv.zip,2020,116,102496,0,14,7,9
+CHIKBR21.csv.zip,2021,122,128991,0,14,7,9
+CHIKBR22.csv.zip,2022,122,274331,0,14,7,9
+CHIKBR23.csv.zip,2023,122,266442,0,14,7,9
+CHIKBR24.csv.zip,2024,122,426214,0,14,7,9
+CHIKBR25.csv.zip,2025,122,253753,0,14,7,9

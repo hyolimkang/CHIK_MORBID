@@ -1,0 +1,61 @@
+cohort,variable,group,age_group,n,events,pct_of_group,crude_risk_pct,pct_of_key_in_cohort
+Core-3 eligible cohort,age_group,Neither pattern,0-14,119217,NA,11.109019666311017,NA,99.8693171822774
+Core-3 eligible cohort,age_group,Neither pattern,15-39,421903,NA,39.31426494774753,NA,99.84073870735678
+Core-3 eligible cohort,age_group,Neither pattern,40-59,340262,NA,31.706696609529843,NA,99.83920659605059
+Core-3 eligible cohort,age_group,Neither pattern,60-74,146253,NA,13.628320233330694,NA,99.85798267115477
+Core-3 eligible cohort,age_group,Neither pattern,75+,45520,NA,4.241698543080916,NA,99.87712831314727
+Core-3 eligible cohort,age_group,All-seven-positive only,0-14,92,NA,11.601513240857503,NA,0.07706935404153369
+Core-3 eligible cohort,age_group,All-seven-positive only,15-39,344,NA,43.37957124842371,NA,0.08140547499148082
+Core-3 eligible cohort,age_group,All-seven-positive only,40-59,273,NA,34.42622950819672,NA,0.08010328335436166
+Core-3 eligible cohort,age_group,All-seven-positive only,60-74,70,NA,8.827238335435057,NA,0.04779429336137265
+Core-3 eligible cohort,age_group,All-seven-positive only,75+,14,NA,1.7654476670870114,NA,0.030717921713182376
+Core-3 eligible cohort,age_group,All-fourteen-positive only,0-14,60,NA,7.83289817232376,NA,0.05026262220100022
+Core-3 eligible cohort,age_group,All-fourteen-positive only,15-39,294,NA,38.38120104438642,NA,0.06957328385899815
+Core-3 eligible cohort,age_group,All-fourteen-positive only,40-59,251,NA,32.76762402088773,NA,0.07364807370675742
+Core-3 eligible cohort,age_group,All-fourteen-positive only,60-74,122,NA,15.926892950391645,NA,0.08329862557267805
+Core-3 eligible cohort,age_group,All-fourteen-positive only,75+,39,NA,5.091383812010444,NA,0.08557135334386519
+Core-3 eligible cohort,age_group,Both patterns,0-14,4,NA,4.878048780487805,NA,0.003350841480066682
+Core-3 eligible cohort,age_group,Both patterns,15-39,35,NA,42.68292682926829,NA,0.008282533792737874
+Core-3 eligible cohort,age_group,Both patterns,40-59,24,NA,29.26829268292683,NA,0.0070420468882955315
+Core-3 eligible cohort,age_group,Both patterns,60-74,16,NA,19.51219512195122,NA,0.010924409911170892
+Core-3 eligible cohort,age_group,Both patterns,75+,3,NA,3.658536585365854,NA,0.006582411795681938
+Hospitalisation cohort,age_group,Neither pattern,0-14,85739,6587,11.06021398293606,7.682618178425221,99.88233923578751
+Hospitalisation cohort,age_group,Neither pattern,15-39,304658,7379,39.30046620106759,2.4220601461310713,99.87837222034626
+Hospitalisation cohort,age_group,Neither pattern,40-59,245192,5504,31.629433360595044,2.2447714444190674,99.88512021639767
+Hospitalisation cohort,age_group,Neither pattern,60-74,106628,3434,13.75486647351271,3.2205424466369057,99.91285688852241
+Hospitalisation cohort,age_group,Neither pattern,75+,32985,2430,4.255019981888592,7.3669849931787175,99.93031992244305
+Hospitalisation cohort,age_group,All-seven-positive only,0-14,72,7,12.698412698412698,9.722222222222221,0.08387698042870456
+Hospitalisation cohort,age_group,All-seven-positive only,15-39,245,4,43.20987654320987,1.6326530612244898,0.080320231846808
+Hospitalisation cohort,age_group,All-seven-positive only,40-59,190,4,33.50970017636684,2.1052631578947367,0.07740127263987225
+Hospitalisation cohort,age_group,All-seven-positive only,60-74,52,2,9.171075837742505,3.8461538461538463,0.048725180611126205
+Hospitalisation cohort,age_group,All-seven-positive only,75+,8,0,1.4109347442680775,0,0.024236548715462918
+Hospitalisation cohort,age_group,All-fourteen-positive only,0-14,26,1,10.441767068273093,3.8461538461538463,0.030288909599254427
+Hospitalisation cohort,age_group,All-fourteen-positive only,15-39,101,2,40.562248995983936,1.9801980198019802,0.033111605781745344
+Hospitalisation cohort,age_group,All-fourteen-positive only,40-59,78,3,31.325301204819276,3.8461538461538463,0.03177525929426334
+Hospitalisation cohort,age_group,All-fourteen-positive only,60-74,30,2,12.048192771084338,6.666666666666667,0.02811068112180358
+Hospitalisation cohort,age_group,All-fourteen-positive only,75+,14,0,5.622489959839357,0,0.04241396025206011
+Hospitalisation cohort,age_group,Both patterns,0-14,3,0,5.555555555555555,0,0.003494874184529357
+Hospitalisation cohort,age_group,Both patterns,15-39,25,3,46.2962962962963,12,0.008195942025184491
+Hospitalisation cohort,age_group,Both patterns,40-59,14,0,25.925925925925927,0,0.005703251668201113
+Hospitalisation cohort,age_group,Both patterns,60-74,11,0,20.37037037037037,0,0.010307249744661313
+Hospitalisation cohort,age_group,Both patterns,75+,1,1,1.8518518518518519,100,0.0030295685894328648
+Mortality cohort,age_group,Neither pattern,0-14,108978,84,11.092721298660054,0.07707977756978472,99.86712242148768
+Mortality cohort,age_group,Neither pattern,15-39,387603,135,39.45357827749209,0.034829451784428915,99.83849779769724
+Mortality cohort,age_group,Neither pattern,40-59,311040,168,31.660335413892927,0.05401234567901234,99.83822509822048
+Mortality cohort,age_group,Neither pattern,60-74,133217,233,13.559975896452462,0.1749026025206993,99.857578687775
+Mortality cohort,age_group,Neither pattern,75+,41590,430,4.233389113502465,1.033902380379899,99.8727277093389
+Mortality cohort,age_group,All-seven-positive only,0-14,83,0,11.559888579387186,0,0.07606095873463889
+Mortality cohort,age_group,All-seven-positive only,15-39,317,0,44.15041782729805,0,0.08165262859645056
+Mortality cohort,age_group,All-seven-positive only,40-59,242,0,33.70473537604457,0,0.0776776314100095
+Mortality cohort,age_group,All-seven-positive only,60-74,63,0,8.774373259052926,0,0.04722390879039331
+Mortality cohort,age_group,All-seven-positive only,75+,13,0,1.8105849582172702,0,0.031217731671589463
+Mortality cohort,age_group,All-fourteen-positive only,0-14,58,0,8.022130013831259,0,0.053151031404928384
+Mortality cohort,age_group,All-fourteen-positive only,15-39,276,0,38.17427385892116,0,0.07109187852561626
+Mortality cohort,age_group,All-fourteen-positive only,40-59,239,0,33.056708160442604,0,0.07671468556608377
+Mortality cohort,age_group,All-fourteen-positive only,60-74,112,0,15.491009681881051,0,0.08395361562736588
+Mortality cohort,age_group,All-fourteen-positive only,75+,38,0,5.255878284923928,0,0.09125183104003073
+Mortality cohort,age_group,Both patterns,0-14,4,0,5.128205128205129,0,0.0036655883727536817
+Mortality cohort,age_group,Both patterns,15-39,34,0,43.58974358974359,0,0.008757695180691858
+Mortality cohort,age_group,Both patterns,40-59,23,0,29.487179487179485,0,0.007382584803430655
+Mortality cohort,age_group,Both patterns,60-74,15,0,19.23076923076923,0,0.011243787807236501
+Mortality cohort,age_group,Both patterns,75+,2,0,2.5641025641025643,0,0.004802727949475302

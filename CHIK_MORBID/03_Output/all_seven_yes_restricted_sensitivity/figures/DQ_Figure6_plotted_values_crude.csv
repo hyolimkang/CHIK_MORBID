@@ -1,0 +1,161 @@
+outcome,crude_risk_pct,support,age_band,core_profile,n,events,mean_age,cohort,x,cohort_lab,zero
+hosp,23.076923076923077,Adequate (>=10 events and >=10 non-events),0-9,CKD,78,18,5.102974341424034,original,5,"Crude risk, primary cohort",FALSE
+hosp,0,No observed events,0-9,DM+CKD,2,0,0.03696098562628337,original,5,"Crude risk, primary cohort",TRUE
+hosp,0,No observed events,0-9,HTN+CKD,10,0,4.30082135523614,original,5,"Crude risk, primary cohort",TRUE
+hosp,17.307692307692307,Sparse (1-9 events),0-9,DM+HTN+CKD,52,9,5.318021771178856,original,5,"Crude risk, primary cohort",FALSE
+hosp,7.563025210084033,Sparse (1-9 events),10-19,CKD,119,9,14.857142857142858,original,15,"Crude risk, primary cohort",FALSE
+hosp,14.285714285714286,Sparse (1-9 events),10-19,DM+CKD,7,1,13.142857142857142,original,15,"Crude risk, primary cohort",FALSE
+hosp,41.666666666666664,Sparse (1-9 events),10-19,HTN+CKD,12,5,14.333333333333334,original,15,"Crude risk, primary cohort",FALSE
+hosp,1.25,Sparse (1-9 events),10-19,DM+HTN+CKD,80,1,15.125,original,15,"Crude risk, primary cohort",FALSE
+hosp,10.429447852760736,Adequate (>=10 events and >=10 non-events),20-29,CKD,163,17,24.32515337423313,original,25,"Crude risk, primary cohort",FALSE
+hosp,0,No observed events,20-29,DM+CKD,11,0,24.272727272727273,original,25,"Crude risk, primary cohort",TRUE
+hosp,4.3478260869565215,Sparse (1-9 events),20-29,HTN+CKD,23,1,24.652173913043477,original,25,"Crude risk, primary cohort",FALSE
+hosp,5.633802816901408,Sparse (1-9 events),20-29,DM+HTN+CKD,142,8,24.422535211267604,original,25,"Crude risk, primary cohort",FALSE
+hosp,6.190476190476191,Adequate (>=10 events and >=10 non-events),30-39,CKD,210,13,34.7,original,35,"Crude risk, primary cohort",FALSE
+hosp,3.8461538461538463,Sparse (1-9 events),30-39,DM+CKD,26,1,35.19230769230769,original,35,"Crude risk, primary cohort",FALSE
+hosp,12.280701754385966,Sparse (1-9 events),30-39,HTN+CKD,57,7,35.26315789473684,original,35,"Crude risk, primary cohort",FALSE
+hosp,4.929577464788732,Sparse (1-9 events),30-39,DM+HTN+CKD,142,7,34.25352112676056,original,35,"Crude risk, primary cohort",FALSE
+hosp,5.714285714285714,Adequate (>=10 events and >=10 non-events),40-49,CKD,245,14,44.53469387755102,original,45,"Crude risk, primary cohort",FALSE
+hosp,18.51851851851852,Sparse (1-9 events),40-49,DM+CKD,27,5,44.07407407407408,original,45,"Crude risk, primary cohort",FALSE
+hosp,4.958677685950414,Sparse (1-9 events),40-49,HTN+CKD,121,6,44.72727272727273,original,45,"Crude risk, primary cohort",FALSE
+hosp,6.586826347305389,Adequate (>=10 events and >=10 non-events),40-49,DM+HTN+CKD,167,11,44.26946107784431,original,45,"Crude risk, primary cohort",FALSE
+hosp,4.310344827586207,Adequate (>=10 events and >=10 non-events),50-59,CKD,232,10,54.44827586206897,original,55,"Crude risk, primary cohort",FALSE
+hosp,4.054054054054054,Sparse (1-9 events),50-59,DM+CKD,74,3,54.972972972972975,original,55,"Crude risk, primary cohort",FALSE
+hosp,8.024691358024691,Adequate (>=10 events and >=10 non-events),50-59,HTN+CKD,162,13,54.901234567901234,original,55,"Crude risk, primary cohort",FALSE
+hosp,7.142857142857143,Adequate (>=10 events and >=10 non-events),50-59,DM+HTN+CKD,196,14,54.39795918367347,original,55,"Crude risk, primary cohort",FALSE
+hosp,6.043956043956044,Adequate (>=10 events and >=10 non-events),60-69,CKD,182,11,64.1043956043956,original,65,"Crude risk, primary cohort",FALSE
+hosp,11.363636363636363,Sparse (1-9 events),60-69,DM+CKD,44,5,64.72727272727273,original,65,"Crude risk, primary cohort",FALSE
+hosp,16.568047337278106,Adequate (>=10 events and >=10 non-events),60-69,HTN+CKD,169,28,64.55621301775147,original,65,"Crude risk, primary cohort",FALSE
+hosp,13.636363636363637,Adequate (>=10 events and >=10 non-events),60-69,DM+HTN+CKD,242,33,64.97933884297521,original,65,"Crude risk, primary cohort",FALSE
+hosp,18.75,Adequate (>=10 events and >=10 non-events),70-79,CKD,96,18,74.33333333333333,original,75,"Crude risk, primary cohort",FALSE
+hosp,14.893617021276595,Sparse (1-9 events),70-79,DM+CKD,47,7,74.1063829787234,original,75,"Crude risk, primary cohort",FALSE
+hosp,22.448979591836736,Adequate (>=10 events and >=10 non-events),70-79,HTN+CKD,147,33,74.59863945578232,original,75,"Crude risk, primary cohort",FALSE
+hosp,23.68421052631579,Adequate (>=10 events and >=10 non-events),70-79,DM+HTN+CKD,152,36,74.25,original,75,"Crude risk, primary cohort",FALSE
+hosp,24.489795918367346,Adequate (>=10 events and >=10 non-events),80-89,CKD,49,12,83.73469387755102,original,85,"Crude risk, primary cohort",FALSE
+hosp,18.181818181818183,Sparse (1-9 events),80-89,DM+CKD,22,4,82.86363636363636,original,85,"Crude risk, primary cohort",FALSE
+hosp,29.245283018867923,Adequate (>=10 events and >=10 non-events),80-89,HTN+CKD,106,31,84.13207547169812,original,85,"Crude risk, primary cohort",FALSE
+hosp,27.58620689655172,Adequate (>=10 events and >=10 non-events),80-89,DM+HTN+CKD,87,24,83.72413793103448,original,85,"Crude risk, primary cohort",FALSE
+hosp,40,Sparse (1-9 events),90-100,CKD,5,2,92.6,original,95,"Crude risk, primary cohort",FALSE
+hosp,50,Sparse (1-9 events),90-100,DM+CKD,2,1,94.5,original,95,"Crude risk, primary cohort",FALSE
+hosp,33.333333333333336,Sparse (1-9 events),90-100,HTN+CKD,21,7,91.42857142857144,original,95,"Crude risk, primary cohort",FALSE
+hosp,30,Sparse (1-9 events),90-100,DM+HTN+CKD,10,3,91.7,original,95,"Crude risk, primary cohort",FALSE
+hosp,23.076923076923077,Adequate (>=10 events and >=10 non-events),0-9,CKD,78,18,5.102974341424034,restricted,5,"Crude risk, restricted cohort",FALSE
+hosp,0,No observed events,0-9,DM+CKD,2,0,0.03696098562628337,restricted,5,"Crude risk, restricted cohort",TRUE
+hosp,0,No observed events,0-9,HTN+CKD,10,0,4.30082135523614,restricted,5,"Crude risk, restricted cohort",TRUE
+hosp,28.571428571428573,Sparse (1-9 events),0-9,DM+HTN+CKD,7,2,5.57885988070793,restricted,5,"Crude risk, restricted cohort",FALSE
+hosp,7.563025210084033,Sparse (1-9 events),10-19,CKD,119,9,14.857142857142858,restricted,15,"Crude risk, restricted cohort",FALSE
+hosp,14.285714285714286,Sparse (1-9 events),10-19,DM+CKD,7,1,13.142857142857142,restricted,15,"Crude risk, restricted cohort",FALSE
+hosp,41.666666666666664,Sparse (1-9 events),10-19,HTN+CKD,12,5,14.333333333333334,restricted,15,"Crude risk, restricted cohort",FALSE
+hosp,11.11111111111111,Sparse (1-9 events),10-19,DM+HTN+CKD,9,1,15.88888888888889,restricted,15,"Crude risk, restricted cohort",FALSE
+hosp,10.429447852760736,Adequate (>=10 events and >=10 non-events),20-29,CKD,163,17,24.32515337423313,restricted,25,"Crude risk, restricted cohort",FALSE
+hosp,0,No observed events,20-29,DM+CKD,11,0,24.272727272727273,restricted,25,"Crude risk, restricted cohort",TRUE
+hosp,4.3478260869565215,Sparse (1-9 events),20-29,HTN+CKD,23,1,24.652173913043477,restricted,25,"Crude risk, restricted cohort",FALSE
+hosp,23.80952380952381,Sparse (1-9 events),20-29,DM+HTN+CKD,21,5,23.857142857142858,restricted,25,"Crude risk, restricted cohort",FALSE
+hosp,6.190476190476191,Adequate (>=10 events and >=10 non-events),30-39,CKD,210,13,34.7,restricted,35,"Crude risk, restricted cohort",FALSE
+hosp,3.8461538461538463,Sparse (1-9 events),30-39,DM+CKD,26,1,35.19230769230769,restricted,35,"Crude risk, restricted cohort",FALSE
+hosp,12.280701754385966,Sparse (1-9 events),30-39,HTN+CKD,57,7,35.26315789473684,restricted,35,"Crude risk, restricted cohort",FALSE
+hosp,8.823529411764707,Sparse (1-9 events),30-39,DM+HTN+CKD,34,3,34.64705882352941,restricted,35,"Crude risk, restricted cohort",FALSE
+hosp,5.714285714285714,Adequate (>=10 events and >=10 non-events),40-49,CKD,245,14,44.53469387755102,restricted,45,"Crude risk, restricted cohort",FALSE
+hosp,18.51851851851852,Sparse (1-9 events),40-49,DM+CKD,27,5,44.07407407407408,restricted,45,"Crude risk, restricted cohort",FALSE
+hosp,4.958677685950414,Sparse (1-9 events),40-49,HTN+CKD,121,6,44.72727272727273,restricted,45,"Crude risk, restricted cohort",FALSE
+hosp,17.073170731707318,Sparse (1-9 events),40-49,DM+HTN+CKD,41,7,44.292682926829265,restricted,45,"Crude risk, restricted cohort",FALSE
+hosp,4.310344827586207,Adequate (>=10 events and >=10 non-events),50-59,CKD,232,10,54.44827586206897,restricted,55,"Crude risk, restricted cohort",FALSE
+hosp,4.054054054054054,Sparse (1-9 events),50-59,DM+CKD,74,3,54.972972972972975,restricted,55,"Crude risk, restricted cohort",FALSE
+hosp,8.024691358024691,Adequate (>=10 events and >=10 non-events),50-59,HTN+CKD,162,13,54.901234567901234,restricted,55,"Crude risk, restricted cohort",FALSE
+hosp,11.864406779661016,Adequate (>=10 events and >=10 non-events),50-59,DM+HTN+CKD,118,14,55.03389830508475,restricted,55,"Crude risk, restricted cohort",FALSE
+hosp,6.043956043956044,Adequate (>=10 events and >=10 non-events),60-69,CKD,182,11,64.1043956043956,restricted,65,"Crude risk, restricted cohort",FALSE
+hosp,11.363636363636363,Sparse (1-9 events),60-69,DM+CKD,44,5,64.72727272727273,restricted,65,"Crude risk, restricted cohort",FALSE
+hosp,16.568047337278106,Adequate (>=10 events and >=10 non-events),60-69,HTN+CKD,169,28,64.55621301775147,restricted,65,"Crude risk, restricted cohort",FALSE
+hosp,16.31578947368421,Adequate (>=10 events and >=10 non-events),60-69,DM+HTN+CKD,190,31,65.03684210526316,restricted,65,"Crude risk, restricted cohort",FALSE
+hosp,18.75,Adequate (>=10 events and >=10 non-events),70-79,CKD,96,18,74.33333333333333,restricted,75,"Crude risk, restricted cohort",FALSE
+hosp,14.893617021276595,Sparse (1-9 events),70-79,DM+CKD,47,7,74.1063829787234,restricted,75,"Crude risk, restricted cohort",FALSE
+hosp,22.448979591836736,Adequate (>=10 events and >=10 non-events),70-79,HTN+CKD,147,33,74.59863945578232,restricted,75,"Crude risk, restricted cohort",FALSE
+hosp,26.666666666666668,Adequate (>=10 events and >=10 non-events),70-79,DM+HTN+CKD,135,36,74.34814814814816,restricted,75,"Crude risk, restricted cohort",FALSE
+hosp,24.489795918367346,Adequate (>=10 events and >=10 non-events),80-89,CKD,49,12,83.73469387755102,restricted,85,"Crude risk, restricted cohort",FALSE
+hosp,18.181818181818183,Sparse (1-9 events),80-89,DM+CKD,22,4,82.86363636363636,restricted,85,"Crude risk, restricted cohort",FALSE
+hosp,29.245283018867923,Adequate (>=10 events and >=10 non-events),80-89,HTN+CKD,106,31,84.13207547169812,restricted,85,"Crude risk, restricted cohort",FALSE
+hosp,28.235294117647054,Adequate (>=10 events and >=10 non-events),80-89,DM+HTN+CKD,85,24,83.69411764705882,restricted,85,"Crude risk, restricted cohort",FALSE
+hosp,40,Sparse (1-9 events),90-100,CKD,5,2,92.6,restricted,95,"Crude risk, restricted cohort",FALSE
+hosp,50,Sparse (1-9 events),90-100,DM+CKD,2,1,94.5,restricted,95,"Crude risk, restricted cohort",FALSE
+hosp,33.333333333333336,Sparse (1-9 events),90-100,HTN+CKD,21,7,91.42857142857144,restricted,95,"Crude risk, restricted cohort",FALSE
+hosp,22.22222222222222,Sparse (1-9 events),90-100,DM+HTN+CKD,9,2,91.88888888888889,restricted,95,"Crude risk, restricted cohort",FALSE
+death,1.075268817204301,Sparse (1-9 events),0-9,CKD,93,1,5.311377168385183,original,5,"Crude risk, primary cohort",FALSE
+death,0,No observed events,0-9,DM+CKD,4,0,2.275325119780972,original,5,"Crude risk, primary cohort",TRUE
+death,0,No observed events,0-9,HTN+CKD,12,0,4.084245950262377,original,5,"Crude risk, primary cohort",TRUE
+death,0,No observed events,0-9,DM+HTN+CKD,57,0,5.192865376994849,original,5,"Crude risk, primary cohort",TRUE
+death,0,No observed events,10-19,CKD,158,0,14.58860759493671,original,15,"Crude risk, primary cohort",TRUE
+death,0,No observed events,10-19,DM+CKD,10,0,14.6,original,15,"Crude risk, primary cohort",TRUE
+death,0,No observed events,10-19,HTN+CKD,15,0,14.933333333333334,original,15,"Crude risk, primary cohort",TRUE
+death,0,No observed events,10-19,DM+HTN+CKD,101,0,15.11881188118812,original,15,"Crude risk, primary cohort",TRUE
+death,0.4716981132075472,Sparse (1-9 events),20-29,CKD,212,1,24.55188679245283,original,25,"Crude risk, primary cohort",FALSE
+death,0,No observed events,20-29,DM+CKD,13,0,23.923076923076923,original,25,"Crude risk, primary cohort",TRUE
+death,0,No observed events,20-29,HTN+CKD,28,0,24.75,original,25,"Crude risk, primary cohort",TRUE
+death,0,No observed events,20-29,DM+HTN+CKD,176,0,24.295454545454547,original,25,"Crude risk, primary cohort",TRUE
+death,0,No observed events,30-39,CKD,240,0,34.75833333333333,original,35,"Crude risk, primary cohort",TRUE
+death,0,No observed events,30-39,DM+CKD,33,0,35.21212121212121,original,35,"Crude risk, primary cohort",TRUE
+death,1.4285714285714286,Sparse (1-9 events),30-39,HTN+CKD,70,1,35.47142857142857,original,35,"Crude risk, primary cohort",FALSE
+death,0,No observed events,30-39,DM+HTN+CKD,177,0,34.54237288135593,original,35,"Crude risk, primary cohort",TRUE
+death,0,No observed events,40-49,CKD,287,0,44.45644599303136,original,45,"Crude risk, primary cohort",TRUE
+death,0,No observed events,40-49,DM+CKD,32,0,44.53125,original,45,"Crude risk, primary cohort",TRUE
+death,0,No observed events,40-49,HTN+CKD,145,0,44.60689655172414,original,45,"Crude risk, primary cohort",TRUE
+death,0,No observed events,40-49,DM+HTN+CKD,217,0,44.465437788018434,original,45,"Crude risk, primary cohort",TRUE
+death,0,No observed events,50-59,CKD,272,0,54.25735294117647,original,55,"Crude risk, primary cohort",TRUE
+death,0,No observed events,50-59,DM+CKD,88,0,55.07954545454545,original,55,"Crude risk, primary cohort",TRUE
+death,1.60427807486631,Sparse (1-9 events),50-59,HTN+CKD,187,3,54.66310160427808,original,55,"Crude risk, primary cohort",FALSE
+death,1.2765957446808511,Sparse (1-9 events),50-59,DM+HTN+CKD,235,3,54.361702127659576,original,55,"Crude risk, primary cohort",FALSE
+death,0,No observed events,60-69,CKD,211,0,64.22748815165876,original,65,"Crude risk, primary cohort",TRUE
+death,0,No observed events,60-69,DM+CKD,51,0,64.54901960784314,original,65,"Crude risk, primary cohort",TRUE
+death,3.3707865168539324,Sparse (1-9 events),60-69,HTN+CKD,178,6,64.58988764044943,original,65,"Crude risk, primary cohort",FALSE
+death,1.060070671378092,Sparse (1-9 events),60-69,DM+HTN+CKD,283,3,64.82332155477032,original,65,"Crude risk, primary cohort",FALSE
+death,0.9345794392523364,Sparse (1-9 events),70-79,CKD,107,1,74.20560747663552,original,75,"Crude risk, primary cohort",FALSE
+death,1.851851851851852,Sparse (1-9 events),70-79,DM+CKD,54,1,74.42592592592592,original,75,"Crude risk, primary cohort",FALSE
+death,1.910828025477707,Sparse (1-9 events),70-79,HTN+CKD,157,3,74.68152866242038,original,75,"Crude risk, primary cohort",FALSE
+death,6.315789473684211,Adequate (>=10 events and >=10 non-events),70-79,DM+HTN+CKD,190,12,74.48421052631579,original,75,"Crude risk, primary cohort",FALSE
+death,14.285714285714286,Sparse (1-9 events),80-89,CKD,56,8,83.80357142857143,original,85,"Crude risk, primary cohort",FALSE
+death,8,Sparse (1-9 events),80-89,DM+CKD,25,2,82.6,original,85,"Crude risk, primary cohort",FALSE
+death,7.079646017699115,Sparse (1-9 events),80-89,HTN+CKD,113,8,84.24778761061947,original,85,"Crude risk, primary cohort",FALSE
+death,10.112359550561798,Sparse (1-9 events),80-89,DM+HTN+CKD,89,9,83.50561797752809,original,85,"Crude risk, primary cohort",FALSE
+death,25,Sparse (1-9 events),90-100,CKD,4,1,92.25,original,95,"Crude risk, primary cohort",FALSE
+death,33.333333333333336,Sparse (1-9 events),90-100,DM+CKD,3,1,94.66666666666669,original,95,"Crude risk, primary cohort",FALSE
+death,5.2631578947368425,Sparse (1-9 events),90-100,HTN+CKD,19,1,91.47368421052632,original,95,"Crude risk, primary cohort",FALSE
+death,10,Sparse (1-9 events),90-100,DM+HTN+CKD,10,1,91.7,original,95,"Crude risk, primary cohort",FALSE
+death,1.075268817204301,Sparse (1-9 events),0-9,CKD,93,1,5.311377168385183,restricted,5,"Crude risk, restricted cohort",FALSE
+death,0,No observed events,0-9,DM+CKD,4,0,2.275325119780972,restricted,5,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,0-9,HTN+CKD,12,0,4.084245950262377,restricted,5,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,0-9,DM+HTN+CKD,8,0,5.631502395619439,restricted,5,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,10-19,CKD,158,0,14.58860759493671,restricted,15,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,10-19,DM+CKD,10,0,14.6,restricted,15,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,10-19,HTN+CKD,15,0,14.933333333333334,restricted,15,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,10-19,DM+HTN+CKD,8,0,16.125,restricted,15,"Crude risk, restricted cohort",TRUE
+death,0.4716981132075472,Sparse (1-9 events),20-29,CKD,212,1,24.55188679245283,restricted,25,"Crude risk, restricted cohort",FALSE
+death,0,No observed events,20-29,DM+CKD,13,0,23.923076923076923,restricted,25,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,20-29,HTN+CKD,28,0,24.75,restricted,25,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,20-29,DM+HTN+CKD,21,0,23.80952380952381,restricted,25,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,30-39,CKD,240,0,34.75833333333333,restricted,35,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,30-39,DM+CKD,33,0,35.21212121212121,restricted,35,"Crude risk, restricted cohort",TRUE
+death,1.4285714285714286,Sparse (1-9 events),30-39,HTN+CKD,70,1,35.47142857142857,restricted,35,"Crude risk, restricted cohort",FALSE
+death,0,No observed events,30-39,DM+HTN+CKD,36,0,34.638888888888886,restricted,35,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,40-49,CKD,287,0,44.45644599303136,restricted,45,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,40-49,DM+CKD,32,0,44.53125,restricted,45,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,40-49,HTN+CKD,145,0,44.60689655172414,restricted,45,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,40-49,DM+HTN+CKD,49,0,44.673469387755105,restricted,45,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,50-59,CKD,272,0,54.25735294117647,restricted,55,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,50-59,DM+CKD,88,0,55.07954545454545,restricted,55,"Crude risk, restricted cohort",TRUE
+death,1.60427807486631,Sparse (1-9 events),50-59,HTN+CKD,187,3,54.66310160427808,restricted,55,"Crude risk, restricted cohort",FALSE
+death,2.1739130434782608,Sparse (1-9 events),50-59,DM+HTN+CKD,138,3,55.108695652173914,restricted,55,"Crude risk, restricted cohort",FALSE
+death,0,No observed events,60-69,CKD,211,0,64.22748815165876,restricted,65,"Crude risk, restricted cohort",TRUE
+death,0,No observed events,60-69,DM+CKD,51,0,64.54901960784314,restricted,65,"Crude risk, restricted cohort",TRUE
+death,3.3707865168539324,Sparse (1-9 events),60-69,HTN+CKD,178,6,64.58988764044943,restricted,65,"Crude risk, restricted cohort",FALSE
+death,1.3761467889908257,Sparse (1-9 events),60-69,DM+HTN+CKD,218,3,64.9908256880734,restricted,65,"Crude risk, restricted cohort",FALSE
+death,0.9345794392523364,Sparse (1-9 events),70-79,CKD,107,1,74.20560747663552,restricted,75,"Crude risk, restricted cohort",FALSE
+death,1.851851851851852,Sparse (1-9 events),70-79,DM+CKD,54,1,74.42592592592592,restricted,75,"Crude risk, restricted cohort",FALSE
+death,1.910828025477707,Sparse (1-9 events),70-79,HTN+CKD,157,3,74.68152866242038,restricted,75,"Crude risk, restricted cohort",FALSE
+death,7.18562874251497,Adequate (>=10 events and >=10 non-events),70-79,DM+HTN+CKD,167,12,74.50898203592814,restricted,75,"Crude risk, restricted cohort",FALSE
+death,14.285714285714286,Sparse (1-9 events),80-89,CKD,56,8,83.80357142857143,restricted,85,"Crude risk, restricted cohort",FALSE
+death,8,Sparse (1-9 events),80-89,DM+CKD,25,2,82.6,restricted,85,"Crude risk, restricted cohort",FALSE
+death,7.079646017699115,Sparse (1-9 events),80-89,HTN+CKD,113,8,84.24778761061947,restricted,85,"Crude risk, restricted cohort",FALSE
+death,10.588235294117649,Sparse (1-9 events),80-89,DM+HTN+CKD,85,9,83.51764705882353,restricted,85,"Crude risk, restricted cohort",FALSE
+death,25,Sparse (1-9 events),90-100,CKD,4,1,92.25,restricted,95,"Crude risk, restricted cohort",FALSE
+death,33.333333333333336,Sparse (1-9 events),90-100,DM+CKD,3,1,94.66666666666669,restricted,95,"Crude risk, restricted cohort",FALSE
+death,5.2631578947368425,Sparse (1-9 events),90-100,HTN+CKD,19,1,91.47368421052632,restricted,95,"Crude risk, restricted cohort",FALSE
+death,11.11111111111111,Sparse (1-9 events),90-100,DM+HTN+CKD,9,1,91.88888888888889,restricted,95,"Crude risk, restricted cohort",FALSE

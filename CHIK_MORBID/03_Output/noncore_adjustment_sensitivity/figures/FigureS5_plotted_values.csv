@@ -1,0 +1,43 @@
+panel,outcome,core_profile,analysis,analysis_label,n_cases,n_events,sparse,rr,rr_lower,rr_upper
+A,Hospitalisation,DM,A_full_on_restricted,"Model A (all complete cases), restricted target",12787,598,FALSE,1.778699342447838,1.614360596363316,1.98801316002284
+A,Hospitalisation,HTN,A_full_on_restricted,"Model A (all complete cases), restricted target",67090,2756,FALSE,1.4856763224241565,1.363270925203572,1.6260478640937803
+A,Hospitalisation,CKD,A_full_on_restricted,"Model A (all complete cases), restricted target",1355,122,FALSE,2.863431545867462,2.428453492131356,3.4342995364111206
+A,Hospitalisation,DM+HTN,A_full_on_restricted,"Model A (all complete cases), restricted target",24330,1446,FALSE,2.0498869135375672,1.7482775548918958,2.4458641180529113
+A,Hospitalisation,DM+CKD,A_full_on_restricted,"Model A (all complete cases), restricted target",239,27,FALSE,3.2158368683780423,2.089407947287297,5.258047999333327
+A,Hospitalisation,HTN+CKD,A_full_on_restricted,"Model A (all complete cases), restricted target",810,131,FALSE,3.663238896485288,2.837004911483106,4.901087503077178
+A,Hospitalisation,DM+HTN+CKD,A_full_on_restricted,"Model A (all complete cases), restricted target",649,125,FALSE,2.859827109737138,2.4154149556009106,3.474836542971845
+A,Hospitalisation,DM,A_restricted,Primary specification refitted without the pattern,12787,598,FALSE,1.781034461832785,1.6052792105800495,2.001305147105251
+A,Hospitalisation,HTN,A_restricted,Primary specification refitted without the pattern,67090,2756,FALSE,1.4871955698581254,1.3690175448835686,1.636814248260421
+A,Hospitalisation,CKD,A_restricted,Primary specification refitted without the pattern,1355,122,FALSE,2.87079719573924,2.433352563255757,3.394011619689248
+A,Hospitalisation,DM+HTN,A_restricted,Primary specification refitted without the pattern,24330,1446,FALSE,2.06277360588997,1.767624626610641,2.4751222016733827
+A,Hospitalisation,DM+CKD,A_restricted,Primary specification refitted without the pattern,239,27,FALSE,3.551036728973935,2.352500805242141,5.6919952750775735
+A,Hospitalisation,HTN+CKD,A_restricted,Primary specification refitted without the pattern,810,131,FALSE,3.860928643081188,3.0287656470876523,5.1627197594899705
+A,Hospitalisation,DM+HTN+CKD,A_restricted,Primary specification refitted without the pattern,649,125,FALSE,5.225397857238204,4.00344824314417,6.896227903606681
+A,Hospitalisation,DM,B_restricted,Model B refitted without the pattern,12787,598,FALSE,1.676972738540927,1.5188013361356454,1.884581089013346
+A,Hospitalisation,HTN,B_restricted,Model B refitted without the pattern,67090,2756,FALSE,1.4464523520159045,1.3354625269833469,1.5961323783913917
+A,Hospitalisation,CKD,B_restricted,Model B refitted without the pattern,1355,122,FALSE,2.5906402619021653,2.2010793385900493,3.123208498034921
+A,Hospitalisation,DM+HTN,B_restricted,Model B refitted without the pattern,24330,1446,FALSE,1.9825544930539196,1.708116026075126,2.3636967135550857
+A,Hospitalisation,DM+CKD,B_restricted,Model B refitted without the pattern,239,27,FALSE,2.5618019539041192,1.67400363031135,4.206625193430452
+A,Hospitalisation,HTN+CKD,B_restricted,Model B refitted without the pattern,810,131,FALSE,3.25009347985828,2.5355537530836925,4.387247072568542
+A,Hospitalisation,DM+HTN+CKD,B_restricted,Model B refitted without the pattern,649,125,FALSE,3.5807103091231514,2.7999904518721745,4.772657375519753
+B,Chikungunya-attributed death,DM,A_full_on_restricted,"Model A (all complete cases), restricted target",15298,53,FALSE,3.842134982698252,2.904420439398585,5.045105575310941
+B,Chikungunya-attributed death,HTN,A_full_on_restricted,"Model A (all complete cases), restricted target",79508,228,FALSE,2.518254026708291,2.1235016558599327,2.9773309169629636
+B,Chikungunya-attributed death,CKD,A_full_on_restricted,"Model A (all complete cases), restricted target",1604,12,FALSE,7.990204674440143,4.532470324017605,14.293130506470874
+B,Chikungunya-attributed death,DM+HTN,A_full_on_restricted,"Model A (all complete cases), restricted target",28368,181,FALSE,5.037849935677126,4.155789140014258,6.0825858448332495
+B,Chikungunya-attributed death,DM+CKD,A_full_on_restricted,"Model A (all complete cases), restricted target",288,4,TRUE,9.88822941314156,3.6261936972027655,26.47142713720681
+B,Chikungunya-attributed death,HTN+CKD,A_full_on_restricted,"Model A (all complete cases), restricted target",899,22,FALSE,12.580216201747788,8.132562952942795,19.792004054805492
+B,Chikungunya-attributed death,DM+HTN+CKD,A_full_on_restricted,"Model A (all complete cases), restricted target",739,28,FALSE,15.995740533042614,10.6838697931137,22.955670294020095
+B,Chikungunya-attributed death,DM,A_restricted,Primary specification refitted without the pattern,15298,53,FALSE,3.87470258973242,2.914271577474378,5.224595386468841
+B,Chikungunya-attributed death,HTN,A_restricted,Primary specification refitted without the pattern,79508,228,FALSE,2.545898640645988,2.1429326798465613,3.0292899834620872
+B,Chikungunya-attributed death,CKD,A_restricted,Primary specification refitted without the pattern,1604,12,FALSE,8.254049311629444,4.51819086189735,14.601643464022406
+B,Chikungunya-attributed death,DM+HTN,A_restricted,Primary specification refitted without the pattern,28368,181,FALSE,5.101376843485991,4.222826911934183,6.110975638395772
+B,Chikungunya-attributed death,DM+CKD,A_restricted,Primary specification refitted without the pattern,288,4,TRUE,10.391870508779984,3.946973663303091,27.57472441453977
+B,Chikungunya-attributed death,HTN+CKD,A_restricted,Primary specification refitted without the pattern,899,22,FALSE,12.900773363949613,8.350455371208218,19.62585054169682
+B,Chikungunya-attributed death,DM+HTN+CKD,A_restricted,Primary specification refitted without the pattern,739,28,FALSE,21.739903777457943,14.91129540650839,31.037384260767197
+B,Chikungunya-attributed death,DM,B_restricted,Model B refitted without the pattern,15298,53,FALSE,3.7036558720435697,2.8005620461525496,4.9893975614879444
+B,Chikungunya-attributed death,HTN,B_restricted,Model B refitted without the pattern,79508,228,FALSE,2.4920561001718498,2.1118888858978178,2.976519703620877
+B,Chikungunya-attributed death,CKD,B_restricted,Model B refitted without the pattern,1604,12,FALSE,7.085452902856325,4.082137561676394,12.296036988950192
+B,Chikungunya-attributed death,DM+HTN,B_restricted,Model B refitted without the pattern,28368,181,FALSE,4.8894203125537805,4.06952881721112,5.88140608786906
+B,Chikungunya-attributed death,DM+CKD,B_restricted,Model B refitted without the pattern,288,4,TRUE,7.772324655825181,2.8384142171991704,19.89125631787857
+B,Chikungunya-attributed death,HTN+CKD,B_restricted,Model B refitted without the pattern,899,22,FALSE,11.738945253737665,7.497509334551942,18.016595138763694
+B,Chikungunya-attributed death,DM+HTN+CKD,B_restricted,Model B refitted without the pattern,739,28,FALSE,18.1608774157572,12.24990916083901,27.33545700887602

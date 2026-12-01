@@ -1,0 +1,148 @@
+[70 12:03:17] CHIKBR15.csv.zip: 53271 rows (readr) / 53271 (fread); 0 comorbidity fields; readr problems 0
+[70 12:03:18] CHIKBR16.csv.zip: 316602 rows (readr) / 316602 (fread); 0 comorbidity fields; readr problems 0
+[70 12:03:22] CHIKBR17.csv.zip: 247662 rows (readr) / 247662 (fread); 7 comorbidity fields; readr problems 0
+[70 12:03:24] CHIKBR18.csv.zip: 118779 rows (readr) / 118779 (fread); 7 comorbidity fields; readr problems 0
+[70 12:03:27] CHIKBR19.csv.zip: 178147 rows (readr) / 178147 (fread); 7 comorbidity fields; readr problems 0
+[70 12:03:29] CHIKBR20.csv.zip: 102496 rows (readr) / 102496 (fread); 7 comorbidity fields; readr problems 0
+[70 12:03:31] CHIKBR21.csv.zip: 128991 rows (readr) / 128991 (fread); 7 comorbidity fields; readr problems 0
+[70 12:03:36] CHIKBR22.csv.zip: 274331 rows (readr) / 274331 (fread); 7 comorbidity fields; readr problems 0
+[70 12:03:41] CHIKBR23.csv.zip: 266442 rows (readr) / 266442 (fread); 7 comorbidity fields; readr problems 0
+[70 12:03:48] CHIKBR24.csv.zip: 426214 rows (readr) / 426214 (fread); 7 comorbidity fields; readr problems 0
+[70 12:03:53] CHIKBR25.csv.zip: 253753 rows (readr) / 253753 (fread); 7 comorbidity fields; readr problems 0
+                                                         check n_compared
+1       Rows after reproduced filter = rows in cleaned dataset    2362820
+2                            Source year identical, row by row    2362820
+3                      Notification date identical, row by row    2362820
+4                             Onset date identical, row by row    2362820
+5                            Decoded age identical, row by row    2362820
+6                   Residence state code identical, row by row    2362820
+7 Residence municipality identical, row by row (6-digit codes)    2362820
+  n_mismatch pass
+1          0 TRUE
+2          0 TRUE
+3          0 TRUE
+4          0 TRUE
+5          0 TRUE
+6          0 TRUE
+7          0 TRUE
+   check                                                                                                                    
+1  Field DIABETES -> cleaned diabetes : records whose cleaned value differs from the documented recode of the raw code      
+2  Field HIPERTENSA -> cleaned hypertension : records whose cleaned value differs from the documented recode of the raw code
+3  Field RENAL -> cleaned renal_disease : records whose cleaned value differs from the documented recode of the raw code    
+4  Field HEPATOPAT -> cleaned hepatopathy : records whose cleaned value differs from the documented recode of the raw code  
+5  Field HEMATOLOG -> cleaned hematologic : records whose cleaned value differs from the documented recode of the raw code  
+6  Field ACIDO_PEPT -> cleaned peptic_ulcer : records whose cleaned value differs from the documented recode of the raw code
+7  Field AUTO_IMUNE -> cleaned autoimmune : records whose cleaned value differs from the documented recode of the raw code  
+8  All-seven-yes: records in raw (all seven codes = 1) after the cleaning filter                                            
+9  All-seven-yes: records in cleaned dataset (all seven = 'yes')                                                            
+10 All-seven-yes: records flagged in raw but not in cleaned, or vice versa                                                  
+11 All-four non-core = 1 in raw vs all-four = 'yes' in cleaned: records differing                                           
+12 Raw comorbidity codes outside {1, 2, 9, blank} (any of the seven fields)                                                 
+   value
+1     0 
+2     0 
+3     0 
+4     0 
+5     0 
+6     0 
+7     0 
+8  1540 
+9  1540 
+10    0 
+11    0 
+12    4 
+       source_file raw_line cleaned_row is_confirmed all_seven_yes
+1 CHIKBR21.csv.zip    74803     1088769        FALSE         FALSE
+2 CHIKBR21.csv.zip    97646     1111612        FALSE         FALSE
+3 CHIKBR21.csv.zip   102965     1116931        FALSE         FALSE
+               file source_year n_columns_in_file comorbidity_fields_present
+1  CHIKBR15.csv.zip        2015                38                          0
+2  CHIKBR16.csv.zip        2016                38                          0
+3  CHIKBR17.csv.zip        2017               116                          7
+4  CHIKBR18.csv.zip        2018               116                          7
+5  CHIKBR19.csv.zip        2019               116                          7
+6  CHIKBR20.csv.zip        2020               116                          7
+7  CHIKBR21.csv.zip        2021               122                          7
+8  CHIKBR22.csv.zip        2022               122                          7
+9  CHIKBR23.csv.zip        2023               122                          7
+10 CHIKBR24.csv.zip        2024               122                          7
+11 CHIKBR25.csv.zip        2025               122                          7
+   rows_readr rows_fread readr_parsing_problems readr_problem_rows
+1       53271      53271                      0                   
+2      316602     316602                      0                   
+3      247662     247662                      0                   
+4      118779     118779                      0                   
+5      178147     178147                      0                   
+6      102496     102496                      0                   
+7      128991     128991                      0                   
+8      274331     274331                      0                   
+9      266442     266442                      0                   
+10     426214     426214                      0                   
+11     253753     253753                      0                   
+   comorbidity_identical_readr_vs_fread
+1                                    NA
+2                                    NA
+3                                  TRUE
+4                                  TRUE
+5                                  TRUE
+6                                  TRUE
+7                                 FALSE
+8                                  TRUE
+9                                  TRUE
+10                                 TRUE
+11                                 TRUE
+   n_rows_comorbidity_differ_readr_vs_fread
+1                                        NA
+2                                        NA
+3                                         0
+4                                         0
+5                                         0
+6                                         0
+7                                         3
+8                                         0
+9                                         0
+10                                        0
+11                                        0
+        source_file n_records n_all_seven_recorded n_all_seven_yes n_confirmed
+1  CHIKBR15.csv.zip     52618                    0               0         666
+2  CHIKBR16.csv.zip    315490                    0               0       89245
+3  CHIKBR17.csv.zip    246978               237747             237      165925
+4  CHIKBR18.csv.zip    118513               109916              98       74424
+5  CHIKBR19.csv.zip    178147               167868             136      103579
+6  CHIKBR20.csv.zip    102221                94773             112       43864
+7  CHIKBR21.csv.zip    128991               124622             103       69195
+8  CHIKBR22.csv.zip    274331               266220             256      148605
+9  CHIKBR23.csv.zip    266442               259518             187      130196
+10 CHIKBR24.csv.zip    426214               417775             257      232047
+11 CHIKBR25.csv.zip    252875               249324             154      110171
+   n_all_seven_yes_confirmed n_eligible n_all_seven_yes_eligible pct_of_records
+1                          0          0                        0     0.00000000
+2                          0          0                        0     0.00000000
+3                        165     164340                      163     0.09595996
+4                         66      74210                       66     0.08269135
+5                         93     103417                       93     0.07634145
+6                         32      43773                       32     0.10956653
+7                         61      69115                       61     0.07985053
+8                        146     148387                      146     0.09331793
+9                         95     129843                       95     0.07018413
+10                       157     231683                      157     0.06029835
+11                        62     110028                       62     0.06089965
+   pct_of_all_seven_recorded pct_of_eligible  stratifier
+1                         NA              NA Source file
+2                         NA              NA Source file
+3                 0.09968580      0.09918462 Source file
+4                 0.08915899      0.08893680 Source file
+5                 0.08101604      0.08992719 Source file
+6                 0.11817712      0.07310443 Source file
+7                 0.08264993      0.08825870 Source file
+8                 0.09616107      0.09839137 Source file
+9                 0.07205666      0.07316528 Source file
+10                0.06151637      0.06776501 Source file
+11                0.06176702      0.05634929 Source file
+   stratifier n_records n_all_seven_recorded n_all_seven_yes n_confirmed
+1 All records   2362820              1927763            1540     1167917
+  n_all_seven_yes_confirmed n_eligible n_all_seven_yes_eligible pct_of_records
+1                       877    1074796                      875     0.06517636
+  pct_of_all_seven_recorded pct_of_eligible
+1                0.07988534       0.0814108
+[70 12:05:44] done

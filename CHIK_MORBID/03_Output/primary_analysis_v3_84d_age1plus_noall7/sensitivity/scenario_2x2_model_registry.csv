@@ -1,0 +1,9 @@
+model,source,fit_n,fit_events,aic,draws
+hosp_A,"v2 primary H2 (reconstructed) with original 4,000 draws (seed 6201, basis-sign aligned)",776072,25363,204302.07647624606,4000
+death84_A,"v2 primary mortality_H0_84d with its 4,000 draws (seed 7202)",983946,1033,13544.366160908969,4000
+hosp_C,"v2 H_H2_age1plus (reused); draws 1-1,000 seed 7311 (v2), 1,001-4,000 seed 9513",769720,24153,198406.67918398508,4000
+death84_C,"v2 M_84d_log_age1plus (reused); draws 1-1,000 seed 7308 (v2), 1,001-4,000 seed 9514",976225,992,13019.441974740384,4000
+hosp_B,"refitted (v3); 4,000 draws seed 9501",775451,25342,204087.41447216508,4000
+death84_B,"refitted (v3); 4,000 draws seed 9502",983150,1033,13528.416686897563,4000
+hosp_D,"v3 primary (script 93), seed 9301",769108,24134,198207.25976518664,4000
+death84_D,"v3 primary (script 93), seed 9302",975439,992,13004.819881067566,4000

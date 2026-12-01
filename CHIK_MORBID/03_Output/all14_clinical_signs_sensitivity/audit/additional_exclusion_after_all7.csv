@@ -1,0 +1,6 @@
+cohort,n_total,n_all7,n_all14,n_both,n_all14_only_additional_after_all7,n_union_D,pct_all14_already_removed_by_all7,events_total,events_all7,events_all14,events_all14_only_additional_after_all7,events_union_D
+Cleaned file (event date 2015-2025),2362820,1540,1320,184,1136,2676,13.93939393939394,NA,NA,NA,NA,NA
+Confirmed chikungunya,1167917,877,850,82,768,1645,9.647058823529411,NA,NA,NA,NA,NA
+Core-3 eligible cohort,1074796,875,848,82,766,1641,9.669811320754716,NA,NA,NA,NA,NA
+Hospitalisation cohort,776072,621,303,54,249,870,17.821782178217823,25363,21,12,8,29
+Mortality cohort,983947,796,801,78,723,1519,9.737827715355806,1050,0,0,0,0

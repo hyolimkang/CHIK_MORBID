@@ -1,0 +1,9 @@
+scenario,scenario_label,outcome,n_original,events_original,n_removed,events_removed,n_retained,events_retained,n_all7,n_all14,n_both
+A,A: primary analysis (no additional exclusion),hosp,776072,25363,0,0,776072,25363,621,303,54
+A,A: primary analysis (no additional exclusion),death,983947,1050,0,0,983947,1050,796,801,78
+B,B: all-seven-positive comorbidity records excluded,hosp,776072,25363,621,21,775451,25342,621,303,54
+B,B: all-seven-positive comorbidity records excluded,death,983947,1050,796,0,983151,1050,796,801,78
+C,C: all-fourteen-positive clinical-sign records excluded,hosp,776072,25363,303,12,775769,25351,621,303,54
+C,C: all-fourteen-positive clinical-sign records excluded,death,983947,1050,801,0,983146,1050,796,801,78
+D,D: all-seven-positive OR all-fourteen-positive records excluded,hosp,776072,25363,870,29,775202,25334,621,303,54
+D,D: all-seven-positive OR all-fourteen-positive records excluded,death,983947,1050,1519,0,982428,1050,796,801,78

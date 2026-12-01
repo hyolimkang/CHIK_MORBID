@@ -1,0 +1,64 @@
+panel,universe,item,n,denominator,value
+A,Core-3 eligible cohort,0,30680,1074796,2.854495178619943
+A,Core-3 eligible cohort,1,20043,1074796,1.8648189982098928
+A,Core-3 eligible cohort,2,75858,1074796,7.057897498688123
+A,Core-3 eligible cohort,3,193518,1074796,18.005091198701894
+A,Core-3 eligible cohort,4,221353,1074796,20.59488498282465
+A,Core-3 eligible cohort,5,175026,1074796,16.284578654926143
+A,Core-3 eligible cohort,6,137152,1074796,12.760747155739322
+A,Core-3 eligible cohort,7,99375,1074796,9.245940625011633
+A,Core-3 eligible cohort,8,63842,1074796,5.939917900699296
+A,Core-3 eligible cohort,9,33942,1074796,3.157994633400199
+A,Core-3 eligible cohort,10,15104,1074796,1.405289934089818
+A,Core-3 eligible cohort,11,5735,1074796,0.5335896300321177
+A,Core-3 eligible cohort,12,1769,1074796,0.16458937323920075
+A,Core-3 eligible cohort,13,551,1074796,0.05126554248434122
+A,Core-3 eligible cohort,14,848,1074796,0.07889869333343258
+B,Core-3 eligible cohort,"Core-3 eligible cohort, all records",848,551,1.5390199637023594
+B,Core-3 eligible cohort,Excluding state of residence Rio de Janeiro (RJ),431,514,0.8385214007782101
+B,Core-3 eligible cohort,Excluding event year 2019,420,501,0.8383233532934131
+B,Core-3 eligible cohort,Excluding RJ and event year 2019,414,493,0.8397565922920892
+B,Core-3 eligible cohort,Excluding the notifying municipality with most all-14-positive records,452,546,0.8278388278388278
+B,Core-3 eligible cohort,Excluding the 10 notifying municipalities with most all-14-positive records,177,428,0.4135514018691589
+B,Core-3 eligible cohort,"Files with unit codes (not CHIKBR19), excluding the 10 units with most all-14-positive records",200,412,0.4854368932038835
+B,Core-3 eligible cohort,"Files with unit codes (not CHIKBR19), excluding units with >= 10% all-14-positive records",246,427,0.5761124121779859
+B,Core-3 eligible cohort,Excluding all-seven-positive records,766,524,1.4618320610687023
+B (13 vs 12),Core-3 eligible cohort,"Core-3 eligible cohort, all records",551,1769,0.3114754098360656
+B (13 vs 12),Core-3 eligible cohort,Excluding state of residence Rio de Janeiro (RJ),514,1624,0.31650246305418717
+B (13 vs 12),Core-3 eligible cohort,Excluding event year 2019,501,1599,0.3133208255159475
+B (13 vs 12),Core-3 eligible cohort,Excluding RJ and event year 2019,493,1532,0.3218015665796345
+B (13 vs 12),Core-3 eligible cohort,Excluding the notifying municipality with most all-14-positive records,546,1768,0.3088235294117647
+B (13 vs 12),Core-3 eligible cohort,Excluding the 10 notifying municipalities with most all-14-positive records,428,1571,0.27243793761935076
+B (13 vs 12),Core-3 eligible cohort,"Files with unit codes (not CHIKBR19), excluding the 10 units with most all-14-positive records",412,1527,0.26981008513425014
+B (13 vs 12),Core-3 eligible cohort,"Files with unit codes (not CHIKBR19), excluding units with >= 10% all-14-positive records",427,1568,0.27232142857142855
+B (13 vs 12),Core-3 eligible cohort,Excluding all-seven-positive records,524,1731,0.30271519352975157
+C,Hospitalisation cohort,0,495,13948,3.548895899053628
+C,Hospitalisation cohort,1,1202,13814,8.701317503981468
+C,Hospitalisation cohort,2,2599,55922,4.6475447945352455
+C,Hospitalisation cohort,3,4522,138672,3.260932271835699
+C,Hospitalisation cohort,4,4547,159044,2.858957269686376
+C,Hospitalisation cohort,5,3728,129267,2.883953367835565
+C,Hospitalisation cohort,6,2881,101304,2.8439153439153437
+C,Hospitalisation cohort,7,2180,73854,2.9517697078018794
+C,Hospitalisation cohort,8,1463,47693,3.0675361164112136
+C,Hospitalisation cohort,9,913,25200,3.623015873015873
+C,Hospitalisation cohort,10,505,11160,4.525089605734767
+C,Hospitalisation cohort,11,216,4278,5.049088359046284
+C,Hospitalisation cohort,12,71,1241,5.72119258662369
+C,Hospitalisation cohort,13,29,372,7.795698924731183
+C,Hospitalisation cohort,14,12,303,3.96039603960396
+C,Mortality cohort,0,24,26424,0.09082652134423252
+C,Mortality cohort,1,69,17563,0.3928713773273359
+C,Mortality cohort,2,147,68288,0.2152647610121837
+C,Mortality cohort,3,219,177023,0.1237127378928162
+C,Mortality cohort,4,195,202911,0.09610124635924124
+C,Mortality cohort,5,157,161744,0.09706697002670887
+C,Mortality cohort,6,112,127212,0.08804200861553942
+C,Mortality cohort,7,66,91779,0.07191187526558362
+C,Mortality cohort,8,31,58551,0.05294529555430308
+C,Mortality cohort,9,17,30860,0.05508749189889825
+C,Mortality cohort,10,6,13599,0.04412089124200309
+C,Mortality cohort,11,5,5167,0.09676795045480936
+C,Mortality cohort,12,1,1539,0.0649772579597141
+C,Mortality cohort,13,1,486,0.205761316872428
+C,Mortality cohort,14,0,801,0

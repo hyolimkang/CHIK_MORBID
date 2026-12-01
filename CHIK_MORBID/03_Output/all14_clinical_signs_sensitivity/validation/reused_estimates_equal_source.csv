@@ -1,0 +1,8 @@
+check,n,max_abs_diff,pass
+A_TA overall risks/CIs = primary CSV,16,9.540979117872439e-18,TRUE
+A_TA overall RRs/CIs = primary CSV,16,1.7763568394002505e-15,TRUE
+A_TA age-specific risks/RRs = primary CSV,80,3.552713678800501e-15,TRUE
+A_TA within-count RD/CI = primary CSV,12,2.220446049250313e-16,TRUE
+A_TA support counts = primary,16,0,TRUE
+"B_TB = all-seven analysis C (overall, age, contrasts)",108,1.7763568394002505e-15,TRUE
+"A_TB = all-seven analysis B (overall, age, contrasts)",108,3.552713678800501e-15,TRUE

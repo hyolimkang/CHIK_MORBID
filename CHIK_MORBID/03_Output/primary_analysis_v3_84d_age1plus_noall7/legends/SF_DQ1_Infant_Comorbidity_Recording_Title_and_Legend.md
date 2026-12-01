@@ -1,0 +1,3 @@
+**Supplementary Figure. Recording of underlying conditions in infants**
+
+(A) Recorded prevalence (% of records with the field recorded yes or no) of the seven SINAN underlying conditions by detailed age band in the core-3 eligible cohort before the post hoc restrictions. (B) Distribution of the number of the seven conditions recorded as yes among records with all seven recorded, by age group; open markers denote no records. (C) Infant records by age band, with records whose raw age code is exactly one day (NU_IDADE_N = 2001). The patterns suggest inaccurate infant comorbidity recording, possibly including maternal-condition recording and age-coding anomalies; they do not establish that individual records are erroneous.

@@ -1,0 +1,138 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.5.2 
+2: package ‘ggplot2’ was built under R version 4.5.2 
+Warning in scale_y_log10(limits = c(0.1, 50), breaks = c(0.1, 1, 10, 50),  :
+  log-10 transformation introduced infinite values.
+Warning in scale_y_log10(limits = c(0.1, 50), breaks = c(0.1, 1, 10, 50),  :
+  log-10 transformation introduced infinite values.
+      condition        <1       1-4      5-14 ratio_infant_vs_1_4
+1      diabetes 2.4494020 0.3207255 0.4481980            7.637067
+2  hypertension 4.8413063 0.4147313 0.4427981           11.673358
+3 renal_disease 0.3794848 0.1769520 0.2829588            2.144564
+4   hepatopathy 0.6784729 0.3483743 0.3671984            1.947540
+5   hematologic 0.5059798 0.4147313 0.3823183            1.220018
+6  peptic_ulcer 0.5979761 0.3594338 0.4244381            1.663661
+7    autoimmune 0.5289788 0.2433090 0.3304821            2.174103
+  ratio_infant_vs_5_14
+1             5.465000
+2            10.933441
+3             1.341131
+4             1.847701
+5             1.323452
+6             1.408865
+7             1.600628
+    age_group n_yes_5 n_yes_6 n_yes_7 ratio_7_vs_6
+1     <1 year       2       0      11    11.000000
+2   1-4 years       2       1       7     7.000000
+3  5-14 years       1       6      78    13.000000
+4 15-39 years      33      38     379     9.973684
+5 40-59 years      54      38     297     7.815789
+6 60-74 years      36      20      86     4.300000
+7   75+ years      11       5      17     3.400000
+8    All ages     139     108     875     8.101852
+  n_municipalities_in_cohort n_municipalities_with_all7 n_all7_records
+1                       3776                        309            875
+  pct_all7_from_top1 pct_all7_from_top5 pct_all7_from_top10 pct_all7_from_top20
+1           8.685714           22.85714            32.57143            43.65714
+  n_municipalities_with_ge10_all7
+1                              14
+  pct_eligible_cases_in_top10_all7_municipalities
+1                                        24.41822
+  median_within_municipality_pct_all7_ge10
+1                                0.1162466
+  max_within_municipality_pct_all7_ge10
+1                              3.415155
+  expected_pct_top10_if_proportional_median
+1                                  31.42857
+  expected_pct_top10_if_proportional_lo95
+1                                28.57143
+  expected_pct_top10_if_proportional_hi95
+1                                34.28857
+              cohort pct_triple_with_all7 crude_risk_all7 crude_risk_not_all7
+1    Core-3 eligible            91.666667              NA                  NA
+2    Core-3 eligible            77.777778              NA                  NA
+3    Core-3 eligible            89.655172              NA                  NA
+4    Core-3 eligible            83.849558              NA                  NA
+5    Core-3 eligible            58.464567              NA                  NA
+6    Core-3 eligible            20.823245              NA                  NA
+7    Core-3 eligible             8.018868              NA                  NA
+8    Core-3 eligible            51.683402              NA                  NA
+9    Hospitalisation            90.000000       22.222222            0.000000
+10   Hospitalisation            75.000000        0.000000            0.000000
+11   Hospitalisation            89.552239        8.333333           42.857143
+12   Hospitalisation            81.570997        2.592593           13.114754
+13   Hospitalisation            56.198347        1.960784           13.207547
+14   Hospitalisation            19.384615        3.174603           19.083969
+15   Hospitalisation             5.421687       11.111111           27.388535
+16   Hospitalisation            48.897638        3.381643           19.260401
+17 Mortality, 84-day            90.909091        0.000000            0.000000
+18 Mortality, 84-day            77.777778        0.000000            0.000000
+19 Mortality, 84-day            90.909091        0.000000            0.000000
+20 Mortality, 84-day            84.782609        0.000000            0.000000
+21 Mortality, 84-day            58.628319        0.000000            1.604278
+22 Mortality, 84-day            20.365535        0.000000            2.295082
+23 Mortality, 84-day             7.936508        0.000000            9.770115
+24 Mortality, 84-day            51.856678        0.000000            3.653586
+   age_group n_triple n_triple_all7 events_all7 events_not_all7
+1         <1       12            11          NA              NA
+2        1-4        9             7          NA              NA
+3       5-14       87            78          NA              NA
+4      15-39      452           379          NA              NA
+5      40-59      508           297          NA              NA
+6      60-74      413            86          NA              NA
+7        75+      212            17          NA              NA
+8   All ages     1693           875          NA              NA
+9         <1       10             9           2               0
+10       1-4        8             6           0               0
+11      5-14       67            60           5               3
+12     15-39      331           270           7               8
+13     40-59      363           204           4              21
+14     60-74      325            63           2              50
+15       75+      166             9           1              43
+16  All ages     1270           621          21             125
+17        <1       11            10           0               0
+18       1-4        9             7           0               0
+19      5-14       77            70           0               0
+20     15-39      414           351           0               0
+21     40-59      452           265           0               3
+22     60-74      383            78           0               7
+23       75+      189            15           0              17
+24  All ages     1535           796           0              27
+                         restriction n_eligible hosp_known hosp_events
+1                 Neither (retained)    1065236     769108       24134
+2              Infant only (<1 year)       8685       6343        1208
+3            All-seven-positive only        864        612          19
+4 Both infant and all-seven-positive         11          9           2
+  mort_known_84d deaths_84d mort_unknown_evolucao evolucao_4 evolucao_9
+1         975439        992                 89796        131      44171
+2           7711         41                   974         11        383
+3            786          0                    78          0         40
+4             10          0                     1          0          0
+  pct_hosp_missing pct_mort_missing crude_hosp_risk_pct crude_death84_risk_pct
+1         27.79929         8.429775            3.137921              0.1016978
+2         26.96603        11.214738           19.044616              0.5317079
+3         29.16667         9.027778            3.104575              0.0000000
+4         18.18182         9.090909           22.222222              0.0000000
+  hosp_lo95 hosp_hi95 death_lo95 death_hi95
+1  3.099191  3.177118 0.09556594  0.1082227
+2 18.097168 20.029536 0.39220157  0.7204779
+3  1.996382  4.797811 0.00000000  0.4863582
+4  6.322511 54.741103 0.00000000 27.7532800
+  all7_yes n_eligible hosp_known hosp_events mort_known_84d deaths_84d
+1    FALSE        817        648         125            738         27
+2     TRUE        864        612          19            786          0
+  median_age                                   group pct_hosp_missing
+1         65      DM+HTN+CKD >=1 year, not all-seven         20.68543
+2         37 DM+HTN+CKD >=1 year, all-seven-positive         29.16667
+  pct_mort_missing crude_hosp_risk_pct crude_death84_risk_pct
+1         9.669523           19.290123               3.658537
+2         9.027778            3.104575               0.000000
+                  universe       n n_one_day_code        pct
+1             Cleaned file 2362820           7254  0.3070060
+2          Core-3 eligible 1074796           2645  0.2460932
+3 Core-3 eligible, <1 year    8696           2645 30.4162833
+4    v3 primary population 1065236              0  0.0000000
+[1] section  check    expected observed
+<0 rows> (or 0-length row.names)
+[92 13:17:22] 19 / 19 validation checks passed
+[92 13:17:22] done

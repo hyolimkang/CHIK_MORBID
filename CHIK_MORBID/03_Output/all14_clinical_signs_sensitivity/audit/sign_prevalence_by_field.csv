@@ -1,0 +1,29 @@
+universe,raw_field,label,nature,pct_yes_all_recorded,pct_yes_excluding_all14,pct_yes_infants_lt1_excluding_all14,n_infants_lt1_recorded_excluding_all14
+Cleaned file (event date 2015-2025),FEBRE,Fever,Symptom or sign (reported or measured),84.23394430939616,84.22314338251513,84.81180253451863,21148
+Cleaned file (event date 2015-2025),MIALGIA,Myalgia,Symptom (patient-reported),75.44116876724804,75.4243441317378,49.271798751655005,21148
+Cleaned file (event date 2015-2025),CEFALEIA,Headache,Symptom (patient-reported),72.01746574507666,71.9982956170266,42.37280121051636,21148
+Cleaned file (event date 2015-2025),EXANTEMA,Rash (exanthema),Sign (observed on examination),20.303902719596373,20.249304934562385,29.7427652733119,21148
+Cleaned file (event date 2015-2025),VOMITO,Vomiting,Symptom or sign (reported or observed),20.10998295227935,20.055252317706536,22.98562511821449,21148
+Cleaned file (event date 2015-2025),NAUSEA,Nausea,Symptom (patient-reported),33.29351901362832,33.24782008691108,21.505579723850953,21148
+Cleaned file (event date 2015-2025),DOR_COSTAS,Back pain,Symptom (patient-reported),34.64426691948673,34.59949335607228,17.046529222621523,21148
+Cleaned file (event date 2015-2025),CONJUNTVIT,Conjunctivitis,Sign (observed on examination),5.281629693633737,5.216740528452141,4.946094193304331,21148
+Cleaned file (event date 2015-2025),ARTRITE,Arthritis,Sign (observed on examination),22.314517220687332,22.26129685690812,11.87346321165122,21148
+Cleaned file (event date 2015-2025),ARTRALGIA,Severe arthralgia,Symptom (patient-reported),58.11696074460212,58.088267731369726,30.58918101002459,21148
+Cleaned file (event date 2015-2025),PETEQUIA_N,Petechiae,Sign (observed on examination),8.807193754320926,8.744719864106079,13.036693777189331,21148
+Cleaned file (event date 2015-2025),LEUCOPENIA,Leukopenia,Laboratory finding (blood count),2.410175316124488,2.343318990012959,3.3667486287119353,21148
+Cleaned file (event date 2015-2025),LACO,Positive tourniquet test,Bedside test (tourniquet test),1.7218353450542678,1.6545074545995246,1.503688292037072,21148
+Cleaned file (event date 2015-2025),DOR_RETRO,Retro-orbital pain,Symptom (patient-reported),21.52078945416694,21.46702532752542,9.830716852657462,21148
+Core-3 eligible cohort,FEBRE,Fever,Symptom or sign (reported or measured),86.1901235211147,86.17921910558053,87.95444086516336,8692
+Core-3 eligible cohort,MIALGIA,Myalgia,Symptom (patient-reported),76.33429971827212,76.31561304644173,57.82328578002761,8692
+Core-3 eligible cohort,CEFALEIA,Headache,Symptom (patient-reported),70.90471121961748,70.88173729081855,47.95213989875748,8692
+Core-3 eligible cohort,EXANTEMA,Rash (exanthema),Sign (observed on examination),22.765343376789644,22.70435812534685,32.68522779567418,8692
+Core-3 eligible cohort,VOMITO,Vomiting,Symptom or sign (reported or observed),18.59050461669005,18.526222871125977,21.629084215370455,8692
+Core-3 eligible cohort,NAUSEA,Nausea,Symptom (patient-reported),32.442528628688606,32.389184578769175,22.46893695352048,8692
+Core-3 eligible cohort,DOR_COSTAS,Back pain,Symptom (patient-reported),34.922720218534494,34.87133455251092,20.697192820984814,8692
+Core-3 eligible cohort,CONJUNTVIT,Conjunctivitis,Sign (observed on examination),5.454616503969125,5.379962530774303,4.947077772664519,8692
+Core-3 eligible cohort,ARTRITE,Arthritis,Sign (observed on examination),25.17826638729582,25.119186403810982,16.198803497468937,8692
+Core-3 eligible cohort,ARTRALGIA,Severe arthralgia,Symptom (patient-reported),69.14930833386056,69.12494832152022,45.50161067648412,8692
+Core-3 eligible cohort,PETEQUIA_N,Petechiae,Sign (observed on examination),9.002824722086796,8.930972449317844,12.747353888633226,8692
+Core-3 eligible cohort,LEUCOPENIA,Leukopenia,Laboratory finding (blood count),2.1543623161976786,2.0771024295403504,3.3479061205706393,8692
+Core-3 eligible cohort,LACO,Positive tourniquet test,Bedside test (tourniquet test),1.7202334210398997,1.642630741898118,1.4496088357109986,8692
+Core-3 eligible cohort,DOR_RETRO,Retro-orbital pain,Symptom (patient-reported),19.884331538264004,19.82107141127876,10.975609756097562,8692

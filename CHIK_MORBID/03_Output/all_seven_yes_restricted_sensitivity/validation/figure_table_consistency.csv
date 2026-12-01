@@ -1,0 +1,5 @@
+check,n,expected_n,max_abs_diff,pass
+DQ Fig 2 RR/CI = DQ Table 2,32,32,0,TRUE
+DQ Fig 3 risk = DQ Table 2,32,32,1.7763568394002505e-15,TRUE
+DQ Fig 4 RD/CI = DQ Table 3,24,24,0,TRUE
+DQ Fig 5 age risks = DQ Table 4,160,160,0,TRUE

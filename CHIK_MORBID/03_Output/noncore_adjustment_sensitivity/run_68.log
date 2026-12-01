@@ -1,0 +1,12 @@
+[68 11:35:22] Figure S1 saved
+[68 11:35:24] Figure S2 axes: hosp 0.95-5.63, death 0.95-27.80
+[68 11:35:27] Figures S3-S5 saved
+[68 11:35:30] Tables S1-S5 saved
+# A tibble: 4 × 5
+  check                           n_compared max_abs_difference expected_n pass 
+  <chr>                                <int>              <dbl>      <dbl> <lgl>
+1 Figure S2 RR and CI = Table S2…         32                  0         32 TRUE 
+2 Figure S3 % change = Table S2 …         14                  0         14 TRUE 
+3 Figure S4 RD and CI = Table S3…         24                  0         24 TRUE 
+4 Figure S5 RR = Table S5 restri…         42                  0         42 TRUE 
+[68 11:35:31] done

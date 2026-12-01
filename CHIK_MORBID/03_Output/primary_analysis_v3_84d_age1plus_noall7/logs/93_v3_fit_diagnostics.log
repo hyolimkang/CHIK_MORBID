@@ -1,0 +1,152 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.5.2 
+2: package ‘ggplot2’ was built under R version 4.5.2 
+[93 14:58:30] fitting hospitalisation_H2_v3 (n = 769108)
+[93 14:58:35] fitting mortality_H0_84d_v3 (n = 975439)
+[93 14:58:41] fitting hospitalisation_H2_log_v3 (n = 769108)
+[93 14:58:46] fitting mortality_H0_84d_age_v3 (n = 975439)
+[93 14:58:52] diagnostics
+[93 14:58:52] calibration
+[93 14:58:53] smooths and age curves
+[93 14:58:53] coefficient draws
+                   model_id converged n_warnings       aic total_edf
+1     hospitalisation_H2_v3      TRUE          2 198207.26  69.93948
+2       mortality_H0_84d_v3      TRUE          1  13004.82  42.75745
+3 hospitalisation_H2_log_v3      TRUE          2 198162.32  71.03987
+4   mortality_H0_84d_age_v3      TRUE          1  13012.64  40.67756
+          smooth_edf          k_index        k_check_p vcov_positive_definite
+1 25.73; 7.89; 19.32 NA; 0.899; 0.899 NA; 0.430; 0.530                   TRUE
+2        18.20; 7.56        NA; 0.925        NA; 0.005                   TRUE
+3 25.73; 8.24; 20.07 NA; 0.898; 0.898 NA; 0.420; 0.490                   TRUE
+4        18.23; 5.44        NA; 0.925        NA; 0.005                   TRUE
+  delta_aic_vs_primary
+1             0.000000
+2             0.000000
+3           -44.941102
+4             7.817426
+                    model_id             binning     chi2 df min_o_e max_o_e
+1  hospitalisation_H2_log_v3      Fine age bands 1.03e+00 11   0.988    1.01
+2  hospitalisation_H2_log_v3             Profile 8.29e-20  8   1.000    1.00
+3  hospitalisation_H2_log_v3 Profile x age group 1.45e+01 38   0.757    1.40
+4  hospitalisation_H2_log_v3      Six age groups 9.43e-01  6   0.989    1.01
+5  hospitalisation_H2_log_v3                Year 1.70e-20  9   1.000    1.00
+6      hospitalisation_H2_v3      Fine age bands 3.66e+01 11   0.885    1.22
+7      hospitalisation_H2_v3             Profile 9.50e-23  8   1.000    1.00
+8      hospitalisation_H2_v3 Profile x age group 1.82e+01 39   0.347    1.36
+9      hospitalisation_H2_v3      Six age groups 1.48e+00  6   0.991    1.01
+10     hospitalisation_H2_v3                Year 7.42e-21  9   1.000    1.00
+11   mortality_H0_84d_age_v3      Fine age bands 2.00e+01 11   0.519    3.47
+12   mortality_H0_84d_age_v3             Profile 4.46e-19  8   1.000    1.00
+13   mortality_H0_84d_age_v3 Profile x age group 2.45e+01 20   0.584    1.71
+14   mortality_H0_84d_age_v3      Six age groups 6.68e+00  6   0.717    1.57
+15   mortality_H0_84d_age_v3                Year 5.20e-19  9   1.000    1.00
+16       mortality_H0_84d_v3      Fine age bands 1.48e+00 11   0.784    1.32
+17       mortality_H0_84d_v3             Profile 3.48e-21  8   1.000    1.00
+18       mortality_H0_84d_v3 Profile x age group 1.85e+01 20   0.572    1.72
+19       mortality_H0_84d_v3      Six age groups 7.66e-01  6   0.917    1.02
+20       mortality_H0_84d_v3                Year 1.16e-20  9   1.000    1.00
+   n_bins_ci_excludes_1  p_value
+1                     0 0.999942
+2                     0 1.000000
+3                     0 0.999796
+4                     0 0.987680
+5                     0 1.000000
+6                     3 0.000137
+7                     0 1.000000
+8                     0 0.998131
+9                     0 0.960811
+10                    0 1.000000
+11                    2 0.045339
+12                    0 1.000000
+13                    0 0.222214
+14                    0 0.351539
+15                    0 1.000000
+16                    0 0.999649
+17                    0 1.000000
+18                    0 0.555179
+19                    0 0.992962
+20                    0 1.000000
+                    model_id       term conditional_or ratio_to_primary
+1      hospitalisation_H2_v3         DM           2.04            1.000
+2      hospitalisation_H2_v3        HTN           1.76            1.000
+3      hospitalisation_H2_v3        CKD           3.62            1.000
+4      hospitalisation_H2_v3     DM+HTN           2.50            1.000
+5      hospitalisation_H2_v3     DM+CKD           4.70            1.000
+6      hospitalisation_H2_v3    HTN+CKD           5.35            1.000
+7      hospitalisation_H2_v3 DM+HTN+CKD           7.49            1.000
+8        mortality_H0_84d_v3         DM           4.10            1.000
+9        mortality_H0_84d_v3        HTN           2.71            1.000
+10       mortality_H0_84d_v3        CKD           9.12            1.000
+11       mortality_H0_84d_v3     DM+HTN           5.39            1.000
+12       mortality_H0_84d_v3     DM+CKD          10.99            1.000
+13       mortality_H0_84d_v3    HTN+CKD          14.44            1.000
+14       mortality_H0_84d_v3 DM+HTN+CKD          23.95            1.000
+15 hospitalisation_H2_log_v3         DM           1.85            0.906
+16 hospitalisation_H2_log_v3        HTN           1.65            0.938
+17 hospitalisation_H2_log_v3        CKD           3.49            0.964
+18 hospitalisation_H2_log_v3     DM+HTN           2.31            0.924
+19 hospitalisation_H2_log_v3     DM+CKD           4.25            0.902
+20 hospitalisation_H2_log_v3    HTN+CKD           4.83            0.902
+21 hospitalisation_H2_log_v3 DM+HTN+CKD           6.76            0.903
+22   mortality_H0_84d_age_v3         DM           4.11            1.001
+23   mortality_H0_84d_age_v3        HTN           2.71            1.001
+24   mortality_H0_84d_age_v3        CKD           9.06            0.993
+25   mortality_H0_84d_age_v3     DM+HTN           5.41            1.002
+26   mortality_H0_84d_age_v3     DM+CKD          11.00            1.001
+27   mortality_H0_84d_age_v3    HTN+CKD          14.34            0.993
+28   mortality_H0_84d_age_v3 DM+HTN+CKD          23.91            0.998
+                model_id  cohort core_profile target_weight_ages_no_cases_pm2y
+1  hospitalisation_H2_v3    hosp          CKD                         8.71e-05
+2  hospitalisation_H2_v3    hosp           DM                         8.71e-05
+3  hospitalisation_H2_v3    hosp       DM+CKD                         5.60e-02
+4  hospitalisation_H2_v3    hosp       DM+HTN                         3.36e-03
+5  hospitalisation_H2_v3    hosp   DM+HTN+CKD                         7.17e-03
+6  hospitalisation_H2_v3    hosp          HTN                         0.00e+00
+7  hospitalisation_H2_v3    hosp      HTN+CKD                         7.11e-03
+8  hospitalisation_H2_v3    hosp         None                         0.00e+00
+9    mortality_H0_84d_v3 death84          CKD                         9.02e-05
+10   mortality_H0_84d_v3 death84           DM                         2.77e-05
+11   mortality_H0_84d_v3 death84       DM+CKD                         2.99e-02
+12   mortality_H0_84d_v3 death84       DM+HTN                         0.00e+00
+13   mortality_H0_84d_v3 death84   DM+HTN+CKD                         6.98e-03
+14   mortality_H0_84d_v3 death84          HTN                         0.00e+00
+15   mortality_H0_84d_v3 death84      HTN+CKD                         6.92e-03
+16   mortality_H0_84d_v3 death84         None                         0.00e+00
+   target_weight_ages_lt10_cases_pm2y youngest_age_with_case
+1                             0.00969                      1
+2                             0.00725                      1
+3                             0.37000                     11
+4                             0.03581                      2
+5                             0.23153                      3
+6                             0.00368                      1
+7                             0.21471                      5
+8                             0.00000                      1
+9                             0.00951                      1
+10                            0.00698                      1
+11                            0.36967                      9
+12                            0.00692                      1
+13                            0.23263                      3
+14                            0.00364                      1
+15                            0.14440                      5
+16                            0.00000                      1
+   youngest_age_with_event
+1                        1
+2                        2
+3                       11
+4                        6
+5                        8
+6                        1
+7                       11
+8                        1
+9                        8
+10                      19
+11                      78
+12                      24
+13                      50
+14                      20
+15                      37
+16                       1
+[1] section  check    expected observed
+<0 rows> (or 0-length row.names)
+[93 14:59:26] 27 / 27 validation checks passed
+[93 14:59:26] done in 1.0 min

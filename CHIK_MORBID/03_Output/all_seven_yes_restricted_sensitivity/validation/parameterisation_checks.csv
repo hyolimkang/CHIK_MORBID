@@ -1,0 +1,19 @@
+outcome,check,pass
+hosp,Formula identical to primary,TRUE
+hosp,Coefficient names/order identical,TRUE
+hosp,"core_profile levels identical (8, ref None)",TRUE
+hosp,sex levels identical,TRUE
+hosp,year levels identical,TRUE
+hosp,state levels identical,TRUE
+hosp,"Smooth classes, labels, basis dims identical",TRUE
+hosp,"binomial-logit bam, fREML, discrete",TRUE
+hosp,No non-core covariates in model,TRUE
+death,Formula identical to primary,TRUE
+death,Coefficient names/order identical,TRUE
+death,"core_profile levels identical (8, ref None)",TRUE
+death,sex levels identical,TRUE
+death,year levels identical,TRUE
+death,state levels identical,TRUE
+death,"Smooth classes, labels, basis dims identical",TRUE
+death,"binomial-logit bam, fREML, discrete",TRUE
+death,No non-core covariates in model,TRUE

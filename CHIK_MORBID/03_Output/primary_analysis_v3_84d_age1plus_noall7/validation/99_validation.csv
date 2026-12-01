@@ -1,0 +1,58 @@
+script,section,check,expected,observed,pass
+99,A flags,Record-level all-seven flag = independent rule on cleaned values (every record),TRUE,TRUE,TRUE
+99,A flags,"All-seven: cleaned / confirmed / eligible (historical 1,540 / 877 / 875)",1540 877 875,1540 877 875,TRUE
+99,A flags,"All-fourteen: cleaned / eligible (historical 1,320 / 848)",1320 848,1320 848,TRUE
+99,A flags,Record-level flag file unchanged since script 90 (md5),5b5c6b49d028b7581d7e1fe7ad5101ae,5b5c6b49d028b7581d7e1fe7ad5101ae,TRUE
+99,B cohorts,Eligible / infant only / all-seven only / both / v3 population,1074796 8685 864 11 1065236,1074796 8685 864 11 1065236,TRUE
+99,B cohorts,Hospitalisation N / events,769108 24134,769108 24134,TRUE
+99,B cohorts,84-day mortality N / deaths; late (non-event) / invalid timing,975439 992 16 1,975439 992 16 1,TRUE
+99,B profiles,hosp : profile cases and events = profile_event_support.csv,662147 18952;12717 591;66878 2745;1368 122;24265 1441;260 27;825 131;648 125,662147 18952;12717 591;66878 2745;1368 122;24265 1441;260 27;825 131;648 125,TRUE
+99,B profiles,death84 : profile cases and events = profile_event_support.csv,849089 470;15220 52;79248 227;1628 12;28286 178;310 4;920 22;738 27,849089 470;15220 52;79248 227;1628 12;28286 178;310 4;920 22;738 27,TRUE
+99,B age groups,Hospitalisation : age x profile cases and events = cohorts/1_5a (48 cells),TRUE,TRUE,TRUE
+99,B age groups,"Mortality, 84-day : age x profile cases and events = cohorts/1_5a (48 cells)",TRUE,TRUE,TRUE
+99,B Table 1,Table 1 outcome missingness counts (eligible denominator),296128 89796,296128 89796,TRUE
+99,B Table 1,Table 1 event counts,24134 992,24134 992,TRUE
+99,B Table 1,"Table 1 profile, sex, DM/HTN/CKD and age-group counts = independent cohorts",TRUE,TRUE,TRUE
+99,B Table 1,Table 1 median (IQR) age text = independent cohorts,40 (25–55) 39 (25–54),40 (25–55) 39 (25–54),TRUE
+99,C models,hospitalisation_H2_v3 : fitted to the independently derived cohort (outcome row by row),TRUE,TRUE,TRUE
+99,C models,hospitalisation_H2_v3 : exact age row by row; formula as approved,TRUE,TRUE,TRUE
+99,C draws,"hospitalisation_H2_v3 : 4,000 draws regenerated from seed 9301 are identical",TRUE,TRUE,TRUE
+99,C models,mortality_H0_84d_v3 : fitted to the independently derived cohort (outcome row by row),TRUE,TRUE,TRUE
+99,C models,mortality_H0_84d_v3 : exact age row by row; formula as approved,TRUE,TRUE,TRUE
+99,C draws,"mortality_H0_84d_v3 : 4,000 draws regenerated from seed 9302 are identical",TRUE,TRUE,TRUE
+99,C models,Every 4.4 sensitivity model object present,TRUE,TRUE,TRUE
+99,C models,Sensitivity registry fit n = model objects (all 4.4 refits),TRUE,TRUE,TRUE
+99,D g-computation,hospitalisation_H2_v3 : overall point = individual-level predict() average (rel. < 1e-9),TRUE,TRUE,TRUE
+99,D g-computation,"hospitalisation_H2_v3 : draw 17, age 15-39, DM+HTN+CKD recomputed from its coefficient vector",TRUE,TRUE,TRUE
+99,D identities,hospitalisation_H2_v3 : overall = weighted age-specific (point and every draw),TRUE,TRUE,TRUE
+99,D CIs,"hospitalisation_H2_v3 : overall risk, RR and RD limits = quantiles of the saved draws",TRUE,TRUE,TRUE
+99,D CIs,hospitalisation_H2_v3 : all 48 age-specific risk / RR / RD limits = draw quantiles,TRUE,TRUE,TRUE
+99,D CIs,"hospitalisation_H2_v3 : within-count RD/RR, pointwise and simultaneous = paired-draw quantiles; RR non-degenerate",TRUE,TRUE,TRUE
+99,D identities,"hospitalisation_H2_v3 : all probabilities in (0, 1)",TRUE,TRUE,TRUE
+99,D g-computation,mortality_H0_84d_v3 : overall point = individual-level predict() average (rel. < 1e-9),TRUE,TRUE,TRUE
+99,D g-computation,"mortality_H0_84d_v3 : draw 17, age 15-39, DM+HTN+CKD recomputed from its coefficient vector",TRUE,TRUE,TRUE
+99,D identities,mortality_H0_84d_v3 : overall = weighted age-specific (point and every draw),TRUE,TRUE,TRUE
+99,D CIs,"mortality_H0_84d_v3 : overall risk, RR and RD limits = quantiles of the saved draws",TRUE,TRUE,TRUE
+99,D CIs,mortality_H0_84d_v3 : all 48 age-specific risk / RR / RD limits = draw quantiles,TRUE,TRUE,TRUE
+99,D CIs,"mortality_H0_84d_v3 : within-count RD/RR, pointwise and simultaneous = paired-draw quantiles; RR non-degenerate",TRUE,TRUE,TRUE
+99,D identities,"mortality_H0_84d_v3 : all probabilities in (0, 1)",TRUE,TRUE,TRUE
+99,E Figure 1,"Figure 1 plotted values = estimates (16 rows; risk, RR, RD and CIs)",TRUE,TRUE,TRUE
+99,E Figure 1,Figure 1 displayed risk / RR / RD text = independently rounded estimates,TRUE,TRUE,TRUE
+99,E Figure 2,Figure 2 plotted cells = displayed cells of the estimate file; values equal,TRUE,TRUE,TRUE
+99,E Figure 3,Figure 3 plotted RDs = contrasts; displayed text = rounded values; RD = difference of Figure 1 risks,TRUE,TRUE,TRUE
+99,E Supplementary,ST1 risk / RR / counts = estimates and independent cohorts,TRUE,TRUE,TRUE
+99,E Supplementary,ST2 and ST3 = estimate files,TRUE,TRUE,TRUE
+99,F 2x2,hosp : Scenario A (own target) = v2 published RRs and CIs,TRUE,TRUE,TRUE
+99,F 2x2,hosp : Scenario D = v3 primary estimates,TRUE,TRUE,TRUE
+99,F 2x2,death84 : Scenario A (own target) = v2 published RRs and CIs,TRUE,TRUE,TRUE
+99,F 2x2,death84 : Scenario D = v3 primary estimates,TRUE,TRUE,TRUE
+99,F 2x2,Decomposition: target x infant refit x all-seven refit = total,TRUE,TRUE,TRUE
+99,F all-14,All-14 records removed within v3 (hosp N/events; death N/deaths),247 8 719 0,247 8 719 0,TRUE
+99,F non-core,Non-core Models A and B fitted to identical complete-case samples,TRUE,TRUE,TRUE
+99,F MC,"Monte Carlo: no inference change between 4,000 and 20,000 draws",0,0,TRUE
+99,G preservation,Earlier validated outputs and shared v2 functions unchanged in git (status clean),0,0,TRUE
+99,G preservation,Historical noncore_adjustment_sensitivity outputs blob-identical to noncore-adjustment-sensitivity (82bb6db),113,113,TRUE
+99,G preservation,Historical all_seven_yes_restricted_sensitivity outputs blob-identical to noncore-adjustment-sensitivity (82bb6db),97,97,TRUE
+99,G preservation,Historical all14_clinical_signs_sensitivity outputs blob-identical to noncore-adjustment-sensitivity (82bb6db),99,99,TRUE
+99,G preservation,Table 1 files unchanged since script 97 (md5 recorded by 98),TRUE,TRUE,TRUE
+99,H tests,Regression tests (v3 percentage/flag helpers; v2 within-count RR CI and shadowing detector): all pass,TRUE,TRUE,TRUE

@@ -1,0 +1,18 @@
+quantity,value
+Core-3 eligible (v2),1074796
+Infant only,8685
+All-seven-positive only,864
+Both,11
+v3 primary population,1065236
+Hospitalisation v3 N,769108
+Hospitalisation v3 events,24134
+Mortality 84-day v3 N,975439
+Mortality 84-day v3 events,992
+Mortality unrestricted v3 N,975440
+Mortality unrestricted v3 events,1009
+v3 late deaths reclassified,16
+v3 invalid timing excluded,1
+All-fourteen-positive in v3 hospitalisation cohort,247
+All-fourteen-positive in v3 84-day mortality cohort,719
+Hospitalisation events among v3 all-fourteen-positive,8
+Deaths among v3 all-fourteen-positive,0

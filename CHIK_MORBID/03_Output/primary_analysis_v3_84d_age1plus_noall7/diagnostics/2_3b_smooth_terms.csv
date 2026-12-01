@@ -1,0 +1,11 @@
+model_id,term,edf,ref_df,p_value
+hospitalisation_H2_v3,s(uf_residence),25.728045368584542,26,0
+hospitalisation_H2_v3,s(age_years),7.893812043755525,9,0
+hospitalisation_H2_v3,"s(age_years,core_profile)",19.317625137753407,72,0
+mortality_H0_84d_v3,s(uf_residence),18.201562243454415,26,0
+mortality_H0_84d_v3,s(log_age),7.555885623887646,9,0
+hospitalisation_H2_log_v3,s(uf_residence),25.726400846256983,27,0
+hospitalisation_H2_log_v3,s(log_age),8.238626105320341,9,0
+hospitalisation_H2_log_v3,"s(log_age,core_profile)",20.07484748750166,72,0
+mortality_H0_84d_age_v3,s(uf_residence),18.232813330218463,27,0
+mortality_H0_84d_age_v3,s(age_years),5.444748156023177,9,0

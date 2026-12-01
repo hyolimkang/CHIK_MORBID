@@ -1,0 +1,72 @@
+outcome,core_profile,stratum,stratifier,all_seven_yes_FALSE,all_seven_yes_TRUE,pct_all_seven_yes
+hosp,DM+HTN+CKD,2017,Calendar year,57,102,64.15094339622641
+hosp,DM+HTN+CKD,2018,Calendar year,33,53,61.627906976744185
+hosp,DM+HTN+CKD,2019,Calendar year,60,59,49.57983193277311
+hosp,DM+HTN+CKD,2020,Calendar year,35,20,36.36363636363637
+hosp,DM+HTN+CKD,2021,Calendar year,33,44,57.142857142857146
+hosp,DM+HTN+CKD,2022,Calendar year,53,95,64.1891891891892
+hosp,DM+HTN+CKD,2023,Calendar year,86,73,45.911949685534594
+hosp,DM+HTN+CKD,2024,Calendar year,191,121,38.782051282051285
+hosp,DM+HTN+CKD,2025,Calendar year,101,54,34.83870967741935
+hosp,DM+HTN+CKD,11,State of residence,2,2,50
+hosp,DM+HTN+CKD,12,State of residence,0,1,100
+hosp,DM+HTN+CKD,13,State of residence,1,0,0
+hosp,DM+HTN+CKD,14,State of residence,2,4,66.66666666666667
+hosp,DM+HTN+CKD,15,State of residence,14,15,51.724137931034484
+hosp,DM+HTN+CKD,16,State of residence,0,2,100
+hosp,DM+HTN+CKD,17,State of residence,4,5,55.55555555555556
+hosp,DM+HTN+CKD,21,State of residence,4,3,42.857142857142854
+hosp,DM+HTN+CKD,22,State of residence,7,12,63.1578947368421
+hosp,DM+HTN+CKD,23,State of residence,60,124,67.3913043478261
+hosp,DM+HTN+CKD,24,State of residence,24,7,22.580645161290324
+hosp,DM+HTN+CKD,25,State of residence,13,14,51.851851851851855
+hosp,DM+HTN+CKD,26,State of residence,11,19,63.333333333333336
+hosp,DM+HTN+CKD,27,State of residence,5,3,37.5
+hosp,DM+HTN+CKD,28,State of residence,7,11,61.111111111111114
+hosp,DM+HTN+CKD,29,State of residence,32,55,63.2183908045977
+hosp,DM+HTN+CKD,31,State of residence,225,166,42.45524296675192
+hosp,DM+HTN+CKD,32,State of residence,30,0,0
+hosp,DM+HTN+CKD,33,State of residence,51,74,59.2
+hosp,DM+HTN+CKD,35,State of residence,35,26,42.622950819672134
+hosp,DM+HTN+CKD,41,State of residence,17,4,19.047619047619047
+hosp,DM+HTN+CKD,42,State of residence,0,1,100
+hosp,DM+HTN+CKD,43,State of residence,1,1,50
+hosp,DM+HTN+CKD,50,State of residence,6,4,40
+hosp,DM+HTN+CKD,51,State of residence,78,54,40.90909090909091
+hosp,DM+HTN+CKD,52,State of residence,20,12,37.5
+hosp,DM+HTN+CKD,53,State of residence,0,2,100
+death,DM+HTN+CKD,2017,Calendar year,82,155,65.40084388185655
+death,DM+HTN+CKD,2018,Calendar year,34,58,63.04347826086956
+death,DM+HTN+CKD,2019,Calendar year,64,74,53.6231884057971
+death,DM+HTN+CKD,2020,Calendar year,35,28,44.44444444444444
+death,DM+HTN+CKD,2021,Calendar year,24,52,68.42105263157895
+death,DM+HTN+CKD,2022,Calendar year,78,140,64.22018348623853
+death,DM+HTN+CKD,2023,Calendar year,98,92,48.421052631578945
+death,DM+HTN+CKD,2024,Calendar year,216,138,38.983050847457626
+death,DM+HTN+CKD,2025,Calendar year,108,59,35.32934131736527
+death,DM+HTN+CKD,11,State of residence,2,2,50
+death,DM+HTN+CKD,12,State of residence,0,1,100
+death,DM+HTN+CKD,14,State of residence,2,5,71.42857142857143
+death,DM+HTN+CKD,15,State of residence,15,15,50
+death,DM+HTN+CKD,16,State of residence,0,2,100
+death,DM+HTN+CKD,17,State of residence,5,10,66.66666666666667
+death,DM+HTN+CKD,21,State of residence,3,4,57.142857142857146
+death,DM+HTN+CKD,22,State of residence,9,11,55
+death,DM+HTN+CKD,23,State of residence,99,184,65.01766784452296
+death,DM+HTN+CKD,24,State of residence,23,9,28.125
+death,DM+HTN+CKD,25,State of residence,14,21,60
+death,DM+HTN+CKD,26,State of residence,18,42,70
+death,DM+HTN+CKD,27,State of residence,6,7,53.84615384615385
+death,DM+HTN+CKD,28,State of residence,7,15,68.18181818181819
+death,DM+HTN+CKD,29,State of residence,38,59,60.824742268041234
+death,DM+HTN+CKD,31,State of residence,260,205,44.086021505376344
+death,DM+HTN+CKD,32,State of residence,29,1,3.3333333333333335
+death,DM+HTN+CKD,33,State of residence,55,92,62.585034013605444
+death,DM+HTN+CKD,35,State of residence,27,27,50
+death,DM+HTN+CKD,41,State of residence,16,4,20
+death,DM+HTN+CKD,42,State of residence,0,1,100
+death,DM+HTN+CKD,43,State of residence,1,1,50
+death,DM+HTN+CKD,50,State of residence,8,4,33.333333333333336
+death,DM+HTN+CKD,51,State of residence,82,59,41.843971631205676
+death,DM+HTN+CKD,52,State of residence,19,13,40.625
+death,DM+HTN+CKD,53,State of residence,1,2,66.66666666666667

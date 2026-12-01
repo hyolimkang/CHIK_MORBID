@@ -1,0 +1,28 @@
+script,section,check,expected,observed,pass
+93,0 cohorts,v3 hospitalisation cohort N / events,769108 24134,769108 24134,TRUE
+93,0 cohorts,v3 84-day mortality cohort N / deaths,975439 992,975439 992,TRUE
+93,0 cohorts,No infant / all-seven record; six age groups complete,0 0 0,0 0 0,TRUE
+93,0 cohorts,log_age = log1p(age_years) in both cohorts,TRUE,TRUE,TRUE
+93,2 fits,"hospitalisation_H2_v3 : fitted to the v3 cohort (N, outcome, age, profile row by row)",TRUE,TRUE,TRUE
+93,2 fits,hospitalisation_H2_v3 : formula as specified,TRUE,TRUE,TRUE
+93,2 fits,"mortality_H0_84d_v3 : fitted to the v3 cohort (N, outcome, age, profile row by row)",TRUE,TRUE,TRUE
+93,2 fits,mortality_H0_84d_v3 : formula as specified,TRUE,TRUE,TRUE
+93,2 fits,"hospitalisation_H2_log_v3 : fitted to the v3 cohort (N, outcome, age, profile row by row)",TRUE,TRUE,TRUE
+93,2 fits,hospitalisation_H2_log_v3 : formula as specified,TRUE,TRUE,TRUE
+93,2 fits,"mortality_H0_84d_age_v3 : fitted to the v3 cohort (N, outcome, age, profile row by row)",TRUE,TRUE,TRUE
+93,2 fits,mortality_H0_84d_age_v3 : formula as specified,TRUE,TRUE,TRUE
+93,2 fits,Primary formulas identical to the validated v2 specifications,TRUE,TRUE,TRUE
+93,2.3 adequacy,"hospitalisation_H2_v3 : converged, no unexpected fitting warnings, all coefficients estimated",TRUE 0 FALSE,TRUE 0 FALSE,TRUE
+93,2.3 adequacy,hospitalisation_H2_v3 : unconditional covariance positive definite,TRUE,TRUE,TRUE
+93,2.3 adequacy,"mortality_H0_84d_v3 : converged, no unexpected fitting warnings, all coefficients estimated",TRUE 0 FALSE,TRUE 0 FALSE,TRUE
+93,2.3 adequacy,mortality_H0_84d_v3 : unconditional covariance positive definite,TRUE,TRUE,TRUE
+93,2.3 calibration,hospitalisation_H2_v3 : total observed = total expected (rel. < 1e-6),TRUE,TRUE,TRUE
+93,2.3 calibration,mortality_H0_84d_v3 : total observed = total expected (rel. < 1e-6),TRUE,TRUE,TRUE
+93,2.3 calibration,hospitalisation_H2_log_v3 : total observed = total expected (rel. < 1e-6),TRUE,TRUE,TRUE
+93,2.3 calibration,mortality_H0_84d_age_v3 : total observed = total expected (rel. < 1e-6),TRUE,TRUE,TRUE
+93,2.4 draws,"hospitalisation_H2_v3 : 4,000 draws, finite, names = coefficients",TRUE,TRUE,TRUE
+93,2.4 draws,hospitalisation_H2_v3 : draw mean close to coefficients (max |z| of mean < 0.1),TRUE,TRUE,TRUE
+93,2.4 draws,hospitalisation_H2_v3 : reproducible from the recorded seed (identical regeneration),TRUE,TRUE,TRUE
+93,2.4 draws,"mortality_H0_84d_v3 : 4,000 draws, finite, names = coefficients",TRUE,TRUE,TRUE
+93,2.4 draws,mortality_H0_84d_v3 : draw mean close to coefficients (max |z| of mean < 0.1),TRUE,TRUE,TRUE
+93,2.4 draws,mortality_H0_84d_v3 : reproducible from the recorded seed (identical regeneration),TRUE,TRUE,TRUE

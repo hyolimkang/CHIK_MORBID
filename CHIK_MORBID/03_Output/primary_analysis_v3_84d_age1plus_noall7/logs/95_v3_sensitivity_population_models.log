@@ -1,0 +1,138 @@
+Warning message:
+package ‘dplyr’ was built under R version 4.5.2 
+[95 15:06:20] fitting hosp_B
+[95 15:06:26] fitting death84_B
+[95 15:06:33] standardising hosp_A_TA
+[95 15:07:19] standardising hosp_A_TD
+[95 15:08:01] standardising hosp_B_TB
+[95 15:08:48] standardising hosp_B_TD
+[95 15:09:29] standardising hosp_C_TC
+[95 15:10:11] standardising hosp_C_TD
+[95 15:10:54] standardising hosp_D_TD
+[95 15:11:35] standardising death84_A_TA
+[95 15:12:01] standardising death84_A_TD
+[95 15:12:25] standardising death84_B_TB
+[95 15:12:52] standardising death84_B_TD
+[95 15:13:16] standardising death84_C_TC
+[95 15:13:40] standardising death84_C_TD
+[95 15:14:03] standardising death84_D_TD
+[95 15:14:32] fitting M_unr_log (n = 975440)
+[95 15:14:38] standardising M_unr_log (B = 4000)
+[95 15:15:02] fitting M_unr_log_identical (n = 975439)
+[95 15:15:08] standardising M_unr_log_identical (B = 4000)
+[95 15:15:32] standardising M_84d_age (B = 4000)
+[95 15:15:56] fitting M_84d_log_k20 (n = 975439)
+[95 15:16:02] standardising M_84d_log_k20 (B = 1000)
+[95 15:16:10] fitting M_84d_log_fs_global (n = 975439)
+[95 15:16:17] standardising M_84d_log_fs_global (B = 1000)
+[95 15:16:29] fitting M_84d_log_fs_original (n = 975439)
+[95 15:16:37] standardising M_84d_log_fs_original (B = 1000)
+[95 15:16:49] standardising H_H2_log (B = 4000)
+[95 15:17:32] fitting H_H0 (n = 769108)
+[95 15:17:37] standardising H_H0 (B = 1000)
+[95 15:17:43] fitting H_H2_k5 (n = 769108)
+[95 15:17:49] standardising H_H2_k5 (B = 1000)
+[95 15:17:59] fitting H_H2_k15 (n = 769108)
+[95 15:18:04] standardising H_H2_k15 (B = 1000)
+[95 15:18:19] fitting H_H2_sp_x0.25 (n = 769108)
+[95 15:18:24] standardising H_H2_sp_x0.25 (B = 1000)
+[95 15:18:36] fitting H_H2_sp_x4 (n = 769108)
+[95 15:18:41] standardising H_H2_sp_x4 (B = 1000)
+[95 15:18:53] fitting H_H2_age15plus (n = 689686)
+[95 15:18:58] standardising H_H2_age15plus (B = 1000)
+[95 15:19:09] fitting H_H2_C1 (n = 503092)
+[95 15:19:12] standardising H_H2_C1 (B = 1000)
+   outcome_id core_profile  A_TA  A_TD  B_TB  B_TD  C_TC  C_TD  D_TD total_change_pct target_change_pct refit_without_infants_pct refit_without_all7_given_age1_pct refit_without_all7_all_ages_pct
+1        hosp           DM  1.78  1.85  1.78  1.85  1.88  1.88  1.89             6.11            3.7766                     1.937                             0.308                           0.104
+2        hosp          HTN  1.49  1.54  1.49  1.55  1.63  1.63  1.64            10.31            3.9447                     5.479                             0.611                           0.080
+3        hosp          CKD  2.86  2.96  2.87  2.96  2.97  2.97  2.98             4.19            3.2455                     0.443                             0.468                           0.185
+4        hosp       DM+HTN  2.05  2.13  2.06  2.14  2.25  2.25  2.25             9.94            3.8367                     5.670                             0.197                           0.402
+5        hosp       DM+CKD  3.22  3.34  3.28  3.41  3.69  3.69  3.84            19.39            3.8772                    10.585                             3.934                           2.013
+6        hosp      HTN+CKD  3.66  3.81  3.70  3.85  4.07  4.07  4.24            15.79            4.0821                     6.808                             4.160                           1.069
+7        hosp   DM+HTN+CKD  2.86  2.98  5.22  5.43  3.07  3.07  5.72           100.16            4.1782                     3.039                            86.468                          82.302
+8     death84           DM  3.81  3.81  3.84  3.84  4.01  4.01  4.05             6.24            0.0336                     5.397                             0.770                           0.816
+9     death84          HTN  2.55  2.55  2.58  2.58  2.66  2.66  2.69             5.16            0.0179                     4.128                             0.975                           1.057
+10    death84          CKD  8.20  8.21  8.24  8.25  8.77  8.77  8.82             7.60            0.0945                     6.898                             0.565                           0.564
+11    death84       DM+HTN  5.03  5.04  5.09  5.10  5.23  5.23  5.29             5.12            0.0498                     3.905                             1.119                           1.205
+12    death84       DM+CKD  9.90  9.92 10.02 10.04 10.44 10.44 10.55             6.57            0.1199                     5.243                             1.139                           1.204
+13    death84      HTN+CKD 13.03 13.05 13.20 13.22 13.55 13.55 13.72             5.25            0.1682                     3.829                             1.201                           1.284
+14    death84   DM+HTN+CKD 15.74 15.77 21.42 21.49 16.64 16.64 22.12            40.50            0.2112                     5.468                            32.939                          36.209
+   refit_without_infants_given_no_all7_pct
+1                                    2.145
+2                                    6.039
+3                                    0.727
+4                                    5.454
+5                                   12.667
+6                                   10.074
+7                                    5.394
+8                                    5.349
+9                                    4.043
+10                                   6.899
+11                                   3.817
+12                                   5.175
+13                                   3.744
+14                                   2.935
+  outcome_id overall_change_pp share_from_adequate_strata share_from_sparse_or_empty_strata share_from_ages_under_40
+1    death84             0.338                      0.265                             0.735                    0.315
+2       hosp             7.498                      0.299                             0.701                    0.701
+   outcome_id age_group n_cases_C n_events_C n_cases_D n_events_D std_risk_pct_C std_risk_pct_D target_weight share_of_overall_change support_D
+1        hosp       1-4         8          0         2          0         21.703         45.417        0.0171                  0.0541 no events
+2        hosp      5-14        67          8         7          3          9.747         25.550        0.0861                  0.1816    sparse
+3        hosp     15-39       331         15        61          8          6.036         14.843        0.3962                  0.4654    sparse
+4        hosp     40-59       363         25       159         21          6.729         11.952        0.3189                  0.2222  adequate
+5        hosp     60-74       325         52       262         50         12.932         16.252        0.1387                  0.0614  adequate
+6        hosp       75+       166         44       157         43         26.331         29.009        0.0429                  0.0153  adequate
+7     death84       1-4         9          0         2          0          1.576          2.117        0.0169                  0.0271 no events
+8     death84      5-14        77          0         7          0          0.583          0.794        0.0870                  0.0545 no events
+9     death84     15-39       414          0        63          0          0.542          0.740        0.3976                  0.2330 no events
+10    death84     40-59       452          3       187          3          0.632          0.855        0.3191                  0.2104    sparse
+11    death84     60-74       383          7       305          7          1.587          2.106        0.1367                  0.2098    sparse
+12    death84       75+       189         17       174         17          7.618          9.721        0.0427                  0.2652  adequate
+                model_id                                                                     label            target         comparator max_abs_rr_change_pct profile_max_rr_change max_abs_rr_change_pct_excl_sparse
+1                   H_H0                                    H0: no profile-specific age deviations            hosp_D       PRIMARY_hosp                11.738               HTN+CKD                            11.738
+2                H_H2_C1          H2 refitted in state-years with >= 70% hospitalisation recording           hosp_c1 PRIMARY_on_hosp_c1                11.689            DM+HTN+CKD                            11.689
+3         H_H2_age15plus                                                 H2 refitted on ages >= 15           hosp_15 PRIMARY_on_hosp_15                 8.242               HTN+CKD                             8.242
+4               H_H2_k15                                                                H2, k = 15            hosp_D       PRIMARY_hosp                 0.546                DM+HTN                             0.546
+5                H_H2_k5                                              H2, profile deviations k = 5            hosp_D       PRIMARY_hosp                 0.564               HTN+CKD                             0.564
+6               H_H2_log                                                        H2 on log(1 + age)            hosp_D       PRIMARY_hosp                 3.437                DM+CKD                             3.437
+7          H_H2_sp_x0.25                       H2, profile-deviation smoothing x 1/4 (less smooth)            hosp_D       PRIMARY_hosp                 4.944               HTN+CKD                             4.944
+8             H_H2_sp_x4                                       H2, profile-deviation smoothing x 4            hosp_D       PRIMARY_hosp                 6.158               HTN+CKD                             6.158
+9              M_84d_age                               84-day, s(age, k = 10) (original age scale)         death84_D    PRIMARY_death84                 0.682                   CKD                             0.682
+10   M_84d_log_fs_global 84-day, common log-age smooth + profile-specific deviations (interaction)         death84_D    PRIMARY_death84                21.831                DM+HTN                            21.831
+11 M_84d_log_fs_original                    84-day, profile-specific log-age smooths (interaction)         death84_D    PRIMARY_death84                49.427                DM+HTN                            49.427
+12         M_84d_log_k20                                           84-day, s(log(1 + age), k = 20)         death84_D    PRIMARY_death84                 0.536               HTN+CKD                             0.536
+13             M_unr_log                             Unrestricted chikungunya death (log(1 + age))           death_D    PRIMARY_death84                 3.082               HTN+CKD                             3.082
+14   M_unr_log_identical     Unrestricted endpoint on the 84-day cohort records (identical cohort) death_D_identical    PRIMARY_death84                 3.063               HTN+CKD                             3.063
+   dm_htn_ckd_rr dm_htn_ckd_rr_change_pct n_profiles_rr_excludes_1 top_profile prob_top    aic  fit_n fit_events
+1           5.92                    3.479                        7  DM+HTN+CKD    0.973 198288 769108      24134
+2           5.06                  -11.689                        7  DM+HTN+CKD    0.746 124336 503092      15111
+3           6.24                    1.096                        7  DM+HTN+CKD    0.911 162253 689686      18754
+4           5.73                    0.110                        7  DM+HTN+CKD    0.940 198179 769108      24134
+5           5.72                   -0.110                        7  DM+HTN+CKD    0.933 198216 769108      24134
+6           5.58                   -2.508                        7  DM+HTN+CKD    0.910 198162 769108      24134
+7           5.58                   -2.506                        7  DM+HTN+CKD    0.900 198203 769108      24134
+8           5.83                    1.837                        7  DM+HTN+CKD    0.947 198216 769108      24134
+9          22.09                   -0.122                        7  DM+HTN+CKD    0.875  13013 975439        992
+10         22.92                    3.641                        7  DM+HTN+CKD    0.760  13002 975439        992
+11         22.70                    2.620                        7  DM+HTN+CKD    0.501  13008 975439        992
+12         22.03                   -0.378                        7  DM+HTN+CKD    0.871  13006 975439        992
+13         22.28                    0.761                        7  DM+HTN+CKD    0.894  13183 975440       1009
+14         22.30                    0.819                        7  DM+HTN+CKD    0.905  13172 975439       1008
+                model_id outcome    target      aic delta_aic_vs_primary total_edf
+1              M_84d_age death84 death84_D  13012.6             7.817426   40.6776
+2          M_84d_log_k20 death84 death84_D  13005.5             0.693001   44.4506
+3    M_84d_log_fs_global death84 death84_D  13001.6            -3.269351   50.3813
+4  M_84d_log_fs_original death84 death84_D  13007.8             3.001153   63.4910
+5               H_H2_log    hosp    hosp_D 198162.3           -44.941102   71.0399
+6                   H_H0    hosp    hosp_D 198287.8            80.564741   51.2575
+7                H_H2_k5    hosp    hosp_D 198215.6             8.375851   63.8880
+8               H_H2_k15    hosp    hosp_D 198179.5           -27.765159   75.7999
+9          H_H2_sp_x0.25    hosp    hosp_D 198202.6            -4.660532   80.7197
+10            H_H2_sp_x4    hosp    hosp_D 198215.8             8.493677   61.3472
+11          PRIMARY_hosp    hosp    hosp_D 198207.3             0.000000        NA
+12       PRIMARY_death84 death84 death84_D  13004.8             0.000000        NA
+[1] section  check    expected observed
+<0 rows> (or 0-length row.names)
+[95 15:19:41] 23 / 23 validation checks passed
+[95 15:19:41] done in 13.7 min
+Rscript 02_Script/95_v3_sensitivity_population_models.R  781.66s user 34.20s system 99% cpu 13:42.94 total

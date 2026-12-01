@@ -1,0 +1,5 @@
+outcome,source,n_draws,seed,names_match_primary_fit
+hosp,primary saved draws (script 62),4000,6201,TRUE
+death,primary saved draws (script 62),4000,6202,TRUE
+hosp,restricted model (script 72),4000,7211,TRUE
+death,restricted model (script 72),4000,7212,TRUE

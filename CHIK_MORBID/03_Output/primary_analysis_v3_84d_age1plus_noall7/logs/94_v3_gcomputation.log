@@ -1,0 +1,126 @@
+Warning message:
+package ‘dplyr’ was built under R version 4.5.2 
+[94 15:01:38] standardising hospitalisation_H2_v3 (B = 4000)
+[94 15:02:20] standardising mortality_H0_84d_v3 (B = 4000)
+[94 15:02:45] individual-level check hospitalisation_H2_v3
+[94 15:02:47] individual-level check mortality_H0_84d_v3
+[94 15:02:50] support decomposition
+[94 15:02:50] supplementary >= 40-year target
+                model_id core_profile n_cases n_events     risk    rr rr_lower rr_upper rd_vs_none_pp
+1  hospitalisation_H2_v3         None  662147    18952 0.028249  1.00     1.00     1.00         0.000
+2  hospitalisation_H2_v3           DM   12717      591 0.053314  1.89     1.70     2.11         2.507
+3  hospitalisation_H2_v3          HTN   66878     2745 0.046294  1.64     1.50     1.80         1.804
+4  hospitalisation_H2_v3          CKD    1368      122 0.084276  2.98     2.50     3.54         5.603
+5  hospitalisation_H2_v3       DM+HTN   24265     1441 0.063654  2.25     1.92     2.67         3.540
+6  hospitalisation_H2_v3       DM+CKD     260       27 0.108458  3.84     2.58     5.68         8.021
+7  hospitalisation_H2_v3      HTN+CKD     825      131 0.119821  4.24     3.39     5.40         9.157
+8  hospitalisation_H2_v3   DM+HTN+CKD     648      125 0.161700  5.72     4.53     7.20        13.345
+9    mortality_H0_84d_v3         None  849089      470 0.000621  1.00     1.00     1.00         0.000
+10   mortality_H0_84d_v3           DM   15220       52 0.002514  4.05     3.03     5.39         0.189
+11   mortality_H0_84d_v3          HTN   79248      227 0.001669  2.69     2.24     3.18         0.105
+12   mortality_H0_84d_v3          CKD    1628       12 0.005483  8.82     4.88    15.33         0.486
+13   mortality_H0_84d_v3       DM+HTN   28286      178 0.003288  5.29     4.38     6.38         0.267
+14   mortality_H0_84d_v3       DM+CKD     310        4 0.006560 10.55     3.78    26.79         0.594
+15   mortality_H0_84d_v3      HTN+CKD     920       22 0.008524 13.72     8.76    21.25         0.790
+16   mortality_H0_84d_v3   DM+HTN+CKD     738       27 0.013745 22.12    14.86    32.38         1.312
+                model_id              outcome core_profile overall_risk_pct share_from_adequate_cells share_from_sparse_cells share_from_cells_no_events share_from_cells_no_cases
+1  hospitalisation_H2_v3      Hospitalisation          CKD           8.4276                     0.940                  0.0601                     0.0000                    0.0000
+2  hospitalisation_H2_v3      Hospitalisation           DM           5.3314                     0.937                  0.0635                     0.0000                    0.0000
+3  hospitalisation_H2_v3      Hospitalisation       DM+CKD          10.8458                     0.000                  0.9432                     0.0000                    0.0568
+4  hospitalisation_H2_v3      Hospitalisation       DM+HTN           6.3654                     0.770                  0.1626                     0.0672                    0.0000
+5  hospitalisation_H2_v3      Hospitalisation   DM+HTN+CKD          16.1700                     0.452                  0.4998                     0.0481                    0.0000
+6  hospitalisation_H2_v3      Hospitalisation          HTN           4.6294                     0.932                  0.0675                     0.0000                    0.0000
+7  hospitalisation_H2_v3      Hospitalisation      HTN+CKD          11.9821                     0.812                  0.1363                     0.0000                    0.0513
+8  hospitalisation_H2_v3      Hospitalisation         None           2.8249                     1.000                  0.0000                     0.0000                    0.0000
+9    mortality_H0_84d_v3 Death within 84 days          CKD           0.5483                     0.325                  0.2541                     0.4209                    0.0000
+10   mortality_H0_84d_v3 Death within 84 days           DM           0.2514                     0.335                  0.5918                     0.0730                    0.0000
+11   mortality_H0_84d_v3 Death within 84 days       DM+CKD           0.6560                     0.000                  0.3215                     0.6527                    0.0257
+12   mortality_H0_84d_v3 Death within 84 days       DM+HTN           0.3288                     0.724                  0.2032                     0.0733                    0.0000
+13   mortality_H0_84d_v3 Death within 84 days   DM+HTN+CKD           1.3745                     0.302                  0.4078                     0.2904                    0.0000
+14   mortality_H0_84d_v3 Death within 84 days          HTN           0.1669                     0.927                  0.0000                     0.0726                    0.0000
+15   mortality_H0_84d_v3 Death within 84 days      HTN+CKD           0.8524                     0.316                  0.6094                     0.0491                    0.0258
+16   mortality_H0_84d_v3 Death within 84 days         None           0.0621                     1.000                  0.0000                     0.0000                    0.0000
+   target_weight_non_adequate_cells target_weight_cells_no_events_or_cases
+1                            0.0171                                 0.0000
+2                            0.0171                                 0.0000
+3                            1.0000                                 0.0171
+4                            0.1033                                 0.0171
+5                            0.4995                                 0.0171
+6                            0.0171                                 0.0000
+7                            0.1033                                 0.0171
+8                            0.0000                                 0.0000
+9                            0.9573                                 0.4727
+10                           0.9573                                 0.1039
+11                           1.0000                                 0.9573
+12                           0.5015                                 0.1039
+13                           0.9573                                 0.5015
+14                           0.1039                                 0.1039
+15                           0.9573                                 0.1039
+16                           0.0000                                 0.0000
+                model_id core_profile rr_full rr_40 rr_ratio_40_vs_full
+1  hospitalisation_H2_v3         None    1.00  1.00               1.000
+2  hospitalisation_H2_v3           DM    1.89  1.78               0.942
+3  hospitalisation_H2_v3          HTN    1.64  1.55               0.943
+4  hospitalisation_H2_v3          CKD    2.98  3.09               1.034
+5  hospitalisation_H2_v3       DM+HTN    2.25  2.09               0.928
+6  hospitalisation_H2_v3       DM+CKD    3.84  3.93               1.024
+7  hospitalisation_H2_v3      HTN+CKD    4.24  4.68               1.104
+8  hospitalisation_H2_v3   DM+HTN+CKD    5.72  6.09               1.064
+9    mortality_H0_84d_v3         None    1.00  1.00               1.000
+10   mortality_H0_84d_v3           DM    4.05  4.03               0.996
+11   mortality_H0_84d_v3          HTN    2.69  2.68               0.997
+12   mortality_H0_84d_v3          CKD    8.82  8.73               0.989
+13   mortality_H0_84d_v3       DM+HTN    5.29  5.26               0.994
+14   mortality_H0_84d_v3       DM+CKD   10.55 10.42               0.987
+15   mortality_H0_84d_v3      HTN+CKD   13.72 13.49               0.983
+16   mortality_H0_84d_v3   DM+HTN+CKD   22.12 21.56               0.975
+           outcome core_profile rr_original rr_v2 rr_v3 change_v3_vs_v2_pct change_v3_vs_original_pct
+1            Death          CKD        7.99  8.20  8.82                7.60                     10.42
+2            Death           DM        3.84  3.81  4.05                6.24                      5.29
+3            Death       DM+CKD        9.89  9.90 10.55                6.57                      6.74
+4            Death       DM+HTN        5.04  5.03  5.29                5.12                      5.03
+5            Death   DM+HTN+CKD       16.00 15.74 22.12               40.50                     38.26
+6            Death          HTN        2.52  2.55  2.69                5.16                      6.65
+7            Death      HTN+CKD       12.58 13.03 13.72                5.25                      9.03
+8            Death         None        1.00  1.00  1.00                0.00                      0.00
+9  Hospitalisation          CKD        2.86  2.86  2.98                4.19                      4.19
+10 Hospitalisation           DM        1.78  1.78  1.89                6.11                      6.11
+11 Hospitalisation       DM+CKD        3.22  3.22  3.84               19.39                     19.39
+12 Hospitalisation       DM+HTN        2.05  2.05  2.25                9.94                      9.94
+13 Hospitalisation   DM+HTN+CKD        2.86  2.86  5.72              100.16                    100.16
+14 Hospitalisation          HTN        1.49  1.49  1.64               10.31                     10.31
+15 Hospitalisation      HTN+CKD        3.66  3.66  4.24               15.79                     15.79
+16 Hospitalisation         None        1.00  1.00  1.00                0.00                      0.00
+                model_id              outcome core_profile    rr rank_point prob_highest median_rank_draws
+1  hospitalisation_H2_v3      Hospitalisation           DM  1.89          6      0.00000                 6
+2  hospitalisation_H2_v3      Hospitalisation          HTN  1.64          7      0.00000                 7
+3  hospitalisation_H2_v3      Hospitalisation          CKD  2.98          4      0.00000                 4
+4  hospitalisation_H2_v3      Hospitalisation       DM+HTN  2.25          5      0.00000                 5
+5  hospitalisation_H2_v3      Hospitalisation       DM+CKD  3.84          3      0.03800                 3
+6  hospitalisation_H2_v3      Hospitalisation      HTN+CKD  4.24          2      0.03375                 2
+7  hospitalisation_H2_v3      Hospitalisation   DM+HTN+CKD  5.72          1      0.92825                 1
+8    mortality_H0_84d_v3 Death within 84 days           DM  4.05          6      0.00000                 6
+9    mortality_H0_84d_v3 Death within 84 days          HTN  2.69          7      0.00000                 7
+10   mortality_H0_84d_v3 Death within 84 days          CKD  8.82          4      0.00275                 4
+11   mortality_H0_84d_v3 Death within 84 days       DM+HTN  5.29          5      0.00000                 5
+12   mortality_H0_84d_v3 Death within 84 days       DM+CKD 10.55          3      0.07675                 3
+13   mortality_H0_84d_v3 Death within 84 days      HTN+CKD 13.72          2      0.04625                 2
+14   mortality_H0_84d_v3 Death within 84 days   DM+HTN+CKD 22.12          1      0.87425                 1
+                model_id          contrast  rd_pp rd_lower_pp rd_upper_pp rd_lower_simult_pp rd_upper_simult_pp   rr rr_lower rr_upper
+1  hospitalisation_H2_v3         DM vs HTN 0.7021      0.0473       1.443          -0.156232              1.681 1.15    1.010     1.33
+2  hospitalisation_H2_v3        CKD vs HTN 3.7982      2.3933       5.359           1.986752              5.978 1.82    1.501     2.19
+3  hospitalisation_H2_v3         CKD vs DM 3.0962      1.6423       4.749           1.209244              5.419 1.58    1.288     1.93
+4  hospitalisation_H2_v3  DM+CKD vs DM+HTN 4.4804      0.7716       9.755          -0.273063             11.732 1.70    1.119     2.56
+5  hospitalisation_H2_v3 HTN+CKD vs DM+HTN 5.6167      2.9697       9.065           2.183589             10.514 1.88    1.432     2.53
+6  hospitalisation_H2_v3 HTN+CKD vs DM+CKD 1.1363     -4.2890       5.796          -6.412908              7.410 1.10    0.719     1.74
+7    mortality_H0_84d_v3         DM vs HTN 0.0845      0.0193       0.165           0.000197              0.198 1.51    1.107     2.01
+8    mortality_H0_84d_v3        CKD vs HTN 0.3814      0.1407       0.797           0.090154              1.041 3.29    1.827     5.70
+9    mortality_H0_84d_v3         CKD vs DM 0.2969      0.0391       0.710          -0.023929              0.969 2.18    1.133     4.04
+10   mortality_H0_84d_v3  DM+CKD vs DM+HTN 0.3271     -0.0949       1.361          -0.174990              2.008 1.99    0.722     5.14
+11   mortality_H0_84d_v3 HTN+CKD vs DM+HTN 0.5236      0.2249       0.998           0.154150              1.194 2.59    1.648     4.06
+12   mortality_H0_84d_v3 HTN+CKD vs DM+CKD 0.1965     -0.8756       0.830          -1.518220              1.076 1.30    0.467     3.93
+[1] section  check    expected observed
+<0 rows> (or 0-length row.names)
+[94 15:03:25] 28 / 28 validation checks passed
+[94 15:03:25] done in 1.9 min
+Rscript 02_Script/94_v3_gcomputation.R  105.92s user 4.66s system 98% cpu 1:52.07 total

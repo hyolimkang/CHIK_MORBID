@@ -1,0 +1,14 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.5.2 
+2: package ‘ggplot2’ was built under R version 4.5.2 
+3: package ‘officer’ was built under R version 4.5.2 
+[98 16:32:50] Figure 1
+[98 16:32:51] Figure 2
+[98 16:32:52] Figure 3
+[98 16:32:53] flowchart
+[98 16:32:54] supplementary tables
+[98 16:32:59] supplementary figures
+[1] section  check    expected observed
+<0 rows> (or 0-length row.names)
+[98 16:33:04] 23 / 23 validation checks passed
+[98 16:33:04] done

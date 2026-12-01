@@ -1,0 +1,13 @@
+cohort,status_of_all14_records,restriction,n,n_all14,events_all14,events
+eligible,additionally removed by the all-14 sensitivity,Neither (retained),1065236,762,NA,NA
+eligible,already excluded by the primary restrictions,Infant only (<1 year),8685,4,NA,NA
+eligible,already excluded by the primary restrictions,All-seven-positive only,864,82,NA,NA
+eligible,already excluded by the primary restrictions,Both infant and all-seven-positive,11,0,0,NA
+hosp,additionally removed by the all-14 sensitivity,Neither (retained),769108,247,8,24134
+hosp,already excluded by the primary restrictions,Infant only (<1 year),6343,2,0,1208
+hosp,already excluded by the primary restrictions,All-seven-positive only,612,54,4,19
+hosp,already excluded by the primary restrictions,Both infant and all-seven-positive,9,0,0,2
+death84,additionally removed by the all-14 sensitivity,Neither (retained),975439,719,0,992
+death84,already excluded by the primary restrictions,Infant only (<1 year),7711,4,0,41
+death84,already excluded by the primary restrictions,All-seven-positive only,786,78,0,0
+death84,already excluded by the primary restrictions,Both infant and all-seven-positive,10,0,0,0

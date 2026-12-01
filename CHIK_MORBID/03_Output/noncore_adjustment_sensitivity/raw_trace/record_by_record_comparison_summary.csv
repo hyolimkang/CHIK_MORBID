@@ -1,0 +1,13 @@
+check,value
+Field DIABETES -> cleaned diabetes : records whose cleaned value differs from the documented recode of the raw code,0
+Field HIPERTENSA -> cleaned hypertension : records whose cleaned value differs from the documented recode of the raw code,0
+Field RENAL -> cleaned renal_disease : records whose cleaned value differs from the documented recode of the raw code,0
+Field HEPATOPAT -> cleaned hepatopathy : records whose cleaned value differs from the documented recode of the raw code,0
+Field HEMATOLOG -> cleaned hematologic : records whose cleaned value differs from the documented recode of the raw code,0
+Field ACIDO_PEPT -> cleaned peptic_ulcer : records whose cleaned value differs from the documented recode of the raw code,0
+Field AUTO_IMUNE -> cleaned autoimmune : records whose cleaned value differs from the documented recode of the raw code,0
+All-seven-yes: records in raw (all seven codes = 1) after the cleaning filter,1540
+All-seven-yes: records in cleaned dataset (all seven = 'yes'),1540
+"All-seven-yes: records flagged in raw but not in cleaned, or vice versa",0
+All-four non-core = 1 in raw vs all-four = 'yes' in cleaned: records differing,0
+"Raw comorbidity codes outside {1, 2, 9, blank} (any of the seven fields)",4

@@ -1,0 +1,16 @@
+test,check,pass
+V1,Scalar denominator: one value per numerator,TRUE
+V1,Scalar denominator: shares sum to 100 (v2 2_2f case: 214 + 207 = 421),TRUE
+V1,Scalar denominator: values,TRUE
+V1,Vector denominators element-wise,TRUE
+V1,NA denominator gives NA,TRUE
+V1,Inside mutate() with sum(),TRUE
+V2,Wilson with scalar denominator returns one interval per numerator,TRUE
+V2,Wilson limits bracket the proportion,TRUE
+V2,Wilson lower limit increases with k,TRUE
+V3,Only all-'1' row is all-yes,TRUE
+V3,Recorded = codes 1/2 only,TRUE
+V3,NA = structurally absent field (not available),TRUE
+V3,Cleaned-value rule: unknown and NA never yes,TRUE
+V4,Four mutually exclusive categories,TRUE
+V5,v2 regression tests pass,TRUE

@@ -1,0 +1,23 @@
+script,section,check,expected,observed,pass
+97_table1,0 cohorts,Primary eligible population,1065236,1065236,TRUE
+97_table1,0 cohorts,Hospitalisation cohort N / events,769108 24134,769108 24134,TRUE
+97_table1,0 cohorts,Mortality cohort N / deaths within 84 days,975439 992,975439 992,TRUE
+97_table1,0 cohorts,Unknown + invalid + final = eligible (mortality); unknown + final = eligible (hospitalisation),1065236 1065236,1065236 1065236,TRUE
+97_table1,0 cohorts,Late deaths reclassified / invalid timing excluded,16 1,16 1,TRUE
+97_table1,0 cohorts,Agrees with cohorts/1_0_key_counts.csv,1065236 769108 24134 975439 992,1065236 769108 24134 975439 992,TRUE
+97_table1,1 profiles,hosp : profile counts = estimates/profile_event_support.csv,"662147,12717,66878,1368,24265,260,825,648","662147,12717,66878,1368,24265,260,825,648",TRUE
+97_table1,1 profiles,hosp : profiles partition the cohort,769108,769108,TRUE
+97_table1,1 conditions,hosp : DM / HTN / CKD = sums of the profiles containing them,37890 92616 3101,37890 92616 3101,TRUE
+97_table1,1 demographics,hosp : age groups and sex partition the cohort,769108 769108,769108 769108,TRUE
+97_table1,1 profiles,death84 : profile counts = estimates/profile_event_support.csv,"849089,15220,79248,1628,28286,310,920,738","849089,15220,79248,1628,28286,310,920,738",TRUE
+97_table1,1 profiles,death84 : profiles partition the cohort,975439,975439,TRUE
+97_table1,1 conditions,death84 : DM / HTN / CKD = sums of the profiles containing them,44554 109192 3596,44554 109192 3596,TRUE
+97_table1,1 demographics,death84 : age groups and sex partition the cohort,975439 975439,975439 975439,TRUE
+97_table1,1 demographics,Hospitalisation : age-group counts = cohorts/1_5a (Scenario D),"13168,66254,304759,245270,106658,32999","13168,66254,304759,245270,106658,32999",TRUE
+97_table1,1 demographics,"Mortality, 84-day : age-group counts = cohorts/1_5a (Scenario D)","16494,84831,387879,311279,133329,41627","16494,84831,387879,311279,133329,41627",TRUE
+97_table1,2 percentages,Every displayed percentage = count / stated denominator at the displayed precision,TRUE,TRUE,TRUE
+97_table1,2 percentages,"Rare profiles shown with at least two significant digits (DM+CKD, HTN+CKD, DM+HTN+CKD)",TRUE,TRUE,TRUE
+97_table1,2 percentages,Outcome missingness uses the eligible population as denominator,"1065236,1065236","1065236,1065236",TRUE
+97_table1,2 percentages,Profile percentages sum to 100 (each cohort),TRUE,TRUE,TRUE
+97_table1,2 percentages,Age-group percentages sum to 100 (each cohort),TRUE,TRUE,TRUE
+97_table1,3 paragraph,Paragraph built from the validated Table 1 values (no hard-coded numbers),TRUE,TRUE,TRUE

@@ -1,0 +1,29 @@
+finding,outcome_code,metric,Primary_full_cohort,Model_A,Model_B,Exploratory_A_restricted,Exploratory_B_restricted
+1. Severity risks differ between specific profiles,hosp,F1_ratio_highest_to_lowest_nonref_rr,2.46575,2.46567,2.16202,3.51359,2.47551
+1. Severity risks differ between specific profiles,hosp,F1_within_count_rd_ci_excludes_0_of6,4,4,4,5,4
+1. Severity risks differ between specific profiles,hosp,F1_nonref_rr_ci_excludes_1_of7,7,7,7,7,7
+2. CKD-containing profiles generally show higher risks,hosp,F2_ckd_pairs_with_higher_point_risk_of4,4,4,4,4,4
+2. CKD-containing profiles generally show higher risks,hosp,F2_min_prob_draws_ckd_profile_higher,0.97175,0.97075,0.7515,0.9885,0.8685
+2. CKD-containing profiles generally show higher risks,hosp,F2_min_rr_ckd_containing,2.8597,2.85966,1.55015,2.8708,2.5618
+2. CKD-containing profiles generally show higher risks,hosp,F2_max_rr_non_ckd_with_condition,2.04956,2.04985,2.01044,2.06277,1.98255
+3/4. Profile with the highest point-estimated RR,hosp,F3F4_profile_highest_point_rr,HTN+CKD,HTN+CKD,HTN+CKD,DM+HTN+CKD,DM+HTN+CKD
+3. HTN+CKD has the highest point-estimated hospitalisation RR,hosp,F3_rank_htn_ckd,1,1,1,2,2
+3. HTN+CKD has the highest point-estimated hospitalisation RR,hosp,F3_prob_htn_ckd_highest,0.642,0.6375,0.7725,0.0555,0.2655
+4. DM+HTN+CKD has the highest point-estimated mortality RR,hosp,F4_rank_dm_htn_ckd,4,4,6,1,1
+4. DM+HTN+CKD has the highest point-estimated mortality RR,hosp,F4_prob_dm_htn_ckd_highest,0.03025,0.02425,0,0.864,0.636
+5. Within-count contrasts remain clinically relevant,hosp,F5_max_abs_within_count_rd_pp,4.78134,4.78058,3.47966,5.32839,3.76868
+5. Within-count contrasts remain clinically relevant,hosp,F5_contrasts_same_sign_as_primary_of6,6,6,6,6,6
+1. Severity risks differ between specific profiles,death,F1_ratio_highest_to_lowest_nonref_rr,6.35207,6.352,6.50218,8.53919,7.28751
+1. Severity risks differ between specific profiles,death,F1_within_count_rd_ci_excludes_0_of6,4,4,4,4,4
+1. Severity risks differ between specific profiles,death,F1_nonref_rr_ci_excludes_1_of7,7,7,7,7,7
+2. CKD-containing profiles generally show higher risks,death,F2_ckd_pairs_with_higher_point_risk_of4,4,4,4,4,4
+2. CKD-containing profiles generally show higher risks,death,F2_min_prob_draws_ckd_profile_higher,0.90525,0.916,0.8605,0.9215,0.8085
+2. CKD-containing profiles generally show higher risks,death,F2_min_rr_ckd_containing,7.99023,7.99027,7.38071,8.25405,7.08545
+2. CKD-containing profiles generally show higher risks,death,F2_max_rr_non_ckd_with_condition,5.03781,5.03787,4.91533,5.10138,4.88942
+3/4. Profile with the highest point-estimated RR,death,F3F4_profile_highest_point_rr,DM+HTN+CKD,DM+HTN+CKD,DM+HTN+CKD,DM+HTN+CKD,DM+HTN+CKD
+3. HTN+CKD has the highest point-estimated hospitalisation RR,death,F3_rank_htn_ckd,2,2,2,2,2
+3. HTN+CKD has the highest point-estimated hospitalisation RR,death,F3_prob_htn_ckd_highest,0.1685,0.16775,0.1605,0.028,0.059
+4. DM+HTN+CKD has the highest point-estimated mortality RR,death,F4_rank_dm_htn_ckd,1,1,1,1,1
+4. DM+HTN+CKD has the highest point-estimated mortality RR,death,F4_prob_dm_htn_ckd_highest,0.664,0.6575,0.73725,0.883,0.892
+5. Within-count contrasts remain clinically relevant,death,F5_max_abs_within_count_rd_pp,0.51232,0.512326,0.50659,0.528594,0.467753
+5. Within-count contrasts remain clinically relevant,death,F5_contrasts_same_sign_as_primary_of6,6,6,6,6,6

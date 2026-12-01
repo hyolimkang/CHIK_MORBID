@@ -1,0 +1,5 @@
+outcome,variable,level,retained,excluded
+hosp,Exact age (years),mean,39.80253883462661,49.642857142857146
+hosp,Exact age (years),median,39,52
+death,Exact age (years),mean,39.71426401238316,48.92307692307692
+death,Exact age (years),median,39,45

@@ -1,0 +1,10 @@
+quantity,historical,v3,identical
+"All-seven-positive, cleaned file",1540,1540,TRUE
+"All-seven-positive, confirmed cases",877,877,TRUE
+"All-seven-positive, core-3 eligible",875,875,TRUE
+"All-fourteen-positive, cleaned file",1320,1320,TRUE
+"All fourteen sign fields recorded, cleaned file",1928117,1928117,TRUE
+"All-fourteen-positive, core-3 eligible",848,848,TRUE
+"All-fourteen-positive among all-seven-positive, cleaned file",184,184,TRUE
+"Other records with all seven conditions recorded, cleaned file",1926223,1926223,TRUE
+All-fourteen-positive among those other records,1136,1136,TRUE

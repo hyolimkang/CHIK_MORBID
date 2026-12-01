@@ -1,0 +1,20 @@
+script,section,check,expected,observed,pass
+92,0 setup,Eligible cohort,1074796,1074796,TRUE
+92,0 setup,No eligible record without a detailed age band,0,0,TRUE
+92,0 setup,"Raw-code count of conditions recorded yes = cleaned count, every eligible record",TRUE,TRUE,TRUE
+92,0 setup,all7_yes = all seven cleaned statuses 'yes',TRUE,TRUE,TRUE
+92,DQ1,Bands partition the eligible cohort (each condition),"1074796,1074796,1074796,1074796,1074796,1074796,1074796","1074796,1074796,1074796,1074796,1074796,1074796,1074796",TRUE
+92,DQ1,Core-condition denominators = all records (recorded by eligibility),TRUE,TRUE,TRUE
+92,DQ2,Strata partition records with all seven recorded,1074782,1074782,TRUE
+92,DQ2,Percentages sum to 100 within each stratum,TRUE,TRUE,TRUE
+92,DQ2,Count at 7 = all-seven-positive records,875,875,TRUE
+92,DQ3,Strata sum to totals: Detailed age band,1074796 875,1074796 875,TRUE
+92,DQ3,Strata sum to totals: Age group,1074796 875,1074796 875,TRUE
+92,DQ3,"Strata sum to totals: Event year (onset, else notification)",1074796 875,1074796 875,TRUE
+92,DQ3,Strata sum to totals: State of residence,1074796 875,1074796 875,TRUE
+92,DQ3,Municipality table covers all all-seven records,875,875,TRUE
+92,DQ5,"Triple-profile all-seven counts = all all-seven records (eligible, hosp, death84)",875 621 796,875 621 796,TRUE
+92,DQ6,One-day codes are all infants (age 1/365.25 years),TRUE,TRUE,TRUE
+92,DQ6,Infant code table partitions infants,8696,8696,TRUE
+92,DQ6,Infant shares sum to 100,TRUE,TRUE,TRUE
+92,DQ7,Categories partition the eligible cohort; hosp and 84-day totals reconcile,1074796 776072 25363 983946 1033,1074796 776072 25363 983946 1033,TRUE

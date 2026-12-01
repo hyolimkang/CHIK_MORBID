@@ -1,0 +1,17 @@
+cohort,pct_of_cohort,crude_risk_pct,restriction,n,events,n_all14_yes
+Core-3 eligible,99.11052888175989,NA,Neither (retained),1065236,NA,762
+Core-3 eligible,0.8080603202840353,NA,Infant only (<1 year),8685,NA,4
+Core-3 eligible,0.08038734792462941,NA,All-seven-positive only,864,NA,82
+Core-3 eligible,0.0010234500314478282,NA,Both infant and all-seven-positive,11,NA,0
+Hospitalisation,99.10266057788452,3.137920812161621,Neither (retained),769108,24134,247
+Hospitalisation,0.817321073302477,19.044616112249724,Infant only (<1 year),6343,1208,2
+Hospitalisation,0.07885866259831562,3.104575163398693,All-seven-positive only,612,19,54
+Hospitalisation,0.0011596862146811121,22.22222222222222,Both infant and all-seven-positive,9,2,0
+"Mortality, 84-day (primary)",99.13542003321321,0.10169779965738504,Neither (retained),975439,992,719
+"Mortality, 84-day (primary)",0.7836812182782389,0.5317079496822721,Infant only (<1 year),7711,41,4
+"Mortality, 84-day (primary)",0.07988243257251923,0,All-seven-positive only,786,0,78
+"Mortality, 84-day (primary)",0.0010163159360371402,0,Both infant and all-seven-positive,10,0,0
+"Mortality, unrestricted (sensitivity)",99.1354209118987,0.10344049864676454,Neither (retained),975440,1009,719
+"Mortality, unrestricted (sensitivity)",0.7836804218113373,0.5317079496822721,Infant only (<1 year),7711,41,4
+"Mortality, unrestricted (sensitivity)",0.0798823513868125,0,All-seven-positive only,786,0,78
+"Mortality, unrestricted (sensitivity)",0.0010163149031401082,0,Both infant and all-seven-positive,10,0,0

@@ -1,0 +1,62 @@
+raw_field,cleaned_field,raw_code,cleaned_value,n,expected_cleaned,consistent_with_documented_map
+DIABETES,diabetes,,<NA>,1,<NA>,TRUE
+DIABETES,diabetes,1,yes,84544,yes,TRUE
+DIABETES,diabetes,2,no,1843282,no,TRUE
+DIABETES,diabetes,9,unknown,291,unknown,TRUE
+DIABETES,diabetes,<blank>,<NA>,66591,<NA>,TRUE
+DIABETES,diabetes,<field absent>,<NA>,368108,<NA>,TRUE
+DIABETES,diabetes,~,<NA>,1,<NA>,TRUE
+DIABETES,diabetes,Â,<NA>,1,<NA>,TRUE
+DIABETES,diabetes,Â ,<NA>,1,<NA>,TRUE
+HIPERTENSA,hypertension,,<NA>,1,<NA>,TRUE
+HIPERTENSA,hypertension,,<NA>,1,<NA>,TRUE
+HIPERTENSA,hypertension,1,yes,202064,yes,TRUE
+HIPERTENSA,hypertension,2,no,1725773,no,TRUE
+HIPERTENSA,hypertension,9,unknown,280,unknown,TRUE
+HIPERTENSA,hypertension,<blank>,<NA>,66591,<NA>,TRUE
+HIPERTENSA,hypertension,<field absent>,<NA>,368108,<NA>,TRUE
+HIPERTENSA,hypertension,`,<NA>,1,<NA>,TRUE
+HIPERTENSA,hypertension,Ã,<NA>,1,<NA>,TRUE
+RENAL,renal_disease,1,yes,9428,yes,TRUE
+RENAL,renal_disease,2,no,1918381,no,TRUE
+RENAL,renal_disease,9,unknown,309,unknown,TRUE
+RENAL,renal_disease,<blank>,<NA>,66591,<NA>,TRUE
+RENAL,renal_disease,<field absent>,<NA>,368108,<NA>,TRUE
+RENAL,renal_disease,J,<NA>,1,<NA>,TRUE
+RENAL,renal_disease,l,<NA>,1,<NA>,TRUE
+RENAL,renal_disease,Âº,<NA>,1,<NA>,TRUE
+HEPATOPAT,hepatopathy,,<NA>,1,<NA>,TRUE
+HEPATOPAT,hepatopathy,,<NA>,1,<NA>,TRUE
+HEPATOPAT,hepatopathy,1,yes,10342,yes,TRUE
+HEPATOPAT,hepatopathy,2,no,1917467,no,TRUE
+HEPATOPAT,hepatopathy,9,unknown,308,unknown,TRUE
+HEPATOPAT,hepatopathy,<blank>,<NA>,66591,<NA>,TRUE
+HEPATOPAT,hepatopathy,<field absent>,<NA>,368108,<NA>,TRUE
+HEPATOPAT,hepatopathy,Â,<NA>,1,<NA>,TRUE
+HEPATOPAT,hepatopathy,Ã,<NA>,1,<NA>,TRUE
+HEMATOLOG,hematologic,,<NA>,1,<NA>,TRUE
+HEMATOLOG,hematologic,,<NA>,1,<NA>,TRUE
+HEMATOLOG,hematologic,',<NA>,1,<NA>,TRUE
+HEMATOLOG,hematologic,1,yes,9581,yes,TRUE
+HEMATOLOG,hematologic,2,no,1918228,no,TRUE
+HEMATOLOG,hematologic,9,unknown,308,unknown,TRUE
+HEMATOLOG,hematologic,<blank>,<NA>,66591,<NA>,TRUE
+HEMATOLOG,hematologic,<field absent>,<NA>,368108,<NA>,TRUE
+HEMATOLOG,hematologic,Ã,<NA>,1,<NA>,TRUE
+ACIDO_PEPT,peptic_ulcer,1,yes,10730,yes,TRUE
+ACIDO_PEPT,peptic_ulcer,2,no,1917081,no,TRUE
+ACIDO_PEPT,peptic_ulcer,9,unknown,306,unknown,TRUE
+ACIDO_PEPT,peptic_ulcer,<blank>,<NA>,66591,<NA>,TRUE
+ACIDO_PEPT,peptic_ulcer,<field absent>,<NA>,368108,<NA>,TRUE
+ACIDO_PEPT,peptic_ulcer,V,<NA>,1,<NA>,TRUE
+ACIDO_PEPT,peptic_ulcer,e,<NA>,1,<NA>,TRUE
+ACIDO_PEPT,peptic_ulcer,Â,<NA>,1,<NA>,TRUE
+ACIDO_PEPT,peptic_ulcer,Â,<NA>,1,<NA>,TRUE
+AUTO_IMUNE,autoimmune,,<NA>,1,<NA>,TRUE
+AUTO_IMUNE,autoimmune,1,yes,12777,yes,TRUE
+AUTO_IMUNE,autoimmune,2,no,1915020,no,TRUE
+AUTO_IMUNE,autoimmune,9,unknown,320,unknown,TRUE
+AUTO_IMUNE,autoimmune,<blank>,<NA>,66592,<NA>,TRUE
+AUTO_IMUNE,autoimmune,<field absent>,<NA>,368108,<NA>,TRUE
+AUTO_IMUNE,autoimmune,Â,<NA>,1,<NA>,TRUE
+AUTO_IMUNE,autoimmune,Ã¢,<NA>,1,<NA>,TRUE

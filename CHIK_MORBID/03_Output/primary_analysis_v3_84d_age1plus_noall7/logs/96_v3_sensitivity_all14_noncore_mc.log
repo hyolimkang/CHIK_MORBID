@@ -1,0 +1,115 @@
+Warning message:
+package ‘dplyr’ was built under R version 4.5.2 
+[96 15:17:55] 4.2 all-fourteen
+[96 15:17:55] fitting all-14-excluded hosp (n = 768861)
+[96 15:20:13] fitting all-14-excluded death84 (n = 974720)
+[96 15:21:33] 4.3 non-core
+[96 15:21:33] fitting non-core Model A, hosp (complete cases n = 769094)
+[96 15:22:36] fitting non-core Model B, hosp (complete cases n = 769094)
+[96 15:24:42] fitting non-core Model A, death84 (complete cases n = 975426)
+[96 15:25:20] fitting non-core Model B, death84 (complete cases n = 975426)
+[96 15:26:37] 4.5 Monte Carlo: 16,000 additional draws per primary model
+     cohort                        status_of_all14_records                        restriction       n n_all14 events_all14 events
+1  eligible additionally removed by the all-14 sensitivity                 Neither (retained) 1065236     762           NA     NA
+2  eligible   already excluded by the primary restrictions              Infant only (<1 year)    8685       4           NA     NA
+3  eligible   already excluded by the primary restrictions            All-seven-positive only     864      82           NA     NA
+4  eligible   already excluded by the primary restrictions Both infant and all-seven-positive      11       0            0     NA
+5      hosp additionally removed by the all-14 sensitivity                 Neither (retained)  769108     247            8  24134
+6      hosp   already excluded by the primary restrictions              Infant only (<1 year)    6343       2            0   1208
+7      hosp   already excluded by the primary restrictions            All-seven-positive only     612      54            4     19
+8      hosp   already excluded by the primary restrictions Both infant and all-seven-positive       9       0            0      2
+9   death84 additionally removed by the all-14 sensitivity                 Neither (retained)  975439     719            0    992
+10  death84   already excluded by the primary restrictions              Infant only (<1 year)    7711       4            0     41
+11  death84   already excluded by the primary restrictions            All-seven-positive only     786      78            0      0
+12  death84   already excluded by the primary restrictions Both infant and all-seven-positive      10       0            0      0
+   outcome_id core_profile rr_P_TE rr_E_TE rr_change_pct
+1        hosp         None    1.00    1.00       0.00000
+2        hosp           DM    1.89    1.89       0.04395
+3        hosp          HTN    1.64    1.64       0.01010
+4        hosp          CKD    2.98    2.98       0.05430
+5        hosp       DM+HTN    2.25    2.25      -0.00505
+6        hosp       DM+CKD    3.84    3.84       0.01631
+7        hosp      HTN+CKD    4.24    4.24       0.01964
+8        hosp   DM+HTN+CKD    5.72    5.75       0.42369
+9     death84         None    1.00    1.00       0.00000
+10    death84           DM    4.05    4.04      -0.05944
+11    death84          HTN    2.69    2.68      -0.07747
+12    death84          CKD    8.82    8.82      -0.05734
+13    death84       DM+HTN    5.29    5.29      -0.09101
+14    death84       DM+CKD   10.55   10.55      -0.09012
+15    death84      HTN+CKD   13.72   13.77       0.36646
+16    death84   DM+HTN+CKD   22.12   22.10      -0.06603
+   outcome_id                  condition      n n_yes   n_no n_unknown n_missing n_other n_all_four_recorded pct_recorded pct_yes_of_recorded pct_all_four_recorded
+1        hosp                hepatopathy 769108  3226 765881         1         0       0                  NA          100               0.419                    NA
+2        hosp                hematologic 769108  2970 766137         1         0       0                  NA          100               0.386                    NA
+3        hosp               peptic_ulcer 769108  3560 765546         2         0       0                  NA          100               0.463                    NA
+4        hosp                 autoimmune 769108  4439 764658        11         0       0                  NA          100               0.577                    NA
+5        hosp All four recorded (yes/no) 769108    NA     NA        NA        NA      NA              769094           NA                  NA                   100
+6     death84                hepatopathy 975439  3845 971593         1         0       0                  NA          100               0.394                    NA
+7     death84                hematologic 975439  3583 971855         1         0       0                  NA          100               0.367                    NA
+8     death84               peptic_ulcer 975439  4307 971131         1         0       0                  NA          100               0.442                    NA
+9     death84                 autoimmune 975439  5173 970256        10         0       0                  NA          100               0.530                    NA
+10    death84 All four recorded (yes/no) 975439    NA     NA        NA        NA      NA              975426           NA                  NA                   100
+   outcome_id core_profile A_TCC B_TCC P_TCC  P_TD target_change_pct complete_case_refit_pct additional_adjustment_pct total_pct
+1        hosp           DM  1.89  1.79  1.89  1.89          6.18e-05                0.008562                     -5.25     -5.24
+2        hosp          HTN  1.64  1.60  1.64  1.64          3.22e-05                0.003044                     -2.46     -2.45
+3        hosp          CKD  2.98  2.63  2.98  2.98         -7.82e-05               -0.001586                    -11.72    -11.72
+4        hosp       DM+HTN  2.25  2.16  2.25  2.25          2.87e-05                0.008812                     -3.98     -3.97
+5        hosp       DM+CKD  3.84  2.54  3.84  3.84         -1.03e-04                0.001559                    -33.97    -33.97
+6        hosp      HTN+CKD  4.24  3.46  4.24  4.24         -2.18e-04               -0.005663                    -18.42    -18.43
+7        hosp   DM+HTN+CKD  5.72  4.35  5.72  5.72         -2.01e-04                0.002695                    -24.05    -24.05
+8     death84           DM  4.05  3.88  4.05  4.05         -7.20e-06                0.002925                     -4.01     -4.00
+9     death84          HTN  2.69  2.64  2.69  2.69         -4.07e-06                0.001318                     -1.84     -1.84
+10    death84          CKD  8.82  7.51  8.82  8.82         -1.74e-05                0.000398                    -14.85    -14.85
+11    death84       DM+HTN  5.29  5.09  5.29  5.29         -9.97e-06                0.001259                     -3.88     -3.88
+12    death84       DM+CKD 10.55  7.67 10.55 10.55         -2.08e-05                0.000600                    -27.32    -27.32
+13    death84      HTN+CKD 13.72 12.45 13.72 13.72         -2.68e-05                0.000524                     -9.25     -9.25
+14    death84   DM+HTN+CKD 22.12 18.83 22.12 22.12         -4.15e-05                0.000162                    -14.88    -14.88
+  outcome_id            term conditional_or or_lo or_hi
+1       hosp  hepatopathyyes          1.707 1.485 1.962
+2       hosp  hematologicyes          1.735 1.500 2.008
+3       hosp peptic_ulceryes          0.852 0.718 1.010
+4       hosp   autoimmuneyes          2.301 2.046 2.586
+5    death84  hepatopathyyes          3.168 2.122 4.730
+6    death84  hematologicyes          1.137 0.627 2.063
+7    death84 peptic_ulceryes          0.308 0.128 0.741
+8    death84   autoimmuneyes          3.040 2.018 4.581
+  outcome_id                 measure max_pw max_sim n_pw_change n_sim_change
+1    death84 Overall RD vs None (pp)   1.30    -Inf           0            0
+2    death84      Overall RR vs None   1.80    -Inf           0            0
+3    death84                 RD (pp)   1.27    3.71           0            0
+4    death84                      RR   5.39    4.26           0            0
+5       hosp Overall RD vs None (pp)   2.33    -Inf           0            0
+6       hosp      Overall RR vs None   2.31    -Inf           0            0
+7       hosp                 RD (pp)   2.09    3.15           0            0
+8       hosp                      RR   2.38    3.25           0            0
+   outcome_id          quantity measure        limit quantile   estimate    mc_lo     mc_hi ci_width mc_range_pct_of_ci_width null_value mc_range_spans_null
+1        hosp        CKD vs HTN      RR simultaneous 0.995833  2.3344813  2.30581  2.417110   0.9237                   12.049          1               FALSE
+2        hosp  DM+CKD vs DM+HTN      RD simultaneous 0.004167 -0.2730632 -0.58733  0.012050  12.0052                    4.993          0                TRUE
+3        hosp  DM+CKD vs DM+HTN      RD simultaneous 0.995833 11.7321316 11.23981 12.860140  12.0052                   13.497          0               FALSE
+4        hosp  DM+CKD vs DM+HTN      RR simultaneous 0.004167  0.9643726  0.91205  1.002051   1.9487                    4.618          1                TRUE
+5        hosp  DM+CKD vs DM+HTN      RR simultaneous 0.995833  2.9130695  2.84272  3.050211   1.9487                   10.648          1               FALSE
+6        hosp HTN+CKD vs DM+HTN      RD simultaneous 0.995833 10.5137826 10.11682 11.276140   8.3302                   13.917          0               FALSE
+7        hosp HTN+CKD vs DM+HTN      RR simultaneous 0.995833  2.8017325  2.76363  2.930250   1.4986                   11.118          1               FALSE
+8        hosp HTN+CKD vs DM+CKD      RD simultaneous 0.004167 -6.4129077 -7.55774 -6.030794  13.8229                   11.047          0               FALSE
+9        hosp HTN+CKD vs DM+CKD      RR simultaneous 0.995833  2.0337348  1.98206  2.159244   1.4144                   12.527          1               FALSE
+10    death84         DM vs HTN      RD simultaneous 0.004167  0.0001972 -0.01206  0.003705   0.1978                    7.969          0                TRUE
+11    death84         DM vs HTN      RD simultaneous 0.995833  0.1980265  0.18842  0.208530   0.1978                   10.164          0               FALSE
+12    death84         DM vs HTN      RR simultaneous 0.004167  1.0011164  0.93482  1.020543   1.2179                    7.039          1                TRUE
+13    death84         DM vs HTN      RR simultaneous 0.995833  2.2190023  2.17183  2.360640   1.2179                   15.503          1               FALSE
+14    death84        CKD vs HTN      RD simultaneous 0.995833  1.0410360  0.96950  1.093363   0.9509                   13.027          0               FALSE
+15    death84        CKD vs HTN      RR    pointwise 0.975000  5.6950387  5.57075  6.050896   3.8683                   12.412          1               FALSE
+16    death84        CKD vs HTN      RR simultaneous 0.995833  7.0961415  6.79401  7.483038   5.5724                   12.365          1               FALSE
+17    death84         CKD vs DM      RD simultaneous 0.995833  0.9692615  0.90327  1.036176   0.9932                   13.382          0               FALSE
+18    death84         CKD vs DM      RR simultaneous 0.995833  4.9964166  4.86520  5.681951   4.0727                   20.054          1               FALSE
+19    death84  DM+CKD vs DM+HTN      RD simultaneous 0.995833  2.0078240  1.89408  2.188717   2.1828                   13.498          0               FALSE
+20    death84  DM+CKD vs DM+HTN      RR simultaneous 0.995833  6.8167556  6.45207  7.962047   6.3018                   23.961          1               FALSE
+21    death84 HTN+CKD vs DM+HTN      RD simultaneous 0.995833  1.1939013  1.17502  1.283547   1.0398                   10.438          0               FALSE
+22    death84 HTN+CKD vs DM+HTN      RR simultaneous 0.995833  4.7193440  4.54966  5.014760   3.2502                   14.310          1               FALSE
+23    death84 HTN+CKD vs DM+CKD      RD simultaneous 0.004167 -1.5182199 -1.71284 -1.349051   2.5938                   14.025          0               FALSE
+24    death84 HTN+CKD vs DM+CKD      RR    pointwise 0.975000  3.9329755  3.72520  4.161382   3.4664                   12.583          1               FALSE
+25    death84 HTN+CKD vs DM+CKD      RR simultaneous 0.995833  5.6760260  5.25517  6.787209   5.3471                   28.652          1               FALSE
+[1] section  check    expected observed
+<0 rows> (or 0-length row.names)
+[96 15:30:59] 17 / 17 validation checks passed
+[96 15:30:59] done in 13.2 min

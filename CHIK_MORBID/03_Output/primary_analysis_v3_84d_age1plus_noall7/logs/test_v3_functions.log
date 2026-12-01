@@ -1,0 +1,34 @@
+Warning message:
+package ‘dplyr’ was built under R version 4.5.2 
+   test check                                                                
+1  V1   Scalar denominator: one value per numerator                          
+2  V1   Scalar denominator: shares sum to 100 (v2 2_2f case: 214 + 207 = 421)
+3  V1   Scalar denominator: values                                           
+4  V1   Vector denominators element-wise                                     
+5  V1   NA denominator gives NA                                              
+6  V1   Inside mutate() with sum()                                           
+7  V2   Wilson with scalar denominator returns one interval per numerator    
+8  V2   Wilson limits bracket the proportion                                 
+9  V2   Wilson lower limit increases with k                                  
+10 V3   Only all-'1' row is all-yes                                          
+11 V3   Recorded = codes 1/2 only                                            
+12 V3   NA = structurally absent field (not available)                       
+13 V3   Cleaned-value rule: unknown and NA never yes                         
+14 V4   Four mutually exclusive categories                                   
+15 V5   v2 regression tests pass                                             
+   pass
+1  TRUE
+2  TRUE
+3  TRUE
+4  TRUE
+5  TRUE
+6  TRUE
+7  TRUE
+8  TRUE
+9  TRUE
+10 TRUE
+11 TRUE
+12 TRUE
+13 TRUE
+14 TRUE
+15 TRUE

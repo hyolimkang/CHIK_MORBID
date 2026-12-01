@@ -62,3 +62,9 @@ CHIK_MORBID/03_Output/primary_analysis_v2_84d/models/*.rds
 CHIK_MORBID/03_Output/primary_analysis_v2_84d/sensitivity/models/
 # Record-level review list of individual deaths (timing audit) - keep local
 CHIK_MORBID/03_Output/mortality_timing_audit/tables/02d_review_list_late_or_invalid_chik_deaths.csv
+
+# Integrated v3 analysis: fitted GAMs embed the individual-level model frame,
+# and record-level flags are derived from SINAN records - never commit
+CHIK_MORBID/03_Output/primary_analysis_v3_84d_age1plus_noall7/models/*.rds
+CHIK_MORBID/03_Output/primary_analysis_v3_84d_age1plus_noall7/sensitivity/models/
+CHIK_MORBID/03_Output/primary_analysis_v3_84d_age1plus_noall7/record_level/

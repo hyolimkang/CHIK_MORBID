@@ -1,0 +1,19 @@
+universe,marker,n_all14,denom_all14,pct_all14,n_other_all14_recorded,denom_other,pct_other,note
+Confirmed chikungunya,Aged < 1 year,4,850,0.47058823529411764,8755,1077148,0.8127945277714854,Six patient-reported symptoms cannot be self-reported by infants
+Confirmed chikungunya,Aged 1-4 years,10,850,1.1764705882352942,18110,1077148,1.6812917073605484,Most patient-reported symptoms cannot be reliably self-reported
+Confirmed chikungunya,Aged < 1 year with all six patient-reported symptoms 'yes',4,850,0.47058823529411764,234,1077148,0.021724034208855235,"Myalgia, headache, nausea, back pain, severe arthralgia and retro-orbital pain all recorded 'yes'"
+Confirmed chikungunya,Laboratory confirmation (CRITERIO = 1),583,850,68.58823529411765,441398,1077148,40.978398511625144,
+Confirmed chikungunya,Hospitalisation field 'yes',13,850,1.5294117647058822,25515,1077148,2.3687552685424844,
+Confirmed chikungunya,All seven underlying conditions 'yes',82,850,9.647058823529411,795,1077148,0.07380601365829023,
+Confirmed chikungunya,Any alarm sign recorded 'yes',0,850,0,0,1077148,0,
+Confirmed chikungunya,"From a unit with >= 10% all-14-positive records (units with >= 20 records with all 14 recorded, cleaned file; CHIKBR19 has no unit codes)",176,850,20.705882352941178,719,1077148,0.06675034442806374,
+Confirmed chikungunya,Notified by the municipality with most all-14-positive records,396,850,46.588235294117645,1276,1077148,0.11846097286538154,
+Core-3 eligible cohort,Aged < 1 year,4,848,0.4716981132075472,8692,1073948,0.8093501733789717,Six patient-reported symptoms cannot be self-reported by infants
+Core-3 eligible cohort,Aged 1-4 years,10,848,1.179245283018868,18074,1073948,1.6829492675623028,Most patient-reported symptoms cannot be reliably self-reported
+Core-3 eligible cohort,Aged < 1 year with all six patient-reported symptoms 'yes',4,848,0.4716981132075472,234,1073948,0.02178876444669574,"Myalgia, headache, nausea, back pain, severe arthralgia and retro-orbital pain all recorded 'yes'"
+Core-3 eligible cohort,Laboratory confirmation (CRITERIO = 1),581,848,68.51415094339623,440015,1073948,40.971723025695844,
+Core-3 eligible cohort,Hospitalisation field 'yes',12,848,1.4150943396226414,25351,1073948,2.3605425961033495,
+Core-3 eligible cohort,All seven underlying conditions 'yes',82,848,9.669811320754716,793,1073948,0.07383970173602446,
+Core-3 eligible cohort,Any alarm sign recorded 'yes',0,848,0,0,1073948,0,
+Core-3 eligible cohort,"From a unit with >= 10% all-14-positive records (units with >= 20 records with all 14 recorded, cleaned file; CHIKBR19 has no unit codes)",176,848,20.754716981132077,718,1073948,0.06685612338772455,
+Core-3 eligible cohort,Notified by the municipality with most all-14-positive records,396,848,46.698113207547166,1273,1073948,0.11853460316514394,

@@ -1,0 +1,62 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.5.2 
+2: package ‘data.table’ was built under R version 4.5.2 
+[90 13:15:54] checksums: 10 / 11 zips identical to the historical audits; differing: CHIKBR25.csv.zip
+Warning in `[.data.table`(r, , `:=`(source_year, year)) :
+  A shallow copy of this data.table was taken so that := can add or remove 1 columns by reference. At an earlier point, this data.table was copied by R (or was created manually using structure() or similar). Avoid names<- and attr<- which in R currently (and oddly) may copy the whole data.table. Use set* syntax instead to avoid copying: ?set, ?setnames and ?setattr. It's also not unusual for data.table-agnostic packages to produce tables affected by this issue. If this message doesn't help, please report your use case to the data.table issue tracker so the root cause can be fixed or this message improved.
+[90 13:15:55] CHIKBR15.csv.zip: 53271 rows; 0 of 14 sign and 0 of 7 condition fields
+Warning in `[.data.table`(r, , `:=`(source_year, year)) :
+  A shallow copy of this data.table was taken so that := can add or remove 1 columns by reference. At an earlier point, this data.table was copied by R (or was created manually using structure() or similar). Avoid names<- and attr<- which in R currently (and oddly) may copy the whole data.table. Use set* syntax instead to avoid copying: ?set, ?setnames and ?setattr. It's also not unusual for data.table-agnostic packages to produce tables affected by this issue. If this message doesn't help, please report your use case to the data.table issue tracker so the root cause can be fixed or this message improved.
+[90 13:15:55] CHIKBR16.csv.zip: 316602 rows; 0 of 14 sign and 0 of 7 condition fields
+[90 13:15:56] CHIKBR17.csv.zip: 247662 rows; 14 of 14 sign and 7 of 7 condition fields
+[90 13:15:57] CHIKBR18.csv.zip: 118779 rows; 14 of 14 sign and 7 of 7 condition fields
+[90 13:15:57] CHIKBR19.csv.zip: 178147 rows; 14 of 14 sign and 7 of 7 condition fields
+[90 13:15:58] CHIKBR20.csv.zip: 102496 rows; 14 of 14 sign and 7 of 7 condition fields
+[90 13:15:58] CHIKBR21.csv.zip: 128991 rows; 14 of 14 sign and 7 of 7 condition fields
+[90 13:15:59] CHIKBR22.csv.zip: 274331 rows; 14 of 14 sign and 7 of 7 condition fields
+[90 13:16:00] CHIKBR23.csv.zip: 266442 rows; 14 of 14 sign and 7 of 7 condition fields
+[90 13:16:02] CHIKBR24.csv.zip: 426214 rows; 14 of 14 sign and 7 of 7 condition fields
+[90 13:16:03] CHIKBR25.csv.zip: 253753 rows; 14 of 14 sign and 7 of 7 condition fields
+[90 13:16:31] alignment: 25 / 25 row-by-row checks passed on 2362820 records
+                   universe       n n_all7_recorded n_all7_yes n_all14_recorded
+1              Cleaned file 2362820         1927763       1540          1928117
+2     Confirmed chikungunya 1167917         1077794        877          1077998
+3           Core-3 eligible 1074796         1074782        875          1074796
+4  Core-3 eligible, <1 year    8696            8696         11             8696
+5 Core-3 eligible, >=1 year 1066100         1066086        864          1066100
+  n_all14_yes n_both n_one_day_code pct_all7_of_n pct_all7_of_recorded
+1        1320    184           7254    0.06517636           0.07988534
+2         850     82           3021    0.07509095           0.08136991
+3         848     82           2645    0.08141080           0.08141186
+4           4      0           2645    0.12649494           0.12649494
+5         844     82              0    0.08104305           0.08104412
+  pct_all14_of_n pct_all14_of_recorded
+1     0.05586545            0.06846058
+2     0.07277914            0.07884987
+3     0.07889869            0.07889869
+4     0.04599816            0.04599816
+5     0.07916706            0.07916706
+                                                        quantity historical
+1                               All-seven-positive, cleaned file       1540
+2                            All-seven-positive, confirmed cases        877
+3                            All-seven-positive, core-3 eligible        875
+4                            All-fourteen-positive, cleaned file       1320
+5                All fourteen sign fields recorded, cleaned file    1928117
+6                         All-fourteen-positive, core-3 eligible        848
+7   All-fourteen-positive among all-seven-positive, cleaned file        184
+8 Other records with all seven conditions recorded, cleaned file    1926223
+9                All-fourteen-positive among those other records       1136
+       v3 identical
+1    1540      TRUE
+2     877      TRUE
+3     875      TRUE
+4    1320      TRUE
+5 1928117      TRUE
+6     848      TRUE
+7     184      TRUE
+8 1926223      TRUE
+9    1136      TRUE
+[1] section  check    expected observed
+<0 rows> (or 0-length row.names)
+[90 13:16:39] 32 / 32 validation checks passed
+[90 13:16:39] done in 0.8 min

@@ -1,0 +1,15 @@
+model_id,outcome,core_profile,rr,rank_point,prob_highest,median_rank_draws
+hospitalisation_H2_v3,Hospitalisation,DM,1.8872848281581232,6,0,6
+hospitalisation_H2_v3,Hospitalisation,HTN,1.6387613139881152,7,0,7
+hospitalisation_H2_v3,Hospitalisation,CKD,2.983301324867682,4,0,4
+hospitalisation_H2_v3,Hospitalisation,DM+HTN,2.253305780146379,5,0,5
+hospitalisation_H2_v3,Hospitalisation,DM+CKD,3.839323774735349,3,0.038,3
+hospitalisation_H2_v3,Hospitalisation,HTN+CKD,4.241576823793554,2,0.03375,2
+hospitalisation_H2_v3,Hospitalisation,DM+HTN+CKD,5.724067699971388,1,0.92825,1
+mortality_H0_84d_v3,Death within 84 days,DM,4.045096610812809,6,0,6
+mortality_H0_84d_v3,Death within 84 days,HTN,2.6855927651201252,7,0,7
+mortality_H0_84d_v3,Death within 84 days,CKD,8.82257025947615,4,0.00275,4
+mortality_H0_84d_v3,Death within 84 days,DM+HTN,5.291205330355959,5,0,5
+mortality_H0_84d_v3,Death within 84 days,DM+CKD,10.554669831723041,3,0.07675,3
+mortality_H0_84d_v3,Death within 84 days,HTN+CKD,13.715699132739084,2,0.04625,2
+mortality_H0_84d_v3,Death within 84 days,DM+HTN+CKD,22.116564790371715,1,0.87425,1

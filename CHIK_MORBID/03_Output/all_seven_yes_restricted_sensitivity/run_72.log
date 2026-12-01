@@ -1,0 +1,173 @@
+[72 13:02:08] reconciliation: 58 / 58 passed
+[72 13:02:08] fitting H2_restricted_all7 (n = 775451, events = 25342)
+[72 13:02:16] fitting H0_restricted_all7 (n = 983151, events = 1050)
+   outcome                                        check pass
+1     hosp                 Formula identical to primary TRUE
+2     hosp            Coefficient names/order identical TRUE
+3     hosp  core_profile levels identical (8, ref None) TRUE
+4     hosp                         sex levels identical TRUE
+5     hosp                        year levels identical TRUE
+6     hosp                       state levels identical TRUE
+7     hosp Smooth classes, labels, basis dims identical TRUE
+8     hosp          binomial-logit bam, fREML, discrete TRUE
+9     hosp              No non-core covariates in model TRUE
+10   death                 Formula identical to primary TRUE
+11   death            Coefficient names/order identical TRUE
+12   death  core_profile levels identical (8, ref None) TRUE
+13   death                         sex levels identical TRUE
+14   death                        year levels identical TRUE
+15   death                       state levels identical TRUE
+16   death Smooth classes, labels, basis dims identical TRUE
+17   death          binomial-logit bam, fREML, discrete TRUE
+18   death              No non-core covariates in model TRUE
+  analysis                            model_id           n      events
+1 Primary (script 62)                 hospitalisation_H2 776072 25363 
+2 Primary (script 62)                 mortality_H0       983947  1050 
+3 Restricted (all-seven-yes excluded) H2_restricted_all7 775451 25342 
+4 Restricted (all-seven-yes excluded) H0_restricted_all7 983151  1050 
+  converged n_warnings aic       total_edf vcov_positive_definite
+1 TRUE      1          204302.08 81.89461  TRUE                  
+2 TRUE      0           13738.63 43.62678  TRUE                  
+3 TRUE      1          204087.41 80.81206  TRUE                  
+4 TRUE      0           13722.27 43.61493  TRUE                  
+  smooth_edf        
+1 25.72; 6.84; 32.33
+2 18.27; 8.36       
+3 25.72; 6.65; 31.44
+4 18.25; 8.36       
+[72 13:02:24] standardising B (primary model, restricted target) hosp
+[72 13:04:02] standardising C (restricted model, restricted target) hosp
+[72 13:05:40] standardising B (primary model, restricted target) death
+[72 13:06:38] standardising C (restricted model, restricted target) death
+# A tibble: 5 × 4
+  check                                      n max_abs_diff pass 
+  <chr>                                  <int>        <dbl> <lgl>
+1 A overall risks/CIs = primary CSV         16     9.54e-18 TRUE 
+2 A overall RRs/CIs = primary CSV           16     1.78e-15 TRUE 
+3 A age-specific risks/RRs = primary CSV    80     3.55e-15 TRUE 
+4 A within-count RD/CI = primary CSV        12     2.22e-16 TRUE 
+5 A support counts = primary                16     0        TRUE 
+  outcome model n_target n_restricted_cohort
+1    hosp     B   775451              775451
+2    hosp     C   775451              775451
+3   death     B   983151              983151
+4   death     C   983151              983151
+  max_abs_point_overall_minus_weighted_age
+1                             1.665335e-16
+2                             1.110223e-16
+3                             1.561251e-17
+4                             1.301043e-17
+  max_abs_draw_overall_minus_weighted_age all_in_0_1 any_nonfinite
+1                            6.383782e-16       TRUE         FALSE
+2                            8.326673e-16       TRUE         FALSE
+3                            6.245005e-17       TRUE         FALSE
+4                            9.367507e-17       TRUE         FALSE
+  age_groups_partition_target max_rel_diff_weighted_vs_individual_C
+1                        TRUE                          2.220446e-16
+2                        TRUE                          2.220446e-16
+3                        TRUE                          2.220446e-16
+4                        TRUE                          2.220446e-16
+  same_target_B_C
+1            TRUE
+2            TRUE
+3            TRUE
+4            TRUE
+   outcome_code core_profile n_events_C  rr_A  rr_B  rr_C
+1          hosp         None      20134  1.00  1.00  1.00
+2          hosp           DM        598  1.78  1.78  1.78
+3          hosp          HTN       2756  1.49  1.49  1.49
+4          hosp          CKD        124  2.86  2.86  2.87
+5          hosp       DM+HTN       1447  2.05  2.05  2.06
+6          hosp       DM+CKD         27  3.22  3.22  3.28
+7          hosp      HTN+CKD        131  3.66  3.66  3.70
+8          hosp   DM+HTN+CKD        125  2.86  2.86  5.22
+9         death         None        522  1.00  1.00  1.00
+10        death           DM         53  3.84  3.84  3.87
+11        death          HTN        228  2.52  2.52  2.55
+12        death          CKD         12  7.99  7.99  8.04
+13        death       DM+HTN        181  5.04  5.04  5.10
+14        death       DM+CKD          4  9.89  9.89 10.01
+15        death      HTN+CKD         22 12.58 12.58 12.75
+16        death   DM+HTN+CKD         28 16.00 16.00 21.73
+   rr_pct_change_B_vs_A_target rr_pct_change_C_vs_B_refit
+1                     0.000000                     0.0000
+2                     0.002409                     0.0973
+3                     0.002435                     0.0799
+4                     0.004301                     0.1558
+5                     0.002308                     0.3947
+6                     0.004067                     2.0069
+7                     0.005547                     1.0589
+8                     0.008999                    82.5584
+9                     0.000000                     0.0000
+10                   -0.000247                     0.8223
+11                   -0.000135                     1.0639
+12                   -0.000575                     0.6038
+13                   -0.000345                     1.2174
+14                   -0.000716                     1.2332
+15                   -0.000910                     1.3105
+16                   -0.001146                    35.8449
+   rr_pct_change_C_vs_A_overall risk_diff_pp_C_minus_A
+1                        0.0000              -0.000112
+2                        0.0997               0.005057
+3                        0.0823               0.003459
+4                        0.1601               0.013266
+5                        0.3970               0.023880
+6                        2.0110               0.191266
+7                        1.0645               0.115131
+8                       82.5748               6.996868
+9                        0.0000              -0.000146
+10                       0.8220               0.001580
+11                       1.0638               0.001448
+12                       0.6032               0.002102
+13                       1.2171               0.003421
+14                       1.2325               0.006818
+15                       1.3096               0.009332
+16                      35.8433               0.386275
+   outcome_code                            metric                A
+1          hosp          highest_point_rr_profile          HTN+CKD
+2          hosp              prob_htn_ckd_highest            0.642
+3          hosp           prob_dm_htn_ckd_highest          0.03025
+4          hosp                      rank_htn_ckd                1
+5          hosp                   rank_dm_htn_ckd                4
+6          hosp       nonref_rr_ci_excludes_1_of7                7
+7          hosp within_count_rd_ci_excludes_0_of6                4
+8          hosp   ckd_pairs_higher_point_risk_of4                4
+9          hosp       min_prob_ckd_profile_higher          0.97175
+10         hosp             min_rr_ckd_containing 2.85970099138371
+11         hosp                    max_rr_non_ckd 2.04956322445906
+12        death          highest_point_rr_profile       DM+HTN+CKD
+13        death              prob_htn_ckd_highest           0.1685
+14        death           prob_dm_htn_ckd_highest            0.664
+15        death                      rank_htn_ckd                2
+16        death                   rank_dm_htn_ckd                1
+17        death       nonref_rr_ci_excludes_1_of7                7
+18        death within_count_rd_ci_excludes_0_of6                4
+19        death   ckd_pairs_higher_point_risk_of4                4
+20        death       min_prob_ckd_profile_higher          0.90525
+21        death             min_rr_ckd_containing 7.99023107242256
+22        death                    max_rr_non_ckd 5.03781079284969
+                  B                C
+1           HTN+CKD       DM+HTN+CKD
+2             0.642             0.03
+3           0.03025           0.9235
+4                 1                2
+5                 4                1
+6                 7                7
+7                 4                4
+8                 4                4
+9           0.97175           0.9745
+10  2.8599583228164 2.86795986680763
+11 2.04961053706267 2.05769945328068
+12       DM+HTN+CKD       DM+HTN+CKD
+13           0.1685          0.02925
+14            0.664            0.907
+15                2                2
+16                1                1
+17                7                7
+18                4                4
+19                4                4
+20          0.90525          0.91425
+21 7.99018513898668 8.03843015272268
+22 5.03779342251105 5.09912391484434
+[72 13:07:43] age curves
+[72 13:10:09] done (8.4 min)

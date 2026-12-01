@@ -1,0 +1,325 @@
+cohort,variable,group,state,n,events,pct_of_group,crude_risk_pct,pct_of_key_in_cohort
+Core-3 eligible cohort,state,Neither pattern,AC,919,NA,0.08563534624541655,NA,99.8913043478261
+Core-3 eligible cohort,state,Neither pattern,AL,18450,NA,1.719229747799712,NA,99.95124329595319
+Core-3 eligible cohort,state,Neither pattern,AM,811,NA,0.07557156235585726,NA,100
+Core-3 eligible cohort,state,Neither pattern,AP,861,NA,0.08023072156398656,NA,99.65277777777777
+Core-3 eligible cohort,state,Neither pattern,BA,85488,NA,7.966044047691153,NA,99.82950697153
+Core-3 eligible cohort,state,Neither pattern,CE,166625,NA,15.526648061090896,NA,99.86454980791245
+Core-3 eligible cohort,state,Neither pattern,DF,1896,NA,0.1766753171722631,NA,99.89462592202318
+Core-3 eligible cohort,state,Neither pattern,ES,28324,NA,2.639320508221086,NA,99.94706940964748
+Core-3 eligible cohort,state,Neither pattern,GO,19775,NA,1.8426974668151386,NA,99.85356493637649
+Core-3 eligible cohort,state,Neither pattern,MA,12236,NA,1.1401894414134026,NA,99.94282447112636
+Core-3 eligible cohort,state,Neither pattern,MG,297171,NA,27.69134002077985,NA,99.89646327976092
+Core-3 eligible cohort,state,Neither pattern,MS,11796,NA,1.0991888403818646,NA,99.94916115912557
+Core-3 eligible cohort,state,Neither pattern,MT,84520,NA,7.87584272542177,NA,99.91252334680946
+Core-3 eligible cohort,state,Neither pattern,PA,17518,NA,1.6323830201601819,NA,99.880266833913
+Core-3 eligible cohort,state,Neither pattern,PB,33747,NA,3.1446529159347905,NA,99.84024141297594
+Core-3 eligible cohort,state,Neither pattern,PE,43691,NA,4.071266499247546,NA,99.83547745812673
+Core-3 eligible cohort,state,Neither pattern,PI,21129,NA,1.96886749817128,NA,99.91488154348134
+Core-3 eligible cohort,state,Neither pattern,PR,8420,NA,0.7846024106489743,NA,99.9406528189911
+Core-3 eligible cohort,state,Neither pattern,RJ,124275,NA,11.580340211805378,NA,99.58890277911338
+Core-3 eligible cohort,state,Neither pattern,RN,23162,NA,2.158308911573817,NA,99.92665775055006
+Core-3 eligible cohort,state,Neither pattern,RO,4825,NA,0.44960886358447755,NA,99.93786246893123
+Core-3 eligible cohort,state,Neither pattern,RR,4221,NA,0.3933262203502756,NA,99.8816848083294
+Core-3 eligible cohort,state,Neither pattern,RS,844,NA,0.0786466074332226,NA,99.76359338061465
+Core-3 eligible cohort,state,Neither pattern,SC,965,NA,0.08992177271689551,NA,99.89648033126294
+Core-3 eligible cohort,state,Neither pattern,SE,13529,NA,1.2606752985356262,NA,99.88187523071244
+Core-3 eligible cohort,state,Neither pattern,SP,35940,NA,3.3490036388033415,NA,99.78344161252707
+Core-3 eligible cohort,state,Neither pattern,TO,12017,NA,1.1197823240817961,NA,99.91685374573875
+Core-3 eligible cohort,state,All-seven-positive only,AC,1,NA,0.12610340479192939,NA,0.10869565217391304
+Core-3 eligible cohort,state,All-seven-positive only,AL,7,NA,0.8827238335435057,NA,0.037921880925293895
+Core-3 eligible cohort,state,All-seven-positive only,AM,0,NA,0,NA,0
+Core-3 eligible cohort,state,All-seven-positive only,AP,2,NA,0.25220680958385877,NA,0.23148148148148148
+Core-3 eligible cohort,state,All-seven-positive only,BA,71,NA,8.953341740226985,NA,0.08291099329705491
+Core-3 eligible cohort,state,All-seven-positive only,CE,151,NA,19.041614123581336,NA,0.09049990710274436
+Core-3 eligible cohort,state,All-seven-positive only,DF,2,NA,0.25220680958385877,NA,0.1053740779768177
+Core-3 eligible cohort,state,All-seven-positive only,ES,1,NA,0.12610340479192939,NA,0.0035287060235011823
+Core-3 eligible cohort,state,All-seven-positive only,GO,26,NA,3.278688524590164,NA,0.13128660876590587
+Core-3 eligible cohort,state,All-seven-positive only,MA,4,NA,0.5044136191677175,NA,0.03267173078493833
+Core-3 eligible cohort,state,All-seven-positive only,MG,202,NA,25.472887767969734,NA,0.06790395288406913
+Core-3 eligible cohort,state,All-seven-positive only,MS,5,NA,0.6305170239596469,NA,0.04236570072869005
+Core-3 eligible cohort,state,All-seven-positive only,MT,56,NA,7.061790668348046,NA,0.06619854836040381
+Core-3 eligible cohort,state,All-seven-positive only,PA,17,NA,2.1437578814627996,NA,0.09692684873710018
+Core-3 eligible cohort,state,All-seven-positive only,PB,16,NA,2.01765447667087,NA,0.047335877636756306
+Core-3 eligible cohort,state,All-seven-positive only,PE,40,NA,5.044136191677175,NA,0.09140141215181774
+Core-3 eligible cohort,state,All-seven-positive only,PI,15,NA,1.8915510718789408,NA,0.07093204709887928
+Core-3 eligible cohort,state,All-seven-positive only,PR,4,NA,0.5044136191677175,NA,0.04747774480712166
+Core-3 eligible cohort,state,All-seven-positive only,RJ,96,NA,12.105926860025221,NA,0.07693047408404655
+Core-3 eligible cohort,state,All-seven-positive only,RN,16,NA,2.01765447667087,NA,0.06902799948229
+Core-3 eligible cohort,state,All-seven-positive only,RO,3,NA,0.37831021437578816,NA,0.06213753106876554
+Core-3 eligible cohort,state,All-seven-positive only,RR,5,NA,0.6305170239596469,NA,0.11831519167061051
+Core-3 eligible cohort,state,All-seven-positive only,RS,2,NA,0.25220680958385877,NA,0.2364066193853428
+Core-3 eligible cohort,state,All-seven-positive only,SC,1,NA,0.12610340479192939,NA,0.10351966873706005
+Core-3 eligible cohort,state,All-seven-positive only,SE,14,NA,1.7654476670870114,NA,0.10335917312661498
+Core-3 eligible cohort,state,All-seven-positive only,SP,28,NA,3.530895334174023,NA,0.07773890832361598
+Core-3 eligible cohort,state,All-seven-positive only,TO,8,NA,1.008827238335435,NA,0.06651700340899643
+Core-3 eligible cohort,state,All-fourteen-positive only,AC,0,NA,0,NA,0
+Core-3 eligible cohort,state,All-fourteen-positive only,AL,1,NA,0.13054830287206268,NA,0.005417411560756271
+Core-3 eligible cohort,state,All-fourteen-positive only,AM,0,NA,0,NA,0
+Core-3 eligible cohort,state,All-fourteen-positive only,AP,1,NA,0.13054830287206268,NA,0.11574074074074074
+Core-3 eligible cohort,state,All-fourteen-positive only,BA,74,NA,9.660574412532638,NA,0.08641427470397273
+Core-3 eligible cohort,state,All-fourteen-positive only,CE,37,NA,4.830287206266319,NA,0.022175473925838022
+Core-3 eligible cohort,state,All-fourteen-positive only,DF,0,NA,0,NA,0
+Core-3 eligible cohort,state,All-fourteen-positive only,ES,14,NA,1.8276762402088773,NA,0.04940188432901655
+Core-3 eligible cohort,state,All-fourteen-positive only,GO,2,NA,0.26109660574412535,NA,0.010098969905069683
+Core-3 eligible cohort,state,All-fourteen-positive only,MA,2,NA,0.26109660574412535,NA,0.016335865392469166
+Core-3 eligible cohort,state,All-fourteen-positive only,MG,97,NA,12.663185378590079,NA,0.03260734371165696
+Core-3 eligible cohort,state,All-fourteen-positive only,MS,1,NA,0.13054830287206268,NA,0.00847314014573801
+Core-3 eligible cohort,state,All-fourteen-positive only,MT,12,NA,1.566579634464752,NA,0.014185403220086532
+Core-3 eligible cohort,state,All-fourteen-positive only,PA,3,NA,0.391644908616188,NA,0.017104738012429444
+Core-3 eligible cohort,state,All-fourteen-positive only,PB,33,NA,4.308093994778068,NA,0.0976302476258099
+Core-3 eligible cohort,state,All-fourteen-positive only,PE,27,NA,3.524804177545692,NA,0.06169595320247698
+Core-3 eligible cohort,state,All-fourteen-positive only,PI,3,NA,0.391644908616188,NA,0.014186409419775855
+Core-3 eligible cohort,state,All-fourteen-positive only,PR,1,NA,0.13054830287206268,NA,0.011869436201780416
+Core-3 eligible cohort,state,All-fourteen-positive only,RJ,408,NA,53.26370757180157,NA,0.3269545148571978
+Core-3 eligible cohort,state,All-fourteen-positive only,RN,1,NA,0.13054830287206268,NA,0.004314249967643125
+Core-3 eligible cohort,state,All-fourteen-positive only,RO,0,NA,0,NA,0
+Core-3 eligible cohort,state,All-fourteen-positive only,RR,0,NA,0,NA,0
+Core-3 eligible cohort,state,All-fourteen-positive only,RS,0,NA,0,NA,0
+Core-3 eligible cohort,state,All-fourteen-positive only,SC,0,NA,0,NA,0
+Core-3 eligible cohort,state,All-fourteen-positive only,SE,0,NA,0,NA,0
+Core-3 eligible cohort,state,All-fourteen-positive only,SP,49,NA,6.396866840731071,NA,0.13604308956632793
+Core-3 eligible cohort,state,All-fourteen-positive only,TO,0,NA,0,NA,0
+Core-3 eligible cohort,state,Both patterns,AC,0,NA,0,NA,0
+Core-3 eligible cohort,state,Both patterns,AL,1,NA,1.2195121951219512,NA,0.005417411560756271
+Core-3 eligible cohort,state,Both patterns,AM,0,NA,0,NA,0
+Core-3 eligible cohort,state,Both patterns,AP,0,NA,0,NA,0
+Core-3 eligible cohort,state,Both patterns,BA,1,NA,1.2195121951219512,NA,0.0011677604689726043
+Core-3 eligible cohort,state,Both patterns,CE,38,NA,46.34146341463415,NA,0.02277481105896878
+Core-3 eligible cohort,state,Both patterns,DF,0,NA,0,NA,0
+Core-3 eligible cohort,state,Both patterns,ES,0,NA,0,NA,0
+Core-3 eligible cohort,state,Both patterns,GO,1,NA,1.2195121951219512,NA,0.005049484952534842
+Core-3 eligible cohort,state,Both patterns,MA,1,NA,1.2195121951219512,NA,0.008167932696234583
+Core-3 eligible cohort,state,Both patterns,MG,9,NA,10.975609756097562,NA,0.0030254236433496146
+Core-3 eligible cohort,state,Both patterns,MS,0,NA,0,NA,0
+Core-3 eligible cohort,state,Both patterns,MT,6,NA,7.317073170731708,NA,0.007092701610043266
+Core-3 eligible cohort,state,Both patterns,PA,1,NA,1.2195121951219512,NA,0.005701579337476481
+Core-3 eligible cohort,state,Both patterns,PB,5,NA,6.097560975609756,NA,0.014792461761486346
+Core-3 eligible cohort,state,Both patterns,PE,5,NA,6.097560975609756,NA,0.011425176518977218
+Core-3 eligible cohort,state,Both patterns,PI,0,NA,0,NA,0
+Core-3 eligible cohort,state,Both patterns,PR,0,NA,0,NA,0
+Core-3 eligible cohort,state,Both patterns,RJ,9,NA,10.975609756097562,NA,0.007212231945379364
+Core-3 eligible cohort,state,Both patterns,RN,0,NA,0,NA,0
+Core-3 eligible cohort,state,Both patterns,RO,0,NA,0,NA,0
+Core-3 eligible cohort,state,Both patterns,RR,0,NA,0,NA,0
+Core-3 eligible cohort,state,Both patterns,RS,0,NA,0,NA,0
+Core-3 eligible cohort,state,Both patterns,SC,0,NA,0,NA,0
+Core-3 eligible cohort,state,Both patterns,SE,2,NA,2.4390243902439024,NA,0.014765596160944998
+Core-3 eligible cohort,state,Both patterns,SP,1,NA,1.2195121951219512,NA,0.0027763895829862844
+Core-3 eligible cohort,state,Both patterns,TO,2,NA,2.4390243902439024,NA,0.016629250852249106
+Hospitalisation cohort,state,Neither pattern,AC,775,59,0.09997394227569072,7.612903225806452,99.87113402061856
+Hospitalisation cohort,state,Neither pattern,AL,15785,509,2.03624345654423,3.2245802977510296,99.97466590664386
+Hospitalisation cohort,state,Neither pattern,AM,698,155,0.09004104736571887,22.206303724928368,100
+Hospitalisation cohort,state,Neither pattern,AP,724,149,0.0933950118807743,20.58011049723757,99.58734525447042
+Hospitalisation cohort,state,Neither pattern,BA,51787,1894,6.680452320814446,3.6572885086990943,99.77073941355528
+Hospitalisation cohort,state,Neither pattern,CE,94554,2565,12.197336952175046,2.712735579668761,99.84055752072224
+Hospitalisation cohort,state,Neither pattern,DF,461,86,0.05946837082463668,18.655097613882862,99.56803455723542
+Hospitalisation cohort,state,Neither pattern,ES,27265,780,3.5171477885763966,2.860810562992848,99.95600689225354
+Hospitalisation cohort,state,Neither pattern,GO,16289,531,2.1012587686822273,3.2598686229971148,99.92025518341308
+Hospitalisation cohort,state,Neither pattern,MA,10688,1634,1.3787374129581709,15.28817365269461,99.9532404376695
+Hospitalisation cohort,state,Neither pattern,MG,224793,4481,28.997990201263672,1.9933894738715174,99.90844403752905
+Hospitalisation cohort,state,Neither pattern,MS,7504,479,0.9680057584990751,6.383262260127932,99.93341323744839
+Hospitalisation cohort,state,Neither pattern,MT,66140,1916,8.531969731760238,2.896885394617478,99.90182010422174
+Hospitalisation cohort,state,Neither pattern,PA,13294,722,1.7149078562748805,5.431021513464721,99.86478365384616
+Hospitalisation cohort,state,Neither pattern,PB,19740,970,2.5464330587382387,4.913880445795339,99.83815496661946
+Hospitalisation cohort,state,Neither pattern,PE,21939,935,2.830101057530811,4.261816855827521,99.90437158469945
+Hospitalisation cohort,state,Neither pattern,PI,17397,1068,2.2441892564776666,6.13898948094499,99.91385251550655
+Hospitalisation cohort,state,Neither pattern,PR,7735,534,0.9978044432289906,6.903684550743375,99.93540051679587
+Hospitalisation cohort,state,Neither pattern,RJ,106970,2072,13.798984006749208,1.9369916799102551,99.91500172798685
+Hospitalisation cohort,state,Neither pattern,RN,11354,931,1.4646505039976676,8.199753390875463,99.93838570548367
+Hospitalisation cohort,state,Neither pattern,RO,4137,235,0.5336673537993968,5.680444766739183,99.95167914955303
+Hospitalisation cohort,state,Neither pattern,RR,3299,286,0.42556649750645636,8.669293725371325,99.87889797154102
+Hospitalisation cohort,state,Neither pattern,RS,784,56,0.10113492999244068,7.142857142857143,99.87261146496816
+Hospitalisation cohort,state,Neither pattern,SC,890,47,0.11480878532305128,5.280898876404494,99.88776655443323
+Hospitalisation cohort,state,Neither pattern,SE,9266,562,1.1953013537116777,6.065184545650766,99.88142718551256
+Hospitalisation cohort,state,Neither pattern,SP,31417,1305,4.05275012190371,4.153802081675526,99.77451727642277
+Hospitalisation cohort,state,Neither pattern,TO,9517,373,1.227680011145482,3.919302301145319,99.9474900231044
+Hospitalisation cohort,state,All-seven-positive only,AC,1,0,0.1763668430335097,0,0.12886597938144329
+Hospitalisation cohort,state,All-seven-positive only,AL,2,0,0.3527336860670194,0,0.012667046678067008
+Hospitalisation cohort,state,All-seven-positive only,AM,0,0,0,NA,0
+Hospitalisation cohort,state,All-seven-positive only,AP,2,0,0.3527336860670194,0,0.2751031636863824
+Hospitalisation cohort,state,All-seven-positive only,BA,54,0,9.523809523809524,0,0.10403421569760721
+Hospitalisation cohort,state,All-seven-positive only,CE,91,0,16.049382716049383,0,0.09608785175017158
+Hospitalisation cohort,state,All-seven-positive only,DF,2,0,0.3527336860670194,0,0.4319654427645788
+Hospitalisation cohort,state,All-seven-positive only,ES,0,0,0,NA,0
+Hospitalisation cohort,state,All-seven-positive only,GO,12,1,2.1164021164021163,8.333333333333334,0.0736105999263894
+Hospitalisation cohort,state,All-seven-positive only,MA,3,0,0.5291005291005291,0,0.02805573739829795
+Hospitalisation cohort,state,All-seven-positive only,MG,162,5,28.571428571428573,3.0864197530864197,0.07200032000142223
+Hospitalisation cohort,state,All-seven-positive only,MS,4,1,0.7054673721340388,25,0.05326941004128379
+Hospitalisation cohort,state,All-seven-positive only,MT,48,2,8.465608465608465,4.166666666666667,0.0725020768824107
+Hospitalisation cohort,state,All-seven-positive only,PA,15,0,2.6455026455026456,0,0.11268028846153846
+Hospitalisation cohort,state,All-seven-positive only,PB,11,1,1.9400352733686066,9.090909090909092,0.05563423022455998
+Hospitalisation cohort,state,All-seven-positive only,PE,18,1,3.1746031746031744,5.555555555555555,0.08196721311475409
+Hospitalisation cohort,state,All-seven-positive only,PI,12,3,2.1164021164021163,25,0.06891798759476224
+Hospitalisation cohort,state,All-seven-positive only,PR,4,0,0.7054673721340388,0,0.05167958656330749
+Hospitalisation cohort,state,All-seven-positive only,RJ,72,1,12.698412698412698,1.3888888888888888,0.06725138005436153
+Hospitalisation cohort,state,All-seven-positive only,RN,7,0,1.2345679012345678,0,0.061614294516327786
+Hospitalisation cohort,state,All-seven-positive only,RO,2,0,0.3527336860670194,0,0.048320850446967864
+Hospitalisation cohort,state,All-seven-positive only,RR,4,1,0.7054673721340388,25,0.12110202845897669
+Hospitalisation cohort,state,All-seven-positive only,RS,1,1,0.1763668430335097,100,0.12738853503184713
+Hospitalisation cohort,state,All-seven-positive only,SC,1,0,0.1763668430335097,0,0.1122334455667789
+Hospitalisation cohort,state,All-seven-positive only,SE,9,0,1.5873015873015872,0,0.09701412094427078
+Hospitalisation cohort,state,All-seven-positive only,SP,25,0,4.409171075837743,0,0.07939532520325203
+Hospitalisation cohort,state,All-seven-positive only,TO,5,0,0.8818342151675485,0,0.05250997689561017
+Hospitalisation cohort,state,All-fourteen-positive only,AC,0,0,0,NA,0
+Hospitalisation cohort,state,All-fourteen-positive only,AL,1,0,0.40160642570281124,0,0.006333523339033504
+Hospitalisation cohort,state,All-fourteen-positive only,AM,0,0,0,NA,0
+Hospitalisation cohort,state,All-fourteen-positive only,AP,1,0,0.40160642570281124,0,0.1375515818431912
+Hospitalisation cohort,state,All-fourteen-positive only,BA,64,0,25.70281124497992,0,0.1232998111971641
+Hospitalisation cohort,state,All-fourteen-positive only,CE,27,0,10.843373493975903,0,0.028509582387413548
+Hospitalisation cohort,state,All-fourteen-positive only,DF,0,0,0,NA,0
+Hospitalisation cohort,state,All-fourteen-positive only,ES,12,1,4.819277108433735,8.333333333333334,0.043993107746453056
+Hospitalisation cohort,state,All-fourteen-positive only,GO,1,0,0.40160642570281124,0,0.00613421666053245
+Hospitalisation cohort,state,All-fourteen-positive only,MA,2,0,0.8032128514056225,0,0.018703824932198635
+Hospitalisation cohort,state,All-fourteen-positive only,MG,40,1,16.06425702811245,2.5,0.017777856790474625
+Hospitalisation cohort,state,All-fourteen-positive only,MS,1,0,0.40160642570281124,0,0.013317352510320948
+Hospitalisation cohort,state,All-fourteen-positive only,MT,11,0,4.417670682730924,0,0.01661505928555245
+Hospitalisation cohort,state,All-fourteen-positive only,PA,3,0,1.2048192771084338,0,0.022536057692307692
+Hospitalisation cohort,state,All-fourteen-positive only,PB,18,3,7.228915662650603,16.666666666666668,0.0910378312765527
+Hospitalisation cohort,state,All-fourteen-positive only,PE,2,0,0.8032128514056225,0,0.009107468123861567
+Hospitalisation cohort,state,All-fourteen-positive only,PI,3,0,1.2048192771084338,0,0.01722949689869056
+Hospitalisation cohort,state,All-fourteen-positive only,PR,1,0,0.40160642570281124,0,0.012919896640826873
+Hospitalisation cohort,state,All-fourteen-positive only,RJ,17,2,6.827309236947791,11.764705882352942,0.015878798068390917
+Hospitalisation cohort,state,All-fourteen-positive only,RN,0,0,0,NA,0
+Hospitalisation cohort,state,All-fourteen-positive only,RO,0,0,0,NA,0
+Hospitalisation cohort,state,All-fourteen-positive only,RR,0,0,0,NA,0
+Hospitalisation cohort,state,All-fourteen-positive only,RS,0,0,0,NA,0
+Hospitalisation cohort,state,All-fourteen-positive only,SC,0,0,0,NA,0
+Hospitalisation cohort,state,All-fourteen-positive only,SE,0,0,0,NA,0
+Hospitalisation cohort,state,All-fourteen-positive only,SP,45,1,18.072289156626507,2.2222222222222223,0.14291158536585366
+Hospitalisation cohort,state,All-fourteen-positive only,TO,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,AC,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,AL,1,0,1.8518518518518519,0,0.006333523339033504
+Hospitalisation cohort,state,Both patterns,AM,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,AP,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,BA,1,0,1.8518518518518519,0,0.001926559549955689
+Hospitalisation cohort,state,Both patterns,CE,33,3,61.111111111111114,9.090909090909092,0.034845045140172115
+Hospitalisation cohort,state,Both patterns,DF,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,ES,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,GO,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,MA,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,MG,4,0,7.407407407407407,0,0.0017777856790474624
+Hospitalisation cohort,state,Both patterns,MS,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,MT,6,0,11.11111111111111,0,0.009062759610301337
+Hospitalisation cohort,state,Both patterns,PA,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,PB,3,0,5.555555555555555,0,0.01517297187942545
+Hospitalisation cohort,state,Both patterns,PE,1,1,1.8518518518518519,100,0.004553734061930784
+Hospitalisation cohort,state,Both patterns,PI,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,PR,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,RJ,2,0,3.7037037037037037,0,0.0018680938903989314
+Hospitalisation cohort,state,Both patterns,RN,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,RO,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,RR,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,RS,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,SC,0,0,0,NA,0
+Hospitalisation cohort,state,Both patterns,SE,2,0,3.7037037037037037,0,0.021558693543171283
+Hospitalisation cohort,state,Both patterns,SP,1,0,1.8518518518518519,0,0.0031758130081300812
+Hospitalisation cohort,state,Both patterns,TO,0,0,0,NA,0
+Mortality cohort,state,Neither pattern,AC,892,0,0.09079545778418367,0,99.88801791713325
+Mortality cohort,state,Neither pattern,AL,18079,10,1.8402366382065658,0.05531279384921733,99.95576933709295
+Mortality cohort,state,Neither pattern,AM,765,1,0.07786830179921582,0.13071895424836602,100
+Mortality cohort,state,Neither pattern,AP,753,1,0.07664683824158106,0.13280212483399734,99.73509933774834
+Mortality cohort,state,Neither pattern,BA,74482,45,7.581420724979337,0.060417282027872506,99.82710324214928
+Mortality cohort,state,Neither pattern,CE,162934,237,16.584828608305138,0.14545766997680043,99.86454598388036
+Mortality cohort,state,Neither pattern,DF,558,1,0.056798055430016245,0.17921146953405018,99.64285714285714
+Mortality cohort,state,Neither pattern,ES,27267,13,2.775470568835579,0.0476766787692082,99.94501869364416
+Mortality cohort,state,Neither pattern,GO,18631,44,1.8964239618577647,0.23616553056733403,99.91955379169795
+Mortality cohort,state,Neither pattern,MA,11255,18,1.1456310284316,0.15992892047978677,99.94671876387532
+Mortality cohort,state,Neither pattern,MG,281877,222,28.691873602951055,0.07875775604252919,99.90182666203563
+Mortality cohort,state,Neither pattern,MS,10840,22,1.103388747063398,0.2029520295202952,99.95389580451821
+Mortality cohort,state,Neither pattern,MT,78948,101,8.036008745679073,0.12793230987485432,99.91014819220693
+Mortality cohort,state,Neither pattern,PA,15910,7,1.6194571001640832,0.04399748585795098,99.8932630124945
+Mortality cohort,state,Neither pattern,PB,30469,50,3.1013977614644532,0.16410121763103483,99.82308423156309
+Mortality cohort,state,Neither pattern,PE,41451,23,4.2192404939598624,0.05548720175629056,99.83381502890174
+Mortality cohort,state,Neither pattern,PI,17582,21,1.7896476891945263,0.11944033670799681,99.93179493008981
+Mortality cohort,state,Neither pattern,PR,8308,12,0.8456599364024641,0.14443909484833894,99.93985324191026
+Mortality cohort,state,Neither pattern,RJ,103032,110,10.487486105852032,0.10676294743380697,99.52282518401175
+Mortality cohort,state,Neither pattern,RN,16448,36,1.6742193829980416,0.2188715953307393,99.945312025278
+Mortality cohort,state,Neither pattern,RO,4440,2,0.45194151632486046,0.04504504504504504,99.95497523638001
+Mortality cohort,state,Neither pattern,RR,3980,0,0.40511874661552805,0,99.87452948557089
+Mortality cohort,state,Neither pattern,RS,737,5,0.07501822016473472,0.6784260515603799,99.86449864498645
+Mortality cohort,state,Neither pattern,SC,930,3,0.09466342571669374,0.3225806451612903,99.89258861439312
+Mortality cohort,state,Neither pattern,SE,12529,15,1.2753097428004903,0.11972224439300821,99.88042091836735
+Mortality cohort,state,Neither pattern,SP,27438,48,2.7928764245318742,0.17493986442160508,99.7346515939079
+Mortality cohort,state,Neither pattern,TO,11893,3,1.210572174245848,0.02522492222315648,99.91598756615979
+Mortality cohort,state,All-seven-positive only,AC,1,0,0.1392757660167131,0,0.11198208286674133
+Mortality cohort,state,All-seven-positive only,AL,6,0,0.8356545961002786,0,0.03317299718029524
+Mortality cohort,state,All-seven-positive only,AM,0,0,0,NA,0
+Mortality cohort,state,All-seven-positive only,AP,2,0,0.2785515320334262,0,0.26490066225165565
+Mortality cohort,state,All-seven-positive only,BA,59,0,8.217270194986073,0,0.07907681173017383
+Mortality cohort,state,All-seven-positive only,CE,148,0,20.61281337047354,0,0.09071128681315313
+Mortality cohort,state,All-seven-positive only,DF,2,0,0.2785515320334262,0,0.35714285714285715
+Mortality cohort,state,All-seven-positive only,ES,1,0,0.1392757660167131,0,0.003665420423722601
+Mortality cohort,state,All-seven-positive only,GO,12,0,1.6713091922005572,0,0.06435696664163895
+Mortality cohort,state,All-seven-positive only,MA,3,0,0.4178272980501393,0,0.026640618062339045
+Mortality cohort,state,All-seven-positive only,MG,197,0,27.43732590529248,0,0.06982002736094474
+Mortality cohort,state,All-seven-positive only,MS,4,0,0.5571030640668524,0,0.036883356385431075
+Mortality cohort,state,All-seven-positive only,MT,53,0,7.381615598885793,0,0.06707247623989167
+Mortality cohort,state,All-seven-positive only,PA,14,0,1.9498607242339834,0,0.08790104853393609
+Mortality cohort,state,All-seven-positive only,PB,16,0,2.2284122562674096,0,0.05241948694427153
+Mortality cohort,state,All-seven-positive only,PE,37,0,5.153203342618385,0,0.08911368015414259
+Mortality cohort,state,All-seven-positive only,PI,11,0,1.532033426183844,0,0.06252131408434694
+Mortality cohort,state,All-seven-positive only,PR,4,0,0.5571030640668524,0,0.04811740647179117
+Mortality cohort,state,All-seven-positive only,RJ,83,0,11.559888579387186,0,0.08017309661341113
+Mortality cohort,state,All-seven-positive only,RN,9,0,1.2534818941504178,0,0.0546879747220028
+Mortality cohort,state,All-seven-positive only,RO,2,0,0.2785515320334262,0,0.045024763619991
+Mortality cohort,state,All-seven-positive only,RR,5,0,0.6963788300835655,0,0.12547051442910917
+Mortality cohort,state,All-seven-positive only,RS,1,0,0.1392757660167131,0,0.13550135501355012
+Mortality cohort,state,All-seven-positive only,SC,1,0,0.1392757660167131,0,0.10741138560687433
+Mortality cohort,state,All-seven-positive only,SE,13,0,1.8105849582172702,0,0.10363520408163265
+Mortality cohort,state,All-seven-positive only,SP,26,0,3.6211699164345403,0,0.09450765148486061
+Mortality cohort,state,All-seven-positive only,TO,8,0,1.1142061281337048,0,0.06720994707216668
+Mortality cohort,state,All-fourteen-positive only,AC,0,0,0,NA,0
+Mortality cohort,state,All-fourteen-positive only,AL,1,0,0.13831258644536654,0,0.00552883286338254
+Mortality cohort,state,All-fourteen-positive only,AM,0,0,0,NA,0
+Mortality cohort,state,All-fourteen-positive only,AP,0,0,0,NA,0
+Mortality cohort,state,All-fourteen-positive only,BA,70,0,9.681881051175656,0,0.09381994612054523
+Mortality cohort,state,All-fourteen-positive only,CE,37,0,5.117565698478561,0,0.022677821703288283
+Mortality cohort,state,All-fourteen-positive only,DF,0,0,0,NA,0
+Mortality cohort,state,All-fourteen-positive only,ES,14,0,1.9363762102351314,0,0.05131588593211641
+Mortality cohort,state,All-fourteen-positive only,GO,2,0,0.2766251728907331,0,0.010726161106939826
+Mortality cohort,state,All-fourteen-positive only,MA,2,0,0.2766251728907331,0,0.017760412041559363
+Mortality cohort,state,All-fourteen-positive only,MG,72,0,9.95850622406639,0,0.0255179795430864
+Mortality cohort,state,All-fourteen-positive only,MS,1,0,0.13831258644536654,0,0.009220839096357769
+Mortality cohort,state,All-fourteen-positive only,MT,12,0,1.6597510373443984,0,0.015186221035447171
+Mortality cohort,state,All-fourteen-positive only,PA,2,0,0.2766251728907331,0,0.012557292647705155
+Mortality cohort,state,All-fourteen-positive only,PB,33,0,4.564315352697095,0,0.10811519182256003
+Mortality cohort,state,All-fourteen-positive only,PE,27,0,3.7344398340248963,0,0.06502890173410404
+Mortality cohort,state,All-fourteen-positive only,PI,1,0,0.13831258644536654,0,0.0056837558258497215
+Mortality cohort,state,All-fourteen-positive only,PR,1,0,0.13831258644536654,0,0.012029351617947793
+Mortality cohort,state,All-fourteen-positive only,RJ,402,0,55.601659751037346,0,0.3883082510673647
+Mortality cohort,state,All-fourteen-positive only,RN,0,0,0,NA,0
+Mortality cohort,state,All-fourteen-positive only,RO,0,0,0,NA,0
+Mortality cohort,state,All-fourteen-positive only,RR,0,0,0,NA,0
+Mortality cohort,state,All-fourteen-positive only,RS,0,0,0,NA,0
+Mortality cohort,state,All-fourteen-positive only,SC,0,0,0,NA,0
+Mortality cohort,state,All-fourteen-positive only,SE,0,0,0,NA,0
+Mortality cohort,state,All-fourteen-positive only,SP,46,0,6.36237897648686,0,0.16720584493475338
+Mortality cohort,state,All-fourteen-positive only,TO,0,0,0,NA,0
+Mortality cohort,state,Both patterns,AC,0,0,0,NA,0
+Mortality cohort,state,Both patterns,AL,1,0,1.2820512820512822,0,0.00552883286338254
+Mortality cohort,state,Both patterns,AM,0,0,0,NA,0
+Mortality cohort,state,Both patterns,AP,0,0,0,NA,0
+Mortality cohort,state,Both patterns,BA,0,0,0,NA,0
+Mortality cohort,state,Both patterns,CE,36,0,46.15384615384615,0,0.022064907603199412
+Mortality cohort,state,Both patterns,DF,0,0,0,NA,0
+Mortality cohort,state,Both patterns,ES,0,0,0,NA,0
+Mortality cohort,state,Both patterns,GO,1,0,1.2820512820512822,0,0.005363080553469913
+Mortality cohort,state,Both patterns,MA,1,0,1.2820512820512822,0,0.008880206020779682
+Mortality cohort,state,Both patterns,MG,8,0,10.256410256410257,0,0.0028353310603429333
+Mortality cohort,state,Both patterns,MS,0,0,0,NA,0
+Mortality cohort,state,Both patterns,MT,6,0,7.6923076923076925,0,0.0075931105177235855
+Mortality cohort,state,Both patterns,PA,1,0,1.2820512820512822,0,0.006278646323852577
+Mortality cohort,state,Both patterns,PB,5,0,6.410256410256411,0,0.016381089670084854
+Mortality cohort,state,Both patterns,PE,5,0,6.410256410256411,0,0.012042389210019268
+Mortality cohort,state,Both patterns,PI,0,0,0,NA,0
+Mortality cohort,state,Both patterns,PR,0,0,0,NA,0
+Mortality cohort,state,Both patterns,RJ,9,0,11.538461538461538,0,0.008693468307478315
+Mortality cohort,state,Both patterns,RN,0,0,0,NA,0
+Mortality cohort,state,Both patterns,RO,0,0,0,NA,0
+Mortality cohort,state,Both patterns,RR,0,0,0,NA,0
+Mortality cohort,state,Both patterns,RS,0,0,0,NA,0
+Mortality cohort,state,Both patterns,SC,0,0,0,NA,0
+Mortality cohort,state,Both patterns,SE,2,0,2.5641025641025643,0,0.01594387755102041
+Mortality cohort,state,Both patterns,SP,1,0,1.2820512820512822,0,0.0036349096724946385
+Mortality cohort,state,Both patterns,TO,2,0,2.5641025641025643,0,0.01680248676804167

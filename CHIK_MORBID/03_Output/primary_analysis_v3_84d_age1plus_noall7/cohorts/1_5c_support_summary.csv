@@ -1,0 +1,7 @@
+outcome,scenario,scheme,n_cells,n_nonref_cells,n_nonref_adequate,n_nonref_sparse,n_nonref_no_events,n_displayed
+Hospitalisation,A,v2,56,49,28,15,6,35
+Hospitalisation,C,v3,48,42,27,11,4,33
+Hospitalisation,D,v3,48,42,26,12,4,32
+"Mortality, 84-day",A,v2,56,49,11,12,26,18
+"Mortality, 84-day",C,v3,48,42,11,12,19,17
+"Mortality, 84-day",D,v3,48,42,11,12,19,17

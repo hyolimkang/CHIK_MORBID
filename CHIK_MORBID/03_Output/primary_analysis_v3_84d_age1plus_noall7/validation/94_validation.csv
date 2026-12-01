@@ -1,0 +1,29 @@
+script,section,check,expected,observed,pass
+94,0 inputs,"hospitalisation_H2_v3 : model and draws belong to the v3 cohort (digest) and to this fit (coef names, seed)",TRUE,TRUE,TRUE
+94,0 inputs,"mortality_H0_84d_v3 : model and draws belong to the v3 cohort (digest) and to this fit (coef names, seed)",TRUE,TRUE,TRUE
+94,1 target,"hospitalisation_H2_v3 : target = full v3 cohort, six age groups",769108 1-4|5-14|15-39|40-59|60-74|75+,769108 1-4|5-14|15-39|40-59|60-74|75+,TRUE
+94,1 target,"mortality_H0_84d_v3 : target = full v3 cohort, six age groups",975439 1-4|5-14|15-39|40-59|60-74|75+,975439 1-4|5-14|15-39|40-59|60-74|75+,TRUE
+94,2 identities,"hospitalisation_H2_v3 : overall = weighted age-specific, point and every draw (< 1e-12)",TRUE,TRUE,TRUE
+94,2 identities,"hospitalisation_H2_v3 : all probabilities in (0, 1)",1,1,TRUE
+94,2 identities,hospitalisation_H2_v3 : RR = ratio of marginal risks; RD = difference (exact),TRUE,TRUE,TRUE
+94,2 CIs,hospitalisation_H2_v3 : overall risk / RR / RD limits = quantiles of the paired draw quantities,TRUE,TRUE,TRUE
+94,2 CIs,hospitalisation_H2_v3 : age-specific risk limits = draw quantiles (all 48 cells),TRUE,TRUE,TRUE
+94,2 contrasts,"hospitalisation_H2_v3 : contrasts reconcile with the marginal risks (RD and RR, exact)",TRUE,TRUE,TRUE
+94,2 contrasts,hospitalisation_H2_v3 : contrast RD/RR limits (pointwise and simultaneous) = quantiles of paired draws; RR intervals non-degenerate,TRUE,TRUE,TRUE
+94,2 identities,hospitalisation_H2_v3 : frequency-weighted = individual-level standardisation (rel. < 1e-9),TRUE,TRUE,TRUE
+94,2 identities,"mortality_H0_84d_v3 : overall = weighted age-specific, point and every draw (< 1e-12)",TRUE,TRUE,TRUE
+94,2 identities,"mortality_H0_84d_v3 : all probabilities in (0, 1)",1,1,TRUE
+94,2 identities,mortality_H0_84d_v3 : RR = ratio of marginal risks; RD = difference (exact),TRUE,TRUE,TRUE
+94,2 CIs,mortality_H0_84d_v3 : overall risk / RR / RD limits = quantiles of the paired draw quantities,TRUE,TRUE,TRUE
+94,2 CIs,mortality_H0_84d_v3 : age-specific risk limits = draw quantiles (all 48 cells),TRUE,TRUE,TRUE
+94,2 contrasts,"mortality_H0_84d_v3 : contrasts reconcile with the marginal risks (RD and RR, exact)",TRUE,TRUE,TRUE
+94,2 contrasts,mortality_H0_84d_v3 : contrast RD/RR limits (pointwise and simultaneous) = quantiles of paired draws; RR intervals non-degenerate,TRUE,TRUE,TRUE
+94,2 identities,mortality_H0_84d_v3 : frequency-weighted = individual-level standardisation (rel. < 1e-9),TRUE,TRUE,TRUE
+94,2 shared draws,hospitalisation_H2_v3 : draw 1 of None and DM+HTN+CKD uses the same coefficient vector,TRUE,TRUE,TRUE
+94,2 shared draws,mortality_H0_84d_v3 : draw 1 of None and DM+HTN+CKD uses the same coefficient vector,TRUE,TRUE,TRUE
+94,3 support,hospitalisation_H2_v3 : age contributions sum to the overall risk (all profiles),TRUE,TRUE,TRUE
+94,3 support,mortality_H0_84d_v3 : age contributions sum to the overall risk (all profiles),TRUE,TRUE,TRUE
+94,3 support,hospitalisation_H2_v3 : >= 40 target identities (point/draw < 1e-12; probabilities valid),TRUE,TRUE,TRUE
+94,3 support,hospitalisation_H2_v3 : >= 40 age-specific estimates identical to the full-target ones (same cells),TRUE,TRUE,TRUE
+94,3 support,mortality_H0_84d_v3 : >= 40 target identities (point/draw < 1e-12; probabilities valid),TRUE,TRUE,TRUE
+94,3 support,mortality_H0_84d_v3 : >= 40 age-specific estimates identical to the full-target ones (same cells),TRUE,TRUE,TRUE

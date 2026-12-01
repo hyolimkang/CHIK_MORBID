@@ -1,0 +1,3 @@
+all7_yes,n_eligible,hosp_known,hosp_events,mort_known_84d,deaths_84d,median_age,group,pct_hosp_missing,pct_mort_missing,crude_hosp_risk_pct,crude_death84_risk_pct
+FALSE,817,648,125,738,27,65,"DM+HTN+CKD >=1 year, not all-seven",20.685434516523866,9.66952264381885,19.290123456790123,3.658536585365854
+TRUE,864,612,19,786,0,37,"DM+HTN+CKD >=1 year, all-seven-positive",29.166666666666668,9.027777777777779,3.104575163398693,0

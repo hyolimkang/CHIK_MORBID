@@ -1,0 +1,3 @@
+# Record-level flags derived from SINAN records: never commit.
+*
+!.gitignore

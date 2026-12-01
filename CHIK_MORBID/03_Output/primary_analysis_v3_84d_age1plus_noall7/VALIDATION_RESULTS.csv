@@ -1,0 +1,312 @@
+script,section,check,expected,observed,pass
+90,1 checksums,Eleven annual raw files CHIKBR15-25,"CHIKBR15.csv.zip,CHIKBR16.csv.zip,CHIKBR17.csv.zip,CHIKBR18.csv.zip,CHIKBR19.csv.zip,CHIKBR20.csv.zip,CHIKBR21.csv.zip,CHIKBR22.csv.zip,CHIKBR23.csv.zip,CHIKBR24.csv.zip,CHIKBR25.csv.zip","CHIKBR15.csv.zip,CHIKBR16.csv.zip,CHIKBR17.csv.zip,CHIKBR18.csv.zip,CHIKBR19.csv.zip,CHIKBR20.csv.zip,CHIKBR21.csv.zip,CHIKBR22.csv.zip,CHIKBR23.csv.zip,CHIKBR24.csv.zip,CHIKBR25.csv.zip",TRUE
+90,1 checksums,Historical audits 70 and 84 used identical raw files,TRUE,TRUE,TRUE
+90,1 checksums,"Raw zips identical to the v2 timing audit (script 66), all 11",11,11,TRUE
+90,1 checksums,Raw zips identical to the historical noncore-branch audits,10,10,TRUE
+90,1 checksums,Only zip differing from the historical audits,CHIKBR25.csv.zip,CHIKBR25.csv.zip,TRUE
+90,2 dictionary,"14 sign fields found, items 24-37, section 'Sinais clinicos', coded 1 = Sim / 2 = Nao",TRUE,TRUE,TRUE
+90,2 dictionary,"7 underlying-condition fields found, items 38-44, coded 1 = Sim / 2 = Nao",TRUE,TRUE,TRUE
+90,2 dictionary,Dictionary items identical to the historical audit (21 fields),24;25;26;27;28;29;30;31;32;33;34;35;36;37;38;42;41;40;39;43;44,24;25;26;27;28;29;30;31;32;33;34;35;36;37;38;42;41;40;39;43;44,TRUE
+90,3 raw fields,Rows per file identical to the historical audit (11 files),TRUE,TRUE,TRUE
+90,3 raw fields,Field availability and code counts identical to the historical readr audit (231 file x field cells),231,231,TRUE
+90,3 raw fields,Sign and condition fields absent only in CHIKBR15-16,CHIKBR15.csv.zip;CHIKBR16.csv.zip,CHIKBR15.csv.zip;CHIKBR16.csv.zip,TRUE
+90,3 raw fields,"Codes outside {1, 2, 9, blank} (21 fields): count identical to historical audit, CHIKBR21 only",82;CHIKBR21.csv.zip,82;CHIKBR21.csv.zip,TRUE
+90,3 raw fields,"Total raw rows (historical audit: 2,366,688)",2366688,2366688,TRUE
+90,4 alignment,Rows after reproduced cleaning filter = cleaned rows,2362820,2362820,TRUE
+90,4 alignment,Row-by-row alignment checks passed (of 28),25,25,TRUE
+90,5 flags,"all7_yes from raw codes = cleaned-value rule (all seven exactly 'yes'), every record",TRUE,TRUE,TRUE
+90,5 flags,all14_yes requires all fourteen fields available and recorded,TRUE,TRUE,TRUE
+90,5 flags,No flag in files without the fields (CHIKBR15-16),0,0,TRUE
+90,5 flags,Core-3 eligible records (v2),1074796,1074796,TRUE
+90,5 flags,"Records with an out-of-range code: none confirmed, none core-3 eligible, none flagged",0;0;0,0;0;0,TRUE
+90,5 historical,"All-seven-positive, cleaned file",1540,1540,TRUE
+90,5 historical,"All-seven-positive, confirmed cases",877,877,TRUE
+90,5 historical,"All-seven-positive, core-3 eligible",875,875,TRUE
+90,5 historical,"All-fourteen-positive, cleaned file",1320,1320,TRUE
+90,5 historical,"All fourteen sign fields recorded, cleaned file",1928117,1928117,TRUE
+90,5 historical,"All-fourteen-positive, core-3 eligible",848,848,TRUE
+90,5 historical,"All-fourteen-positive among all-seven-positive, cleaned file",184,184,TRUE
+90,5 historical,"Other records with all seven conditions recorded, cleaned file",1926223,1926223,TRUE
+90,5 historical,All-fourteen-positive among those other records,1136,1136,TRUE
+90,5 flags,Five-symptom rule differs from the fourteen-field rule (not substituted),TRUE,TRUE,TRUE
+90,5 flags,All-seven-positive eligible: <1 year + >=1 year = total,875,875,TRUE
+90,5 flags,Every all-seven-positive eligible record is DM+HTN+CKD,TRUE,TRUE,TRUE
+91,1.2 flag attachment,"Flag file built from this cleaned file (row count, row index, md5)",TRUE,TRUE,TRUE
+91,1.2 flag attachment,"Eligible rows aligned on exact age, sex and onset date",TRUE,TRUE,TRUE
+91,1.2 flag attachment,Flag-file decoded raw age = cleaned age (eligible rows),TRUE,TRUE,TRUE
+91,1.1 v2 cohorts,Core-3 eligible,1074796,1074796,TRUE
+91,1.1 v2 cohorts,Hospitalisation N / events,776072 25363,776072 25363,TRUE
+91,1.1 v2 cohorts,84-day mortality N / events,983946 1033,983946 1033,TRUE
+91,1.1 v2 cohorts,Unrestricted mortality N / events (sensitivity),983947 1050,983947 1050,TRUE
+91,1.1 v2 cohorts,Late chikungunya deaths reclassified as non-events / invalid timing excluded,16;1,16;1,TRUE
+91,1.1 v2 cohorts,84-day interval uses the actual onset date: chikungunya deaths with onset missing,0,0,TRUE
+91,1.1 v2 cohorts,"Year covariate = year of onset, else notification (event_date)",TRUE,TRUE,TRUE
+91,1.1 v2 cohorts,Profile cases/events identical to v2 1_3a: Hospitalisation,668110 20134;12791 598;67094 2756;1379 124;24338 1447;262 27;828 131;1270 146,668110 20134;12791 598;67094 2756;1379 124;24338 1447;262 27;828 131;1270 146,TRUE
+91,1.1 v2 cohorts,Profile cases/events identical to v2 1_3a: Death within 84 days (primary),856342 511;15302 52;79511 227;1640 12;28379 178;313 4;924 22;1535 27,856342 511;15302 52;79511 227;1640 12;28379 178;313 4;924 22;1535 27,TRUE
+91,1.2 historical,all7_yes in eligible cohort (unrestricted endpoint; N events),875,875,TRUE
+91,1.2 historical,all7_yes in hosp cohort (unrestricted endpoint; N events),621 21,621 21,TRUE
+91,1.2 historical,all7_yes in death cohort (unrestricted endpoint; N events),796 0,796 0,TRUE
+91,1.2 historical,all14_yes in eligible cohort (unrestricted endpoint; N events),848,848,TRUE
+91,1.2 historical,all14_yes in hosp cohort (unrestricted endpoint; N events),303 12,303 12,TRUE
+91,1.2 historical,all14_yes in death cohort (unrestricted endpoint; N events),801 0,801 0,TRUE
+91,1.2 flags,Every all-seven-positive record is DM+HTN+CKD: eligible,TRUE,TRUE,TRUE
+91,1.2 flags,Every all-seven-positive record is DM+HTN+CKD: hosp,TRUE,TRUE,TRUE
+91,1.2 flags,Every all-seven-positive record is DM+HTN+CKD: death84,TRUE,TRUE,TRUE
+91,1.3 restriction,Categories partition the cohort: Core-3 eligible,1074796,1074796,TRUE
+91,1.3 restriction,Categories partition the cohort: Hospitalisation,776072,776072,TRUE
+91,1.3 restriction,"Categories partition the cohort: Mortality, 84-day (primary)",983946,983946,TRUE
+91,1.3 restriction,"Categories partition the cohort: Mortality, unrestricted (sensitivity)",983947,983947,TRUE
+91,1.3 targets,Core-3 eligible after infant exclusion,1066100,1066100,TRUE
+91,1.3 targets,Core-3 eligible after both restrictions,1065236,1065236,TRUE
+91,1.3 targets,Hospitalisation after infant exclusion: N / events,769720 24153,769720 24153,TRUE
+91,1.3 targets,84-day mortality after infant exclusion: N / events,976225 992,976225 992,TRUE
+91,1.3 targets,84-day mortality: deaths among all-seven-positive records aged >= 1 year,0,0,TRUE
+91,1.3 final,"v3 cohorts = 'Neither' category (eligible, hosp, death84, death)",1065236;769108;975439;975440,1065236;769108;975439;975440,TRUE
+91,1.3 final,No infant and no all-seven-positive record in any v3 cohort,0,0,TRUE
+91,1.3 final,Outcome cohorts are subsets of the v3 eligible population (N check),TRUE,TRUE,TRUE
+91,1.3 final,v3: 84-day cohort = known-outcome cohort - invalid timing,975439,975439,TRUE
+91,1.3 final,v3: unrestricted deaths = 84-day deaths + late + invalid,1009,1009,TRUE
+91,1.3 flowchart,Core-3 = primary + infant only + all-seven only + both,1074796,1074796,TRUE
+91,1.3 flowchart,Primary = hospitalisation + hospitalisation unknown,1065236,1065236,TRUE
+91,1.3 flowchart,Primary = mortality known + unknown; known = 84-day + invalid,1065236 975440,1065236 975440,TRUE
+91,1.3 profiles,All-seven exclusion removes only DM+HTN+CKD records: Hospitalisation,DM+HTN+CKD,DM+HTN+CKD,TRUE
+91,1.3 profiles,"All-seven exclusion removes only DM+HTN+CKD records: Mortality, 84-day",DM+HTN+CKD,DM+HTN+CKD,TRUE
+91,1.3 profiles,All-seven exclusion removes only DM+HTN+CKD records: Core-3 eligible,DM+HTN+CKD,DM+HTN+CKD,TRUE
+91,1.5 support,Six age groups partition the cohort: Hospitalisation D,769108,769108,TRUE
+91,1.5 support,Six age groups partition the cohort: Hospitalisation C,769720,769720,TRUE
+91,1.5 support,"Six age groups partition the cohort: Mortality, 84-day D",975439,975439,TRUE
+91,1.5 support,"Six age groups partition the cohort: Mortality, 84-day C",976225,976225,TRUE
+91,1.5 support,No missing age group in the v3 cohorts,0,0,TRUE
+92,0 setup,Eligible cohort,1074796,1074796,TRUE
+92,0 setup,No eligible record without a detailed age band,0,0,TRUE
+92,0 setup,"Raw-code count of conditions recorded yes = cleaned count, every eligible record",TRUE,TRUE,TRUE
+92,0 setup,all7_yes = all seven cleaned statuses 'yes',TRUE,TRUE,TRUE
+92,DQ1,Bands partition the eligible cohort (each condition),"1074796,1074796,1074796,1074796,1074796,1074796,1074796","1074796,1074796,1074796,1074796,1074796,1074796,1074796",TRUE
+92,DQ1,Core-condition denominators = all records (recorded by eligibility),TRUE,TRUE,TRUE
+92,DQ2,Strata partition records with all seven recorded,1074782,1074782,TRUE
+92,DQ2,Percentages sum to 100 within each stratum,TRUE,TRUE,TRUE
+92,DQ2,Count at 7 = all-seven-positive records,875,875,TRUE
+92,DQ3,Strata sum to totals: Detailed age band,1074796 875,1074796 875,TRUE
+92,DQ3,Strata sum to totals: Age group,1074796 875,1074796 875,TRUE
+92,DQ3,"Strata sum to totals: Event year (onset, else notification)",1074796 875,1074796 875,TRUE
+92,DQ3,Strata sum to totals: State of residence,1074796 875,1074796 875,TRUE
+92,DQ3,Municipality table covers all all-seven records,875,875,TRUE
+92,DQ5,"Triple-profile all-seven counts = all all-seven records (eligible, hosp, death84)",875 621 796,875 621 796,TRUE
+92,DQ6,One-day codes are all infants (age 1/365.25 years),TRUE,TRUE,TRUE
+92,DQ6,Infant code table partitions infants,8696,8696,TRUE
+92,DQ6,Infant shares sum to 100,TRUE,TRUE,TRUE
+92,DQ7,Categories partition the eligible cohort; hosp and 84-day totals reconcile,1074796 776072 25363 983946 1033,1074796 776072 25363 983946 1033,TRUE
+93,0 cohorts,v3 hospitalisation cohort N / events,769108 24134,769108 24134,TRUE
+93,0 cohorts,v3 84-day mortality cohort N / deaths,975439 992,975439 992,TRUE
+93,0 cohorts,No infant / all-seven record; six age groups complete,0 0 0,0 0 0,TRUE
+93,0 cohorts,log_age = log1p(age_years) in both cohorts,TRUE,TRUE,TRUE
+93,2 fits,"hospitalisation_H2_v3 : fitted to the v3 cohort (N, outcome, age, profile row by row)",TRUE,TRUE,TRUE
+93,2 fits,hospitalisation_H2_v3 : formula as specified,TRUE,TRUE,TRUE
+93,2 fits,"mortality_H0_84d_v3 : fitted to the v3 cohort (N, outcome, age, profile row by row)",TRUE,TRUE,TRUE
+93,2 fits,mortality_H0_84d_v3 : formula as specified,TRUE,TRUE,TRUE
+93,2 fits,"hospitalisation_H2_log_v3 : fitted to the v3 cohort (N, outcome, age, profile row by row)",TRUE,TRUE,TRUE
+93,2 fits,hospitalisation_H2_log_v3 : formula as specified,TRUE,TRUE,TRUE
+93,2 fits,"mortality_H0_84d_age_v3 : fitted to the v3 cohort (N, outcome, age, profile row by row)",TRUE,TRUE,TRUE
+93,2 fits,mortality_H0_84d_age_v3 : formula as specified,TRUE,TRUE,TRUE
+93,2 fits,Primary formulas identical to the validated v2 specifications,TRUE,TRUE,TRUE
+93,2.3 adequacy,"hospitalisation_H2_v3 : converged, no unexpected fitting warnings, all coefficients estimated",TRUE 0 FALSE,TRUE 0 FALSE,TRUE
+93,2.3 adequacy,hospitalisation_H2_v3 : unconditional covariance positive definite,TRUE,TRUE,TRUE
+93,2.3 adequacy,"mortality_H0_84d_v3 : converged, no unexpected fitting warnings, all coefficients estimated",TRUE 0 FALSE,TRUE 0 FALSE,TRUE
+93,2.3 adequacy,mortality_H0_84d_v3 : unconditional covariance positive definite,TRUE,TRUE,TRUE
+93,2.3 calibration,hospitalisation_H2_v3 : total observed = total expected (rel. < 1e-6),TRUE,TRUE,TRUE
+93,2.3 calibration,mortality_H0_84d_v3 : total observed = total expected (rel. < 1e-6),TRUE,TRUE,TRUE
+93,2.3 calibration,hospitalisation_H2_log_v3 : total observed = total expected (rel. < 1e-6),TRUE,TRUE,TRUE
+93,2.3 calibration,mortality_H0_84d_age_v3 : total observed = total expected (rel. < 1e-6),TRUE,TRUE,TRUE
+93,2.4 draws,"hospitalisation_H2_v3 : 4,000 draws, finite, names = coefficients",TRUE,TRUE,TRUE
+93,2.4 draws,hospitalisation_H2_v3 : draw mean close to coefficients (max |z| of mean < 0.1),TRUE,TRUE,TRUE
+93,2.4 draws,hospitalisation_H2_v3 : reproducible from the recorded seed (identical regeneration),TRUE,TRUE,TRUE
+93,2.4 draws,"mortality_H0_84d_v3 : 4,000 draws, finite, names = coefficients",TRUE,TRUE,TRUE
+93,2.4 draws,mortality_H0_84d_v3 : draw mean close to coefficients (max |z| of mean < 0.1),TRUE,TRUE,TRUE
+93,2.4 draws,mortality_H0_84d_v3 : reproducible from the recorded seed (identical regeneration),TRUE,TRUE,TRUE
+94,0 inputs,"hospitalisation_H2_v3 : model and draws belong to the v3 cohort (digest) and to this fit (coef names, seed)",TRUE,TRUE,TRUE
+94,0 inputs,"mortality_H0_84d_v3 : model and draws belong to the v3 cohort (digest) and to this fit (coef names, seed)",TRUE,TRUE,TRUE
+94,1 target,"hospitalisation_H2_v3 : target = full v3 cohort, six age groups",769108 1-4|5-14|15-39|40-59|60-74|75+,769108 1-4|5-14|15-39|40-59|60-74|75+,TRUE
+94,1 target,"mortality_H0_84d_v3 : target = full v3 cohort, six age groups",975439 1-4|5-14|15-39|40-59|60-74|75+,975439 1-4|5-14|15-39|40-59|60-74|75+,TRUE
+94,2 identities,"hospitalisation_H2_v3 : overall = weighted age-specific, point and every draw (< 1e-12)",TRUE,TRUE,TRUE
+94,2 identities,"hospitalisation_H2_v3 : all probabilities in (0, 1)",1,1,TRUE
+94,2 identities,hospitalisation_H2_v3 : RR = ratio of marginal risks; RD = difference (exact),TRUE,TRUE,TRUE
+94,2 CIs,hospitalisation_H2_v3 : overall risk / RR / RD limits = quantiles of the paired draw quantities,TRUE,TRUE,TRUE
+94,2 CIs,hospitalisation_H2_v3 : age-specific risk limits = draw quantiles (all 48 cells),TRUE,TRUE,TRUE
+94,2 contrasts,"hospitalisation_H2_v3 : contrasts reconcile with the marginal risks (RD and RR, exact)",TRUE,TRUE,TRUE
+94,2 contrasts,hospitalisation_H2_v3 : contrast RD/RR limits (pointwise and simultaneous) = quantiles of paired draws; RR intervals non-degenerate,TRUE,TRUE,TRUE
+94,2 identities,hospitalisation_H2_v3 : frequency-weighted = individual-level standardisation (rel. < 1e-9),TRUE,TRUE,TRUE
+94,2 identities,"mortality_H0_84d_v3 : overall = weighted age-specific, point and every draw (< 1e-12)",TRUE,TRUE,TRUE
+94,2 identities,"mortality_H0_84d_v3 : all probabilities in (0, 1)",1,1,TRUE
+94,2 identities,mortality_H0_84d_v3 : RR = ratio of marginal risks; RD = difference (exact),TRUE,TRUE,TRUE
+94,2 CIs,mortality_H0_84d_v3 : overall risk / RR / RD limits = quantiles of the paired draw quantities,TRUE,TRUE,TRUE
+94,2 CIs,mortality_H0_84d_v3 : age-specific risk limits = draw quantiles (all 48 cells),TRUE,TRUE,TRUE
+94,2 contrasts,"mortality_H0_84d_v3 : contrasts reconcile with the marginal risks (RD and RR, exact)",TRUE,TRUE,TRUE
+94,2 contrasts,mortality_H0_84d_v3 : contrast RD/RR limits (pointwise and simultaneous) = quantiles of paired draws; RR intervals non-degenerate,TRUE,TRUE,TRUE
+94,2 identities,mortality_H0_84d_v3 : frequency-weighted = individual-level standardisation (rel. < 1e-9),TRUE,TRUE,TRUE
+94,2 shared draws,hospitalisation_H2_v3 : draw 1 of None and DM+HTN+CKD uses the same coefficient vector,TRUE,TRUE,TRUE
+94,2 shared draws,mortality_H0_84d_v3 : draw 1 of None and DM+HTN+CKD uses the same coefficient vector,TRUE,TRUE,TRUE
+94,3 support,hospitalisation_H2_v3 : age contributions sum to the overall risk (all profiles),TRUE,TRUE,TRUE
+94,3 support,mortality_H0_84d_v3 : age contributions sum to the overall risk (all profiles),TRUE,TRUE,TRUE
+94,3 support,hospitalisation_H2_v3 : >= 40 target identities (point/draw < 1e-12; probabilities valid),TRUE,TRUE,TRUE
+94,3 support,hospitalisation_H2_v3 : >= 40 age-specific estimates identical to the full-target ones (same cells),TRUE,TRUE,TRUE
+94,3 support,mortality_H0_84d_v3 : >= 40 target identities (point/draw < 1e-12; probabilities valid),TRUE,TRUE,TRUE
+94,3 support,mortality_H0_84d_v3 : >= 40 age-specific estimates identical to the full-target ones (same cells),TRUE,TRUE,TRUE
+95,0 cohorts,Scenario cohorts (hosp A-D N),776072 775451 769720 769108,776072 775451 769720 769108,TRUE
+95,0 cohorts,Scenario cohorts (84-day mortality A-D N),983946 983150 976225 975439,983946 983150 976225 975439,TRUE
+95,0 cohorts,"Identical cohort: unrestricted endpoint on the v3 84-day rows (N, deaths = 992 + 16)",975439 1008,975439 1008,TRUE
+95,0 cohorts,Identical cohort rows in the same order as the 84-day cohort,TRUE,TRUE,TRUE
+95,1 reuse,"hosp_A (v2 H2, reconstructed) : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,1 reuse,"death84_A (v2 mortality_H0_84d) : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,1 reuse,"A draws: 4,000 each, column count = coefficients",TRUE,TRUE,TRUE
+95,1 reuse,"hosp_C (v2 H_H2_age1plus) : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,1 reuse,"H_H2_age1plus : first 1,000 draws (v2 seed 7311 ) reproduce the v2 standardised draws (max abs < 1e-10)",TRUE,TRUE,TRUE
+95,1 reuse,"death84_C (v2 M_84d_log_age1plus) : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,1 reuse,"M_84d_log_age1plus : first 1,000 draws (v2 seed 7308 ) reproduce the v2 standardised draws (max abs < 1e-10)",TRUE,TRUE,TRUE
+95,1 reuse,"hosp_D (v3 primary) : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,1 reuse,"death84_D (v3 primary) : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,2 2x2,hosp : A_TA reproduces the v2 published overall estimates and draws exactly,TRUE,TRUE,TRUE
+95,2 2x2,hosp : D_TD reproduces the v3 primary estimates exactly,TRUE,TRUE,TRUE
+95,2 2x2,death84 : A_TA reproduces the v2 published overall estimates and draws exactly,TRUE,TRUE,TRUE
+95,2 2x2,death84 : D_TD reproduces the v3 primary estimates exactly,TRUE,TRUE,TRUE
+95,2 2x2,All 2x2 sets: overall = weighted age-specific (point and draw < 1e-12); probabilities valid,TRUE,TRUE,TRUE
+95,2 2x2,Decomposition multiplies out: target x infant refit x all-seven refit = total (all profiles),TRUE,TRUE,TRUE
+95,1 reuse,"M_84d_age : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,1 reuse,"H_H2_log : reused model matches the scenario cohort row by row (N, outcome, age, profile) and the formula",TRUE,TRUE,TRUE
+95,4.4 sensitivity,"All sensitivity sets: identities < 1e-12, probabilities valid, target complete",TRUE,TRUE,TRUE
+95,4.4 sensitivity,All sensitivity fits converged,TRUE,TRUE,TRUE
+96,0 inputs,hosp : primary model fitted to the v3 cohort,TRUE,TRUE,TRUE
+96,0 inputs,death84 : primary model fitted to the v3 cohort,TRUE,TRUE,TRUE
+96,0 inputs,"v3_std_vars() without extra variables = pm_standardise() (point and draws, exact)",TRUE,TRUE,TRUE
+96,4.2 all-14,"hosp : removed by the all-14 sensitivity = all-14 records in the v3 cohort (N, events)",247 8,247 8,TRUE
+96,4.2 all-14,"death84 : removed by the all-14 sensitivity = all-14 records in the v3 cohort (N, events)",719 0,719 0,TRUE
+96,4.2 all-14,All-14 records in the eligible cohort = retained + already excluded (848),848,848,TRUE
+96,4.2 all-14,Identities for all-14 sets (< 1e-12; probabilities valid),TRUE,TRUE,TRUE
+96,4.3 non-core,No unexpected codes in the four non-core fields,0,0,TRUE
+96,4.3 non-core,hosp Model A : fitted to the identical complete-case sample,TRUE,TRUE,TRUE
+96,4.3 non-core,hosp Model B : fitted to the identical complete-case sample,TRUE,TRUE,TRUE
+96,4.3 non-core,hosp : Model A standardised with and without the non-core variables in the target gives identical estimates,TRUE,TRUE,TRUE
+96,4.3 non-core,death84 Model A : fitted to the identical complete-case sample,TRUE,TRUE,TRUE
+96,4.3 non-core,death84 Model B : fitted to the identical complete-case sample,TRUE,TRUE,TRUE
+96,4.3 non-core,death84 : Model A standardised with and without the non-core variables in the target gives identical estimates,TRUE,TRUE,TRUE
+96,4.3 non-core,Identities for non-core sets (< 1e-12; probabilities valid),TRUE,TRUE,TRUE
+96,4.5 MC,"hosp : 20,000-draw set; point estimate identical to primary; identities",TRUE,TRUE,TRUE
+96,4.5 MC,"death84 : 20,000-draw set; point estimate identical to primary; identities",TRUE,TRUE,TRUE
+97_table1,0 cohorts,Primary eligible population,1065236,1065236,TRUE
+97_table1,0 cohorts,Hospitalisation cohort N / events,769108 24134,769108 24134,TRUE
+97_table1,0 cohorts,Mortality cohort N / deaths within 84 days,975439 992,975439 992,TRUE
+97_table1,0 cohorts,Unknown + invalid + final = eligible (mortality); unknown + final = eligible (hospitalisation),1065236 1065236,1065236 1065236,TRUE
+97_table1,0 cohorts,Late deaths reclassified / invalid timing excluded,16 1,16 1,TRUE
+97_table1,0 cohorts,Agrees with cohorts/1_0_key_counts.csv,1065236 769108 24134 975439 992,1065236 769108 24134 975439 992,TRUE
+97_table1,1 profiles,hosp : profile counts = estimates/profile_event_support.csv,"662147,12717,66878,1368,24265,260,825,648","662147,12717,66878,1368,24265,260,825,648",TRUE
+97_table1,1 profiles,hosp : profiles partition the cohort,769108,769108,TRUE
+97_table1,1 conditions,hosp : DM / HTN / CKD = sums of the profiles containing them,37890 92616 3101,37890 92616 3101,TRUE
+97_table1,1 demographics,hosp : age groups and sex partition the cohort,769108 769108,769108 769108,TRUE
+97_table1,1 profiles,death84 : profile counts = estimates/profile_event_support.csv,"849089,15220,79248,1628,28286,310,920,738","849089,15220,79248,1628,28286,310,920,738",TRUE
+97_table1,1 profiles,death84 : profiles partition the cohort,975439,975439,TRUE
+97_table1,1 conditions,death84 : DM / HTN / CKD = sums of the profiles containing them,44554 109192 3596,44554 109192 3596,TRUE
+97_table1,1 demographics,death84 : age groups and sex partition the cohort,975439 975439,975439 975439,TRUE
+97_table1,1 demographics,Hospitalisation : age-group counts = cohorts/1_5a (Scenario D),"13168,66254,304759,245270,106658,32999","13168,66254,304759,245270,106658,32999",TRUE
+97_table1,1 demographics,"Mortality, 84-day : age-group counts = cohorts/1_5a (Scenario D)","16494,84831,387879,311279,133329,41627","16494,84831,387879,311279,133329,41627",TRUE
+97_table1,2 percentages,Every displayed percentage = count / stated denominator at the displayed precision,TRUE,TRUE,TRUE
+97_table1,2 percentages,"Rare profiles shown with at least two significant digits (DM+CKD, HTN+CKD, DM+HTN+CKD)",TRUE,TRUE,TRUE
+97_table1,2 percentages,Outcome missingness uses the eligible population as denominator,"1065236,1065236","1065236,1065236",TRUE
+97_table1,2 percentages,Profile percentages sum to 100 (each cohort),TRUE,TRUE,TRUE
+97_table1,2 percentages,Age-group percentages sum to 100 (each cohort),TRUE,TRUE,TRUE
+97_table1,3 paragraph,Paragraph built from the validated Table 1 values (no hard-coded numbers),TRUE,TRUE,TRUE
+98,0 inputs,Overall rows (2 models x 8 profiles); age-specific rows (2 x 6 x 8); within-count rows (2 x 6),"16,96,12","16,96,12",TRUE
+98,0 inputs,Inputs are the v3 primary models,TRUE,TRUE,TRUE
+98,0 inputs,Within-count RR CIs non-degenerate,12,12,TRUE
+98,Figure 1,Sparse (< 10 events) profiles,mortality_H0_84d_v3 DM+CKD,mortality_H0_84d_v3 DM+CKD,TRUE
+98,Figure 2,Display flag = None or (>= 10 events and >= 10 non-events),TRUE,TRUE,TRUE
+98,Figure 2,"Points drawn = displayed cells (A, B, C)","21,17,17","21,17,17",TRUE
+98,Figure 2,"Panels A and B: identical y range, y breaks and x range",TRUE,TRUE,TRUE
+98,Figure 2,"None estimates identical in A and B; None shown in all six age groups of A, B and C",TRUE,TRUE,TRUE
+98,Figure 2,"Six age groups, no infant group",TRUE,TRUE,TRUE
+98,Figure 2,Lines join adjacent displayed age groups only,TRUE,TRUE,TRUE
+98,Figure 3,"RD = difference of Figure 1 marginal absolute risks (pp, < 1e-10)",TRUE,TRUE,TRUE
+98,Flowchart,Final flowchart counts = cohorts/1_3c_attrition_v3.csv and key counts,769108 24134 975439 992 16,769108 24134 975439 992 16,TRUE
+98,ST4,Every sensitivity set labelled,0,0,TRUE
+98,ST8,"Age contributions to the change sum to the change in overall risk C_TD -> D_TD (all profiles, < 1e-9)",TRUE,TRUE,TRUE
+98,ST10,All-age descriptive table covers v2 cohorts (N),776072 983946,776072 983946,TRUE
+98,Supplementary,Copied figures present (pdf + png),16,16,TRUE
+98,Cross-output,"Figure 1 plotted values = estimate files (risk, RR, RD and CIs; < 1e-12)",TRUE,TRUE,TRUE
+98,Cross-output,"Figure 1 displayed text = rounded estimates (one decimal; death per 10,000)",TRUE,TRUE,TRUE
+98,Cross-output,Figure 2 plotted values = age-specific estimate file (< 1e-12),TRUE,TRUE,TRUE
+98,Cross-output,ST1 counts sum to v3 cohort N and events,"769108,24134,975439,992","769108,24134,975439,992",TRUE
+98,Cross-output,ST1/ST2/ST3 reproduce the estimate files (< 1e-12),TRUE,TRUE,TRUE
+98,Cross-output,"All main and supplementary PNGs are high resolution (>= 3,000 px wide)",TRUE,TRUE,TRUE
+98,Cross-output,Table 1 (tables/) not modified by this script,TRUE,TRUE,TRUE
+99,A flags,Record-level all-seven flag = independent rule on cleaned values (every record),TRUE,TRUE,TRUE
+99,A flags,"All-seven: cleaned / confirmed / eligible (historical 1,540 / 877 / 875)",1540 877 875,1540 877 875,TRUE
+99,A flags,"All-fourteen: cleaned / eligible (historical 1,320 / 848)",1320 848,1320 848,TRUE
+99,A flags,Record-level flag file unchanged since script 90 (md5),5b5c6b49d028b7581d7e1fe7ad5101ae,5b5c6b49d028b7581d7e1fe7ad5101ae,TRUE
+99,B cohorts,Eligible / infant only / all-seven only / both / v3 population,1074796 8685 864 11 1065236,1074796 8685 864 11 1065236,TRUE
+99,B cohorts,Hospitalisation N / events,769108 24134,769108 24134,TRUE
+99,B cohorts,84-day mortality N / deaths; late (non-event) / invalid timing,975439 992 16 1,975439 992 16 1,TRUE
+99,B profiles,hosp : profile cases and events = profile_event_support.csv,662147 18952;12717 591;66878 2745;1368 122;24265 1441;260 27;825 131;648 125,662147 18952;12717 591;66878 2745;1368 122;24265 1441;260 27;825 131;648 125,TRUE
+99,B profiles,death84 : profile cases and events = profile_event_support.csv,849089 470;15220 52;79248 227;1628 12;28286 178;310 4;920 22;738 27,849089 470;15220 52;79248 227;1628 12;28286 178;310 4;920 22;738 27,TRUE
+99,B age groups,Hospitalisation : age x profile cases and events = cohorts/1_5a (48 cells),TRUE,TRUE,TRUE
+99,B age groups,"Mortality, 84-day : age x profile cases and events = cohorts/1_5a (48 cells)",TRUE,TRUE,TRUE
+99,B Table 1,Table 1 outcome missingness counts (eligible denominator),296128 89796,296128 89796,TRUE
+99,B Table 1,Table 1 event counts,24134 992,24134 992,TRUE
+99,B Table 1,"Table 1 profile, sex, DM/HTN/CKD and age-group counts = independent cohorts",TRUE,TRUE,TRUE
+99,B Table 1,Table 1 median (IQR) age text = independent cohorts,40 (25–55) 39 (25–54),40 (25–55) 39 (25–54),TRUE
+99,C models,hospitalisation_H2_v3 : fitted to the independently derived cohort (outcome row by row),TRUE,TRUE,TRUE
+99,C models,hospitalisation_H2_v3 : exact age row by row; formula as approved,TRUE,TRUE,TRUE
+99,C draws,"hospitalisation_H2_v3 : 4,000 draws regenerated from seed 9301 are identical",TRUE,TRUE,TRUE
+99,C models,mortality_H0_84d_v3 : fitted to the independently derived cohort (outcome row by row),TRUE,TRUE,TRUE
+99,C models,mortality_H0_84d_v3 : exact age row by row; formula as approved,TRUE,TRUE,TRUE
+99,C draws,"mortality_H0_84d_v3 : 4,000 draws regenerated from seed 9302 are identical",TRUE,TRUE,TRUE
+99,C models,Every 4.4 sensitivity model object present,TRUE,TRUE,TRUE
+99,C models,Sensitivity registry fit n = model objects (all 4.4 refits),TRUE,TRUE,TRUE
+99,D g-computation,hospitalisation_H2_v3 : overall point = individual-level predict() average (rel. < 1e-9),TRUE,TRUE,TRUE
+99,D g-computation,"hospitalisation_H2_v3 : draw 17, age 15-39, DM+HTN+CKD recomputed from its coefficient vector",TRUE,TRUE,TRUE
+99,D identities,hospitalisation_H2_v3 : overall = weighted age-specific (point and every draw),TRUE,TRUE,TRUE
+99,D CIs,"hospitalisation_H2_v3 : overall risk, RR and RD limits = quantiles of the saved draws",TRUE,TRUE,TRUE
+99,D CIs,hospitalisation_H2_v3 : all 48 age-specific risk / RR / RD limits = draw quantiles,TRUE,TRUE,TRUE
+99,D CIs,"hospitalisation_H2_v3 : within-count RD/RR, pointwise and simultaneous = paired-draw quantiles; RR non-degenerate",TRUE,TRUE,TRUE
+99,D identities,"hospitalisation_H2_v3 : all probabilities in (0, 1)",TRUE,TRUE,TRUE
+99,D g-computation,mortality_H0_84d_v3 : overall point = individual-level predict() average (rel. < 1e-9),TRUE,TRUE,TRUE
+99,D g-computation,"mortality_H0_84d_v3 : draw 17, age 15-39, DM+HTN+CKD recomputed from its coefficient vector",TRUE,TRUE,TRUE
+99,D identities,mortality_H0_84d_v3 : overall = weighted age-specific (point and every draw),TRUE,TRUE,TRUE
+99,D CIs,"mortality_H0_84d_v3 : overall risk, RR and RD limits = quantiles of the saved draws",TRUE,TRUE,TRUE
+99,D CIs,mortality_H0_84d_v3 : all 48 age-specific risk / RR / RD limits = draw quantiles,TRUE,TRUE,TRUE
+99,D CIs,"mortality_H0_84d_v3 : within-count RD/RR, pointwise and simultaneous = paired-draw quantiles; RR non-degenerate",TRUE,TRUE,TRUE
+99,D identities,"mortality_H0_84d_v3 : all probabilities in (0, 1)",TRUE,TRUE,TRUE
+99,E Figure 1,"Figure 1 plotted values = estimates (16 rows; risk, RR, RD and CIs)",TRUE,TRUE,TRUE
+99,E Figure 1,Figure 1 displayed risk / RR / RD text = independently rounded estimates,TRUE,TRUE,TRUE
+99,E Figure 2,Figure 2 plotted cells = displayed cells of the estimate file; values equal,TRUE,TRUE,TRUE
+99,E Figure 3,Figure 3 plotted RDs = contrasts; displayed text = rounded values; RD = difference of Figure 1 risks,TRUE,TRUE,TRUE
+99,E Supplementary,ST1 risk / RR / counts = estimates and independent cohorts,TRUE,TRUE,TRUE
+99,E Supplementary,ST2 and ST3 = estimate files,TRUE,TRUE,TRUE
+99,F 2x2,hosp : Scenario A (own target) = v2 published RRs and CIs,TRUE,TRUE,TRUE
+99,F 2x2,hosp : Scenario D = v3 primary estimates,TRUE,TRUE,TRUE
+99,F 2x2,death84 : Scenario A (own target) = v2 published RRs and CIs,TRUE,TRUE,TRUE
+99,F 2x2,death84 : Scenario D = v3 primary estimates,TRUE,TRUE,TRUE
+99,F 2x2,Decomposition: target x infant refit x all-seven refit = total,TRUE,TRUE,TRUE
+99,F all-14,All-14 records removed within v3 (hosp N/events; death N/deaths),247 8 719 0,247 8 719 0,TRUE
+99,F non-core,Non-core Models A and B fitted to identical complete-case samples,TRUE,TRUE,TRUE
+99,F MC,"Monte Carlo: no inference change between 4,000 and 20,000 draws",0,0,TRUE
+99,G preservation,Earlier validated outputs and shared v2 functions unchanged in git (status clean),0,0,TRUE
+99,G preservation,Historical noncore_adjustment_sensitivity outputs blob-identical to noncore-adjustment-sensitivity (82bb6db),113,113,TRUE
+99,G preservation,Historical all_seven_yes_restricted_sensitivity outputs blob-identical to noncore-adjustment-sensitivity (82bb6db),97,97,TRUE
+99,G preservation,Historical all14_clinical_signs_sensitivity outputs blob-identical to noncore-adjustment-sensitivity (82bb6db),99,99,TRUE
+99,G preservation,Table 1 files unchanged since script 97 (md5 recorded by 98),TRUE,TRUE,TRUE
+99,H tests,Regression tests (v3 percentage/flag helpers; v2 within-count RR CI and shadowing detector): all pass,TRUE,TRUE,TRUE
+99b,Provenance,Every model in MODEL_PROVENANCE.csv has its object present locally,TRUE,TRUE,TRUE
+99b,Provenance,All validation checks across scripts pass,TRUE,TRUE,TRUE
+tests,V1,Scalar denominator: one value per numerator,TRUE,TRUE,TRUE
+tests,V1,Scalar denominator: shares sum to 100 (v2 2_2f case: 214 + 207 = 421),TRUE,TRUE,TRUE
+tests,V1,Scalar denominator: values,TRUE,TRUE,TRUE
+tests,V1,Vector denominators element-wise,TRUE,TRUE,TRUE
+tests,V1,NA denominator gives NA,TRUE,TRUE,TRUE
+tests,V1,Inside mutate() with sum(),TRUE,TRUE,TRUE
+tests,V2,Wilson with scalar denominator returns one interval per numerator,TRUE,TRUE,TRUE
+tests,V2,Wilson limits bracket the proportion,TRUE,TRUE,TRUE
+tests,V2,Wilson lower limit increases with k,TRUE,TRUE,TRUE
+tests,V3,Only all-'1' row is all-yes,TRUE,TRUE,TRUE
+tests,V3,Recorded = codes 1/2 only,TRUE,TRUE,TRUE
+tests,V3,NA = structurally absent field (not available),TRUE,TRUE,TRUE
+tests,V3,Cleaned-value rule: unknown and NA never yes,TRUE,TRUE,TRUE
+tests,V4,Four mutually exclusive categories,TRUE,TRUE,TRUE
+tests,V5,v2 regression tests pass,TRUE,TRUE,TRUE

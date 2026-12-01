@@ -1,0 +1,17 @@
+step,n,events,type
+"All SINAN chikungunya records, 2015-2025",2362820,,retained
+Confirmed chikungunya cases,1167917,,retained
+Notified/onset in 2017 or later,1076401,,retained
+Valid age (0-100 years) and sex,1074994,,retained
+"DM, HTN and CKD status known (core-3 complete case; v2 eligible)",1074796,,retained
+Excluded (post hoc): aged <1 year only,8685,,excluded (data quality)
+Excluded (post hoc): all-seven-positive only,864,,excluded (data quality)
+Excluded (post hoc): both aged <1 year and all-seven-positive,11,,excluded (data quality)
+"Primary analytical population (>=1 year, without all-seven pattern)",1065236,,retained
+Hospitalisation status unknown (excluded),296128,,excluded (outcome)
+Primary hospitalisation cohort,769108,24134,retained
+"Mortality outcome unknown: EVOLUCAO 4, 9, blank or unmapped (excluded)",89796,,excluded (outcome)
+Mortality outcome known (EVOLUCAO 1-3),975440,1009,retained
+Chikungunya-attributed death with invalid timing (excluded),1,,excluded (timing)
+Primary mortality cohort (84-day endpoint),975439,992,retained
+"Chikungunya-attributed deaths > 84 days after onset (reclassified as non-events, not excluded)",16,,reclassified
