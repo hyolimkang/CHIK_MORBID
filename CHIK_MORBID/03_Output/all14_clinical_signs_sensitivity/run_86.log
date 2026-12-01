@@ -1,0 +1,19 @@
+[86 15:56:13] Figure 1 saved
+[86 15:56:15] Figure 2 saved
+[86 15:56:18] Figure 3 saved
+[86 15:56:22] Figure 4 saved
+[86 15:56:32] Tables 1-3 saved
+# A tibble: 10 × 5
+   check                                         n expected_n max_abs_diff pass 
+   <chr>                                     <int>      <dbl>        <dbl> <lgl>
+ 1 Figure 3 RR/CI = estimate file (own-targ…    56         56            0 TRUE 
+ 2 Table 2 CSV RR and risk (C) = estimate f…    16         16            0 TRUE 
+ 3 Figure 4 age-specific risks and event su…   240        240            0 TRUE 
+ 4 Table 3 CSV RD (D) = estimate file           12         12            0 TRUE 
+ 5 Figure 1A counts = audit distribution (c…    15         15            0 TRUE 
+ 6 Table 1 CSV all-14 count = audit prevale…     6          6            0 TRUE 
+ 7 Figure 1B ratios and counts = spike_metr…     9          9            0 TRUE 
+ 8 Figure 1C events, N and risks = crude_ou…    30         30            0 TRUE 
+ 9 Figure 2B-C flagged counts and denominat…    26         26            0 TRUE 
+10 Figure 2A overlap segments = overlap_gro…     4          4            0 TRUE 
+[86 15:56:33] done

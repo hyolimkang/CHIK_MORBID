@@ -1,0 +1,9 @@
+outcome,check,max_abs_diff,pass
+hosp,A_TA point (canonical draws object) = recomputed from primary model and cohort,0,TRUE
+hosp,B_TB point (all-seven object) = recomputed from all-seven model and scenario-B cohort,0,TRUE
+hosp,A_TB point (all-seven object) = recomputed from primary model and scenario-B cohort,0,TRUE
+hosp,B_TB and A_TB age-specific points = recomputed,0,TRUE
+death,A_TA point (canonical draws object) = recomputed from primary model and cohort,0,TRUE
+death,B_TB point (all-seven object) = recomputed from all-seven model and scenario-B cohort,0,TRUE
+death,A_TB point (all-seven object) = recomputed from primary model and scenario-B cohort,0,TRUE
+death,B_TB and A_TB age-specific points = recomputed,0,TRUE

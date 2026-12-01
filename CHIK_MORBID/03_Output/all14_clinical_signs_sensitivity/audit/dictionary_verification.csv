@@ -1,0 +1,22 @@
+raw_field,found_in_dictionary,dictionary_item,dictionary_type,dictionary_categories,dictionary_label_pt,dictionary_section,documented_1_sim,documented_2_nao,documented_9_ignorado,mandatory_field,block,english_label,nature_of_finding,expected_item
+FEBRE,TRUE,24,char(1),1 – Sim 2 – Não,Febre,Sinais clínicos,TRUE,TRUE,FALSE,TRUE,Clinical sign (14),Fever,Symptom or sign (reported or measured),24
+MIALGIA,TRUE,25,char(1),1 – Sim 2 – Não,Mialgia,Sinais clínicos,TRUE,TRUE,FALSE,TRUE,Clinical sign (14),Myalgia,Symptom (patient-reported),25
+CEFALEIA,TRUE,26,char(1),1 – Sim 2 – Não,Cefaleia,Sinais clínicos,TRUE,TRUE,FALSE,TRUE,Clinical sign (14),Headache,Symptom (patient-reported),26
+EXANTEMA,TRUE,27,char(1),1 – Sim 2 – Não,Exantema,Sinais clínicos,TRUE,TRUE,FALSE,TRUE,Clinical sign (14),Rash (exanthema),Sign (observed on examination),27
+VOMITO,TRUE,28,char(1),1 – Sim 2 – Não,Vômito,Sinais clínicos,TRUE,TRUE,FALSE,TRUE,Clinical sign (14),Vomiting,Symptom or sign (reported or observed),28
+NAUSEA,TRUE,29,char(1),1 – Sim 2 – Não,Náusea,Sinais clínicos,TRUE,TRUE,FALSE,TRUE,Clinical sign (14),Nausea,Symptom (patient-reported),29
+DOR_COSTAS,TRUE,30,char(1),1 – Sim 2 – Não,Dor nas  costas,Sinais clínicos,TRUE,TRUE,FALSE,TRUE,Clinical sign (14),Back pain,Symptom (patient-reported),30
+CONJUNTVIT,TRUE,31,char(1),1 – Sim 2 – Não,Conjuntivite,Sinais clínicos,TRUE,TRUE,FALSE,TRUE,Clinical sign (14),Conjunctivitis,Sign (observed on examination),31
+ARTRITE,TRUE,32,char(1),1 – Sim 2 – Não,Artrite,Sinais clínicos,TRUE,TRUE,FALSE,TRUE,Clinical sign (14),Arthritis,Sign (observed on examination),32
+ARTRALGIA,TRUE,33,char(1),1 – Sim 2 – Não,Artralgia  intensa,Sinais clínicos,TRUE,TRUE,FALSE,TRUE,Clinical sign (14),Severe arthralgia,Symptom (patient-reported),33
+PETEQUIA_N,TRUE,34,char(1),1 – Sim 2 – Não,Petéquias,Sinais clínicos,TRUE,TRUE,FALSE,TRUE,Clinical sign (14),Petechiae,Sign (observed on examination),34
+LEUCOPENIA,TRUE,35,char(1),1 – Sim 2 – Não,Leucopenia,Sinais clínicos,TRUE,TRUE,FALSE,TRUE,Clinical sign (14),Leukopenia,Laboratory finding (blood count),35
+LACO,TRUE,36,char(1),1 – Sim 2 – Não,Prova do laço,Sinais clínicos,TRUE,TRUE,FALSE,TRUE,Clinical sign (14),Positive tourniquet test,Bedside test (tourniquet test),36
+DOR_RETRO,TRUE,37,char(1),1 – Sim 2 – Não,Dor  retroorbital,Sinais clínicos,TRUE,TRUE,FALSE,TRUE,Clinical sign (14),Retro-orbital pain,Symptom (patient-reported),37
+DIABETES,TRUE,38,char(1),1 – Sim 2 – Não,Diabetes,Doenças,TRUE,TRUE,FALSE,TRUE,Underlying condition (7),Diabetes,Pre-existing condition,38
+HIPERTENSA,TRUE,42,char(1),1 – Sim 2 – Não,Hipertensão  arterial,Doenças,TRUE,TRUE,FALSE,TRUE,Underlying condition (7),Hypertension,Pre-existing condition,42
+RENAL,TRUE,41,char(1),1 – Sim 2 – Não,Doença renal  crônica,Doenças,TRUE,TRUE,FALSE,TRUE,Underlying condition (7),Chronic kidney disease,Pre-existing condition,41
+HEPATOPAT,TRUE,40,char(1),1 – Sim 2 – Não,Hepatopatias,Doenças,TRUE,TRUE,FALSE,TRUE,Underlying condition (7),Hepatopathy,Pre-existing condition,40
+HEMATOLOG,TRUE,39,char(1),1 – Sim 2 – Não,Doenças  hematológicas,Doenças,TRUE,TRUE,FALSE,TRUE,Underlying condition (7),Haematological disease,Pre-existing condition,39
+ACIDO_PEPT,TRUE,43,char(1),1 – Sim 2 – Não,Doença ácido-  péptica,Doenças,TRUE,TRUE,FALSE,TRUE,Underlying condition (7),Peptic ulcer disease,Pre-existing condition,43
+AUTO_IMUNE,TRUE,44,char(1),1 – Sim 2 – Não,Doenças auto-  imunes,Doenças,TRUE,TRUE,FALSE,TRUE,Underlying condition (7),Autoimmune disease,Pre-existing condition,44

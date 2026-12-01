@@ -1,0 +1,11 @@
+check,value
+Cleaned records with flags,2362820
+all14_yes implies all14_recorded,1
+all14_recorded implies all 14 fields available,1
+n_signs_recorded = n_signs_yes + n_signs_no,1
+n_signs_yes + no + 9 + blank + other + unavailable = 14,1
+Sign fields structurally unavailable only in files without the fields (CHIKBR15-16),1
+"Raw all-seven (codes = 1) = cleaned all-seven ('yes'), every record",1
+"Records with a code outside {1, 2, 9, blank} in any sign field",4
+Exactly 14 sign fields used,1
+Field names = data-dictionary items 24-37,1

@@ -1,0 +1,7 @@
+universe,group,n,mean_age,median_age,q1_age,q3_age,pct_female,n_units
+Confirmed chikungunya,All-fourteen-positive,850,42.13965937915207,41.5,27,57,61.411764705882355,172
+Confirmed chikungunya,"Other, all 14 recorded",1077148,39.79827116707396,39,24,54,60.947056486202456,25093
+Confirmed chikungunya,"Other, any recording",1167067,39.72035842496937,39,24,54,61.12331168647558,25093
+Core-3 eligible cohort,All-fourteen-positive,848,42.09399819844253,41,27,57,61.43867924528302,171
+Core-3 eligible cohort,"Other, all 14 recorded",1073948,39.75919608771479,39,24,54,60.995876895343166,25043
+Core-3 eligible cohort,"Other, any recording",1073948,39.75919608771479,39,24,54,60.995876895343166,25043

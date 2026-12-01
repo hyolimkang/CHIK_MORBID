@@ -1,0 +1,11 @@
+check,n,expected_n,max_abs_diff,pass
+Figure 3 RR/CI = estimate file (own-target sets A-D),56,56,0,TRUE
+Table 2 CSV RR and risk (C) = estimate file,16,16,0,TRUE
+Figure 4 age-specific risks and event support = estimate file,240,240,0,TRUE
+Table 3 CSV RD (D) = estimate file,12,12,0,TRUE
+Figure 1A counts = audit distribution (core-3 eligible),15,15,0,TRUE
+Table 1 CSV all-14 count = audit prevalence,6,6,0,TRUE
+Figure 1B ratios and counts = spike_metrics_excluding_clusters,9,9,0,TRUE
+"Figure 1C events, N and risks = crude_outcome_by_positive_sign_count",30,30,0,TRUE
+Figure 2B-C flagged counts and denominators = overlap audit files,26,26,0,TRUE
+Figure 2A overlap segments = overlap_groups_by_cohort (eligible),4,4,0,TRUE

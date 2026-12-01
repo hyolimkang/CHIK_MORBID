@@ -1,0 +1,9 @@
+universe,stratifier,n_strata_ge1000_recorded,n_with_14_gt_13,n_with_any_14,min_pct14,max_pct14
+Cleaned file (event date 2015-2025),Event year,10,3,10,0.020935410233389563,0.3832727958865984
+Cleaned file (event date 2015-2025),Notification year,10,2,9,0,0.3846496834220148
+Cleaned file (event date 2015-2025),State of residence,27,7,23,0,0.382081766716839
+Cleaned file (event date 2015-2025),Source file,9,2,9,0.020845359502276953,0.38542187909547976
+Core-3 eligible cohort,Event year,9,2,9,0.02558549667845427,0.4100755957114524
+Core-3 eligible cohort,Notification year,9,2,9,0.025454545454545455,0.4112048495144694
+Core-3 eligible cohort,State of residence,22,6,19,0,0.3341667468025772
+Core-3 eligible cohort,Source file,9,2,9,0.02544806776456902,0.41192453851881217

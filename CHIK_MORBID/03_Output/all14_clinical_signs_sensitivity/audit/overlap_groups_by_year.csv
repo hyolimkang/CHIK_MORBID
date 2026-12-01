@@ -1,0 +1,109 @@
+cohort,variable,group,event_year,n,events,pct_of_group,crude_risk_pct,pct_of_key_in_cohort
+Core-3 eligible cohort,event_year,Neither pattern,2017,164946,NA,15.370193494881914,NA,99.87889503832972
+Core-3 eligible cohort,event_year,Neither pattern,2018,73491,NA,6.848125387292609,NA,99.88175813422491
+Core-3 eligible cohort,event_year,Neither pattern,2019,103860,NA,9.678005507126183,NA,99.51040039857816
+Core-3 eligible cohort,event_year,Neither pattern,2020,42596,NA,3.969230912589514,NA,99.90149631783855
+Core-3 eligible cohort,event_year,Neither pattern,2021,69032,NA,6.432621569111638,NA,99.88135544173394
+Core-3 eligible cohort,event_year,Neither pattern,2022,148148,NA,13.804902367318794,NA,99.8335523434078
+Core-3 eligible cohort,event_year,Neither pattern,2023,130123,NA,12.12527547278818,NA,99.87029134559297
+Core-3 eligible cohort,event_year,Neither pattern,2024,231608,NA,21.581970917528224,NA,99.90639490995363
+Core-3 eligible cohort,event_year,Neither pattern,2025,109351,NA,10.189674371362944,NA,99.9214159744876
+Core-3 eligible cohort,event_year,All-seven-positive only,2017,154,NA,19.419924337957124,NA,0.09325082048611531
+Core-3 eligible cohort,event_year,All-seven-positive only,2018,62,NA,7.818411097099622,NA,0.08426431813857403
+Core-3 eligible cohort,event_year,All-seven-positive only,2019,83,NA,10.466582597730138,NA,0.07952400571039848
+Core-3 eligible cohort,event_year,All-seven-positive only,2020,30,NA,3.7831021437578816,NA,0.07035977297246587
+Core-3 eligible cohort,event_year,All-seven-positive only,2021,59,NA,7.440100882723834,NA,0.08536620655728216
+Core-3 eligible cohort,event_year,All-seven-positive only,2022,109,NA,13.745271122320302,NA,0.07345260958927187
+Core-3 eligible cohort,event_year,All-seven-positive only,2023,92,NA,11.601513240857503,NA,0.07061062843459306
+Core-3 eligible cohort,event_year,All-seven-positive only,2024,146,NA,18.41109709962169,NA,0.06297853984686724
+Core-3 eligible cohort,event_year,All-seven-positive only,2025,58,NA,7.313997477931904,NA,0.05299852883394099
+Core-3 eligible cohort,event_year,All-fourteen-positive only,2017,35,NA,4.569190600522194,NA,0.021193368292298936
+Core-3 eligible cohort,event_year,All-fourteen-positive only,2018,23,NA,3.0026109660574414,NA,0.03125934382560004
+Core-3 eligible cohort,event_year,All-fourteen-positive only,2019,418,NA,54.56919060052219,NA,0.4004943902041755
+Core-3 eligible cohort,event_year,All-fourteen-positive only,2020,10,NA,1.3054830287206267,NA,0.023453257657488624
+Core-3 eligible cohort,event_year,All-fourteen-positive only,2021,21,NA,2.741514360313316,NA,0.03038458199496484
+Core-3 eligible cohort,event_year,All-fourteen-positive only,2022,101,NA,13.18537859007833,NA,0.06806159237171064
+Core-3 eligible cohort,event_year,All-fourteen-positive only,2023,74,NA,9.660574412532638,NA,0.05679550547999877
+Core-3 eligible cohort,event_year,All-fourteen-positive only,2024,60,NA,7.83289817232376,NA,0.02588159171789065
+Core-3 eligible cohort,event_year,All-fourteen-positive only,2025,24,NA,3.133159268929504,NA,0.021930425724389375
+Core-3 eligible cohort,event_year,Both patterns,2017,11,NA,13.414634146341463,NA,0.00666077289186538
+Core-3 eligible cohort,event_year,Both patterns,2018,2,NA,2.4390243902439024,NA,0.0027182038109217427
+Core-3 eligible cohort,event_year,Both patterns,2019,10,NA,12.195121951219512,NA,0.009581205507276926
+Core-3 eligible cohort,event_year,Both patterns,2020,2,NA,2.4390243902439024,NA,0.004690651531497725
+Core-3 eligible cohort,event_year,Both patterns,2021,2,NA,2.4390243902439024,NA,0.0028937697138061752
+Core-3 eligible cohort,event_year,Both patterns,2022,37,NA,45.1219512195122,NA,0.02493345463122073
+Core-3 eligible cohort,event_year,Both patterns,2023,3,NA,3.658536585365854,NA,0.002302520492432383
+Core-3 eligible cohort,event_year,Both patterns,2024,11,NA,13.414634146341463,NA,0.004744958481613286
+Core-3 eligible cohort,event_year,Both patterns,2025,4,NA,4.878048780487805,NA,0.003655070954064896
+Hospitalisation cohort,event_year,Neither pattern,2017,96434,4596,12.439854386340592,4.765953916668395,99.86744267931485
+Hospitalisation cohort,event_year,Neither pattern,2018,52930,1888,6.82789776084169,3.5669752503306253,99.86415606958228
+Hospitalisation cohort,event_year,Neither pattern,2019,87011,2408,11.224300246903388,2.7674661824367033,99.90011251693495
+Hospitalisation cohort,event_year,Neither pattern,2020,27287,997,3.5199857585506744,3.653754535126617,99.90846514352666
+Hospitalisation cohort,event_year,Neither pattern,2021,45118,1447,5.8201604227027275,3.2071457068132454,99.89372536864013
+Hospitalisation cohort,event_year,Neither pattern,2022,98107,2890,12.65566910302089,2.945763299254895,99.83209866492999
+Hospitalisation cohort,event_year,Neither pattern,2023,92100,2828,11.880774301407891,3.0705754614549403,99.86987638256343
+Hospitalisation cohort,event_year,Neither pattern,2024,181600,4529,23.42615215131024,2.493942731277533,99.91856856746705
+Hospitalisation cohort,event_year,Neither pattern,2025,94615,3751,12.205205868921906,3.9644876605189454,99.91868373252228
+Hospitalisation cohort,event_year,All-seven-positive only,2017,99,2,17.46031746031746,2.0202020202020203,0.10252480271742508
+Hospitalisation cohort,event_year,All-seven-positive only,2018,52,3,9.171075837742505,5.769230769230769,0.09810950530168673
+Hospitalisation cohort,event_year,All-seven-positive only,2019,56,1,9.876543209876543,1.7857142857142858,0.06429539139819514
+Hospitalisation cohort,event_year,All-seven-positive only,2020,18,0,3.1746031746031744,0,0.06590509666080843
+Hospitalisation cohort,event_year,All-seven-positive only,2021,43,1,7.583774250440917,2.3255813953488373,0.09520435725988576
+Hospitalisation cohort,event_year,All-seven-positive only,2022,62,1,10.934744268077601,1.6129032258064515,0.06309019863236731
+Hospitalisation cohort,event_year,All-seven-positive only,2023,71,3,12.522045855379188,4.225352112676056,0.0769898069833008
+Hospitalisation cohort,event_year,All-seven-positive only,2024,115,4,20.282186948853617,3.4782608695652173,0.06327442392763606
+Hospitalisation cohort,event_year,All-seven-positive only,2025,51,2,8.994708994708995,3.9215686274509802,0.05385882651121531
+Hospitalisation cohort,event_year,All-fourteen-positive only,2017,26,0,10.441767068273093,0,0.02692570576417224
+Hospitalisation cohort,event_year,All-fourteen-positive only,2018,19,3,7.6305220883534135,15.789473684210526,0.035847703860231686
+Hospitalisation cohort,event_year,All-fourteen-positive only,2019,28,3,11.244979919678714,10.714285714285714,0.03214769569909757
+Hospitalisation cohort,event_year,All-fourteen-positive only,2020,5,0,2.0080321285140563,0,0.01830697129466901
+Hospitalisation cohort,event_year,All-fourteen-positive only,2021,4,1,1.606425702811245,25,0.008856219279989372
+Hospitalisation cohort,event_year,All-fourteen-positive only,2022,70,1,28.11244979919679,1.4285714285714286,0.07123086942364051
+Hospitalisation cohort,event_year,All-fourteen-positive only,2023,47,0,18.87550200803213,0,0.050965083495987856
+Hospitalisation cohort,event_year,All-fourteen-positive only,2024,27,0,10.843373493975903,0,0.01485573431344499
+Hospitalisation cohort,event_year,All-fourteen-positive only,2025,23,0,9.236947791164658,0,0.024289274701136315
+Hospitalisation cohort,event_year,Both patterns,2017,3,0,5.555555555555555,0,0.0031068122035583356
+Hospitalisation cohort,event_year,Both patterns,2018,1,0,1.8518518518518519,0,0.0018867212558016679
+Hospitalisation cohort,event_year,Both patterns,2019,3,0,5.555555555555555,0,0.0034443959677604536
+Hospitalisation cohort,event_year,Both patterns,2020,2,0,3.7037037037037037,0,0.007322788517867604
+Hospitalisation cohort,event_year,Both patterns,2021,1,0,1.8518518518518519,0,0.002214054819997343
+Hospitalisation cohort,event_year,Both patterns,2022,33,2,61.111111111111114,6.0606060606060606,0.033580267014001956
+Hospitalisation cohort,event_year,Both patterns,2023,2,1,3.7037037037037037,50,0.002168726957276079
+Hospitalisation cohort,event_year,Both patterns,2024,6,0,11.11111111111111,0,0.003301274291876664
+Hospitalisation cohort,event_year,Both patterns,2025,3,1,5.555555555555555,33.333333333333336,0.0031681662653656063
+Mortality cohort,event_year,Neither pattern,2017,156631,246,15.943254874657482,0.15705703213284727,99.88075348493157
+Mortality cohort,event_year,Neither pattern,2018,66135,49,6.73179103201456,0.07409087472593937,99.88068988431449
+Mortality cohort,event_year,Neither pattern,2019,82691,102,8.417003587031314,0.1233507878729245,99.41450864411263
+Mortality cohort,event_year,Neither pattern,2020,38338,29,3.902372489383446,0.07564296520423601,99.90097977902856
+Mortality cohort,event_year,Neither pattern,2021,58714,15,5.976417610247265,0.025547569574547808,99.88261912457683
+Mortality cohort,event_year,Neither pattern,2022,140192,112,14.269951589327666,0.07989043597352202,99.82980965741183
+Mortality cohort,event_year,Neither pattern,2023,120055,124,12.220233950986739,0.10328599391945359,99.86275162202628
+Mortality cohort,event_year,Neither pattern,2024,218646,245,22.255676751884106,0.11205327332766206,99.920939223742
+Mortality cohort,event_year,Neither pattern,2025,101026,128,10.28329811446742,0.12670005741096352,99.91889860347351
+Mortality cohort,event_year,All-seven-positive only,2017,146,0,20.33426183844011,0,0.09310155721919677
+Mortality cohort,event_year,All-seven-positive only,2018,56,0,7.7994428969359335,0,0.0845742592201045
+Mortality cohort,event_year,All-seven-positive only,2019,64,0,8.913649025069638,0,0.07694342253961384
+Mortality cohort,event_year,All-seven-positive only,2020,26,0,3.6211699164345403,0,0.06775067750677506
+Mortality cohort,event_year,All-seven-positive only,2021,51,0,7.103064066852368,0,0.08675977748668832
+Mortality cohort,event_year,All-seven-positive only,2022,103,0,14.345403899721449,0,0.07334562881415072
+Mortality cohort,event_year,All-seven-positive only,2023,89,0,12.395543175487465,0,0.07403094327067043
+Mortality cohort,event_year,All-seven-positive only,2024,128,0,17.827298050139277,0,0.058495834456788486
+Mortality cohort,event_year,All-seven-positive only,2025,55,0,7.66016713091922,0,0.05439727815800926
+Mortality cohort,event_year,All-fourteen-positive only,2017,32,0,4.426002766251729,0,0.020405820760371896
+Mortality cohort,event_year,All-fourteen-positive only,2018,21,0,2.904564315352697,0,0.03171534720753919
+Mortality cohort,event_year,All-fourteen-positive only,2019,413,0,57.12309820193638,0,0.49652552357594554
+Mortality cohort,event_year,All-fourteen-positive only,2020,10,0,1.3831258644536653,0,0.02605795288722118
+Mortality cohort,event_year,All-fourteen-positive only,2021,17,0,2.351313969571231,0,0.02891992582889611
+Mortality cohort,event_year,All-fourteen-positive only,2022,99,0,13.692946058091286,0,0.0704972548796206
+Mortality cohort,event_year,All-fourteen-positive only,2023,73,0,10.096818810511756,0,0.06072200964897687
+Mortality cohort,event_year,All-fourteen-positive only,2024,35,0,4.840940525587828,0,0.015994954734278102
+Mortality cohort,event_year,All-fourteen-positive only,2025,23,0,3.18118948824343,0,0.022747952684258416
+Mortality cohort,event_year,Both patterns,2017,9,0,11.538461538461538,0,0.005739137088854596
+Mortality cohort,event_year,Both patterns,2018,2,0,2.5641025641025643,0,0.0030205092578608752
+Mortality cohort,event_year,Both patterns,2019,10,0,12.820512820512821,0,0.012022409771814662
+Mortality cohort,event_year,Both patterns,2020,2,0,2.5641025641025643,0,0.005211590577444236
+Mortality cohort,event_year,Both patterns,2021,1,0,1.2820512820512822,0,0.0017011721075821241
+Mortality cohort,event_year,Both patterns,2022,37,0,47.43589743589744,0,0.026347458894403656
+Mortality cohort,event_year,Both patterns,2023,3,0,3.8461538461538463,0,0.002495425054067543
+Mortality cohort,event_year,Both patterns,2024,10,0,12.820512820512821,0,0.0045699870669366005
+Mortality cohort,event_year,Both patterns,2025,4,0,5.128205128205129,0,0.003956165684218855

@@ -1,0 +1,9 @@
+definition,group,denominator,n_all14_yes,pct_all14_yes,reproduces_script70
+"Script 70 definition: cleaned file, all seven comorbidity fields recorded (any sign recording)",All seven comorbidities 'yes',1540,184,11.948051948051948,TRUE
+"Script 70 definition: cleaned file, all seven comorbidity fields recorded (any sign recording)",Other records,1926223,1136,0.058975518410900506,TRUE
+"Cleaned file, all seven comorbidity AND all 14 sign fields recorded",All seven comorbidities 'yes',1540,184,11.948051948051948,NA
+"Cleaned file, all seven comorbidity AND all 14 sign fields recorded",Other records,1926223,1136,0.058975518410900506,NA
+Core-3 eligible cohort (any recording),All seven comorbidities 'yes',875,82,9.371428571428572,NA
+Core-3 eligible cohort (any recording),Other records,1073921,766,0.07132740676455716,NA
+"Core-3 eligible cohort, all seven comorbidity AND all 14 sign fields recorded",All seven comorbidities 'yes',875,82,9.371428571428572,NA
+"Core-3 eligible cohort, all seven comorbidity AND all 14 sign fields recorded",Other records,1073907,766,0.07132833662505227,NA

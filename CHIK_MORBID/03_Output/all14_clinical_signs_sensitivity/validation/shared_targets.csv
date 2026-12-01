@@ -1,0 +1,9 @@
+outcome,target,sets,identical_target
+death,TA,"A_TA,B_TA,C_TA,D_TA",TRUE
+death,TB,"B_TB,A_TB",TRUE
+death,TC,"C_TC,A_TC",TRUE
+death,TD,"D_TD,A_TD",TRUE
+hosp,TA,"A_TA,B_TA,C_TA,D_TA",TRUE
+hosp,TB,"B_TB,A_TB",TRUE
+hosp,TC,"C_TC,A_TC",TRUE
+hosp,TD,"D_TD,A_TD",TRUE

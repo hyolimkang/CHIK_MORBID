@@ -1,0 +1,97 @@
+cohort,variable,group,core_profile,n,events,pct_of_group,crude_risk_pct,pct_of_key_in_cohort
+Core-3 eligible cohort,core_profile,Neither pattern,CKD,1825,NA,0.17005931109671948,NA,99.94523548740416
+Core-3 eligible cohort,core_profile,Neither pattern,DM,16682,NA,1.55448187820026,NA,99.964046021093
+Core-3 eligible cohort,core_profile,Neither pattern,DM+CKD,340,NA,0.03168228261527924,NA,100
+Core-3 eligible cohort,core_profile,Neither pattern,DM+HTN,31042,NA,2.892592402774995,NA,99.98711589254654
+Core-3 eligible cohort,core_profile,Neither pattern,DM+HTN+CKD,817,NA,0.07613066146083278,NA,48.25753101004135
+Core-3 eligible cohort,core_profile,Neither pattern,HTN,87109,NA,8.117093989218706,NA,99.9816355810617
+Core-3 eligible cohort,core_profile,Neither pattern,HTN+CKD,1039,NA,0.09681732834492687,NA,99.90384615384616
+Core-3 eligible cohort,core_profile,Neither pattern,None,934301,NA,87.06114214628828,NA,99.92117967398116
+Core-3 eligible cohort,core_profile,All-seven-positive only,CKD,0,NA,0,NA,0
+Core-3 eligible cohort,core_profile,All-seven-positive only,DM,0,NA,0,NA,0
+Core-3 eligible cohort,core_profile,All-seven-positive only,DM+CKD,0,NA,0,NA,0
+Core-3 eligible cohort,core_profile,All-seven-positive only,DM+HTN,0,NA,0,NA,0
+Core-3 eligible cohort,core_profile,All-seven-positive only,DM+HTN+CKD,793,NA,100,NA,46.83992911990549
+Core-3 eligible cohort,core_profile,All-seven-positive only,HTN,0,NA,0,NA,0
+Core-3 eligible cohort,core_profile,All-seven-positive only,HTN+CKD,0,NA,0,NA,0
+Core-3 eligible cohort,core_profile,All-seven-positive only,None,0,NA,0,NA,0
+Core-3 eligible cohort,core_profile,All-fourteen-positive only,CKD,1,NA,0.13054830287206268,NA,0.054764512595837894
+Core-3 eligible cohort,core_profile,All-fourteen-positive only,DM,6,NA,0.783289817232376,NA,0.03595397890699904
+Core-3 eligible cohort,core_profile,All-fourteen-positive only,DM+CKD,0,NA,0,NA,0
+Core-3 eligible cohort,core_profile,All-fourteen-positive only,DM+HTN,4,NA,0.5221932114882507,NA,0.012884107453456162
+Core-3 eligible cohort,core_profile,All-fourteen-positive only,DM+HTN+CKD,1,NA,0.13054830287206268,NA,0.05906674542232723
+Core-3 eligible cohort,core_profile,All-fourteen-positive only,HTN,16,NA,2.088772845953003,NA,0.01836441893830703
+Core-3 eligible cohort,core_profile,All-fourteen-positive only,HTN+CKD,1,NA,0.13054830287206268,NA,0.09615384615384616
+Core-3 eligible cohort,core_profile,All-fourteen-positive only,None,737,NA,96.21409921671018,NA,0.0788203260188356
+Core-3 eligible cohort,core_profile,Both patterns,CKD,0,NA,0,NA,0
+Core-3 eligible cohort,core_profile,Both patterns,DM,0,NA,0,NA,0
+Core-3 eligible cohort,core_profile,Both patterns,DM+CKD,0,NA,0,NA,0
+Core-3 eligible cohort,core_profile,Both patterns,DM+HTN,0,NA,0,NA,0
+Core-3 eligible cohort,core_profile,Both patterns,DM+HTN+CKD,82,NA,100,NA,4.843473124630833
+Core-3 eligible cohort,core_profile,Both patterns,HTN,0,NA,0,NA,0
+Core-3 eligible cohort,core_profile,Both patterns,HTN+CKD,0,NA,0,NA,0
+Core-3 eligible cohort,core_profile,Both patterns,None,0,NA,0,NA,0
+Hospitalisation cohort,core_profile,Neither pattern,CKD,1378,124,0.17776011929793784,8.99854862119013,99.92748368382887
+Hospitalisation cohort,core_profile,Neither pattern,DM,12786,598,1.6493765495961052,4.676990458313781,99.96091001485419
+Hospitalisation cohort,core_profile,Neither pattern,DM+CKD,262,27,0.033797642420943186,10.305343511450381,100
+Hospitalisation cohort,core_profile,Neither pattern,DM+HTN,24336,1447,3.139310786091883,5.945923734385273,99.99178239789629
+Hospitalisation cohort,core_profile,Neither pattern,DM+HTN+CKD,648,125,0.08359111560599689,19.290123456790123,51.023622047244096
+Hospitalisation cohort,core_profile,Neither pattern,HTN,67086,2756,8.654002440654178,4.108159675640223,99.98807643008317
+Hospitalisation cohort,core_profile,Neither pattern,HTN+CKD,828,131,0.10681086994099602,15.821256038647343,100
+Hospitalisation cohort,core_profile,Neither pattern,None,667878,20126,86.15535047639196,3.013424607488194,99.96527517923695
+Hospitalisation cohort,core_profile,All-seven-positive only,CKD,0,0,0,NA,0
+Hospitalisation cohort,core_profile,All-seven-positive only,DM,0,0,0,NA,0
+Hospitalisation cohort,core_profile,All-seven-positive only,DM+CKD,0,0,0,NA,0
+Hospitalisation cohort,core_profile,All-seven-positive only,DM+HTN,0,0,0,NA,0
+Hospitalisation cohort,core_profile,All-seven-positive only,DM+HTN+CKD,567,17,100,2.998236331569665,44.645669291338585
+Hospitalisation cohort,core_profile,All-seven-positive only,HTN,0,0,0,NA,0
+Hospitalisation cohort,core_profile,All-seven-positive only,HTN+CKD,0,0,0,NA,0
+Hospitalisation cohort,core_profile,All-seven-positive only,None,0,0,0,NA,0
+Hospitalisation cohort,core_profile,All-fourteen-positive only,CKD,1,0,0.40160642570281124,0,0.0725163161711385
+Hospitalisation cohort,core_profile,All-fourteen-positive only,DM,5,0,2.0080321285140563,0,0.039089985145805646
+Hospitalisation cohort,core_profile,All-fourteen-positive only,DM+CKD,0,0,0,NA,0
+Hospitalisation cohort,core_profile,All-fourteen-positive only,DM+HTN,2,0,0.8032128514056225,0,0.008217602103706138
+Hospitalisation cohort,core_profile,All-fourteen-positive only,DM+HTN+CKD,1,0,0.40160642570281124,0,0.07874015748031496
+Hospitalisation cohort,core_profile,All-fourteen-positive only,HTN,8,0,3.21285140562249,0,0.0119235699168331
+Hospitalisation cohort,core_profile,All-fourteen-positive only,HTN+CKD,0,0,0,NA,0
+Hospitalisation cohort,core_profile,All-fourteen-positive only,None,232,8,93.1726907630522,3.4482758620689653,0.034724820763048
+Hospitalisation cohort,core_profile,Both patterns,CKD,0,0,0,NA,0
+Hospitalisation cohort,core_profile,Both patterns,DM,0,0,0,NA,0
+Hospitalisation cohort,core_profile,Both patterns,DM+CKD,0,0,0,NA,0
+Hospitalisation cohort,core_profile,Both patterns,DM+HTN,0,0,0,NA,0
+Hospitalisation cohort,core_profile,Both patterns,DM+HTN+CKD,54,4,100,7.407407407407407,4.251968503937008
+Hospitalisation cohort,core_profile,Both patterns,HTN,0,0,0,NA,0
+Hospitalisation cohort,core_profile,Both patterns,HTN+CKD,0,0,0,NA,0
+Hospitalisation cohort,core_profile,Both patterns,None,0,0,0,NA,0
+Mortality cohort,core_profile,Neither pattern,CKD,1639,12,0.16683156424694737,0.7321537522879805,99.9390243902439
+Mortality cohort,core_profile,Neither pattern,DM,15296,53,1.5569588814651047,0.3464958158995816,99.96078943928899
+Mortality cohort,core_profile,Neither pattern,DM+CKD,313,4,0.0318598411283066,1.2779552715654952,100
+Mortality cohort,core_profile,Neither pattern,DM+HTN,28375,181,2.888252370657188,0.6378854625550661,99.98590507065083
+Mortality cohort,core_profile,Neither pattern,DM+HTN+CKD,738,28,0.07512000879453762,3.794037940379404,48.07817589576547
+Mortality cohort,core_profile,Neither pattern,HTN,79498,228,8.091992492070666,0.286799667916174,99.98239259482845
+Mortality cohort,core_profile,Neither pattern,HTN+CKD,923,22,0.09395090530807347,2.38353196099675,99.89177489177489
+Mortality cohort,core_profile,Neither pattern,None,855646,522,87.09503393632917,0.061006537750424826,99.91872406118117
+Mortality cohort,core_profile,All-seven-positive only,CKD,0,0,0,NA,0
+Mortality cohort,core_profile,All-seven-positive only,DM,0,0,0,NA,0
+Mortality cohort,core_profile,All-seven-positive only,DM+CKD,0,0,0,NA,0
+Mortality cohort,core_profile,All-seven-positive only,DM+HTN,0,0,0,NA,0
+Mortality cohort,core_profile,All-seven-positive only,DM+HTN+CKD,718,0,100,0,46.77524429967427
+Mortality cohort,core_profile,All-seven-positive only,HTN,0,0,0,NA,0
+Mortality cohort,core_profile,All-seven-positive only,HTN+CKD,0,0,0,NA,0
+Mortality cohort,core_profile,All-seven-positive only,None,0,0,0,NA,0
+Mortality cohort,core_profile,All-fourteen-positive only,CKD,1,0,0.13831258644536654,0,0.06097560975609756
+Mortality cohort,core_profile,All-fourteen-positive only,DM,6,0,0.8298755186721992,0,0.039210560711018166
+Mortality cohort,core_profile,All-fourteen-positive only,DM+CKD,0,0,0,NA,0
+Mortality cohort,core_profile,All-fourteen-positive only,DM+HTN,4,0,0.5532503457814661,0,0.014094929349166637
+Mortality cohort,core_profile,All-fourteen-positive only,DM+HTN+CKD,1,0,0.13831258644536654,0,0.06514657980456026
+Mortality cohort,core_profile,All-fourteen-positive only,HTN,14,0,1.9363762102351314,0,0.017607405171546433
+Mortality cohort,core_profile,All-fourteen-positive only,HTN+CKD,1,0,0.13831258644536654,0,0.10822510822510822
+Mortality cohort,core_profile,All-fourteen-positive only,None,696,0,96.2655601659751,0,0.0812759388188364
+Mortality cohort,core_profile,Both patterns,CKD,0,0,0,NA,0
+Mortality cohort,core_profile,Both patterns,DM,0,0,0,NA,0
+Mortality cohort,core_profile,Both patterns,DM+CKD,0,0,0,NA,0
+Mortality cohort,core_profile,Both patterns,DM+HTN,0,0,0,NA,0
+Mortality cohort,core_profile,Both patterns,DM+HTN+CKD,78,0,100,0,5.0814332247557
+Mortality cohort,core_profile,Both patterns,HTN,0,0,0,NA,0
+Mortality cohort,core_profile,Both patterns,HTN+CKD,0,0,0,NA,0
+Mortality cohort,core_profile,Both patterns,None,0,0,0,NA,0

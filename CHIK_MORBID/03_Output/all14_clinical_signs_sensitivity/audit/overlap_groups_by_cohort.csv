@@ -1,0 +1,21 @@
+cohort,group,n,pct_of_cohort,events,crude_risk_pct,lower_pct,upper_pct
+Cleaned file (event date 2015-2025),Neither pattern,2360144,99.88674549902235,NA,NA,NA,NA
+Cleaned file (event date 2015-2025),All-seven-positive only,1356,0.057389052064905494,NA,NA,NA,NA
+Cleaned file (event date 2015-2025),All-fourteen-positive only,1136,0.04807814391278219,NA,NA,NA,NA
+Cleaned file (event date 2015-2025),Both patterns,184,0.0077873049999576775,NA,NA,NA,NA
+Confirmed chikungunya,Neither pattern,1166272,99.85915094993908,NA,NA,NA,NA
+Confirmed chikungunya,All-seven-positive only,795,0.06806990565254209,NA,NA,NA,NA
+Confirmed chikungunya,All-fourteen-positive only,768,0.06575809753604066,NA,NA,NA,NA
+Confirmed chikungunya,Both patterns,82,0.007021046872337675,NA,NA,NA,NA
+Core-3 eligible cohort,Neither pattern,1073155,99.84731986349037,NA,NA,NA,NA
+Core-3 eligible cohort,All-seven-positive only,793,0.07378144317619344,NA,NA,NA,NA
+Core-3 eligible cohort,All-fourteen-positive only,766,0.07126933855354876,NA,NA,NA,NA
+Core-3 eligible cohort,Both patterns,82,0.007629354779883811,NA,NA,NA,NA
+Hospitalisation cohort,Neither pattern,775202,99.88789699924749,25334,3.2680514240159337,3.22870294274784,3.3078630567373946
+Hospitalisation cohort,All-seven-positive only,567,0.07306023152491006,17,2.998236331569665,1.8802378764302619,4.748828431905346
+Hospitalisation cohort,All-fourteen-positive only,249,0.03208465193951077,8,3.21285140562249,1.636819281182729,6.210572089377648
+Hospitalisation cohort,Both patterns,54,0.006958117288086672,4,7.407407407407407,2.918152776550484,17.554115838599948
+Mortality cohort,Neither pattern,982428,99.84562176621301,1050,0.10687806129304132,0.10060906935630635,0.11353723271149753
+Mortality cohort,All-seven-positive only,718,0.07297141004545976,0,0,0,0.5321748666210019
+Mortality cohort,All-fourteen-positive only,723,0.07347956749702982,0,0,0,0.5285139935367639
+Mortality cohort,Both patterns,78,0.007927256244492843,0,0,0,4.693780971219427

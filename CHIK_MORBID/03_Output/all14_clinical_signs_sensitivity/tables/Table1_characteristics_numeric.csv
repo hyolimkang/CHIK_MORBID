@@ -1,0 +1,22 @@
+Characteristic,All-14-positive,Other records,n_all14,n_other,pct_all14,pct_other
+N,848,"1,073,948",848,1073948,NA,NA
+"Age, median (IQR), years",41 (27–57),39 (24–54),NA,NA,NA,NA
+"Female, n (%)",521 (61.4),"655,064 (61.0)",521,655064,61.43867924528302,60.995876895343166
+"Aged < 1 year, n (%)",4 (0.47),"8,692 (0.81)",4,8692,0.4716981132075472,0.8093501733789717
+"Aged 0–14 years, n (%)",64 (7.5),"119,309 (11.1)",64,119309,7.547169811320755,11.109383322097532
+"Aged ≥ 60 years, n (%)",180 (21.2),"191,857 (17.9)",180,191857,21.22641509433962,17.86464521559703
+"Event year 2019, n (%)",428 (50.5),"103,943 (9.7)",428,103943,50.471698113207545,9.678587790097843
+"Resident in RJ, n (%)",417 (49.2),"124,371 (11.6)",417,124371,49.174528301886795,11.580728303418788
+"Laboratory confirmation, n (%)",581 (68.5),"440,015 (41.0)",581,440015,68.51415094339623,40.97172302569584
+"Notified by the municipality with most all-14-positive records, n (%)",396 (46.7),"1,273 (0.12)",396,1273,46.698113207547166,0.11853460316514394
+"Hospitalisation field missing or 'unknown', n (%)",545 (64.3),"298,179 (27.8)",545,298179,64.26886792452831,27.76475211090295
+"One underlying-condition field 'yes', n (%)",36 (4.2),"111,971 (10.4)",36,111971,4.245283018867925,10.426110016499868
+"All seven underlying conditions 'yes', n (%)",82 (9.7),793 (0.074),82,793,9.669811320754716,0.07383970173602446
+"HTN only profile, n (%)",16 (1.9),"87,109 (8.1)",16,87109,1.8867924528301887,8.111100351227433
+"DM + HTN + CKD profile, n (%)",83 (9.8),"1,610 (0.15)",83,1610,9.787735849056604,0.1499141485435049
+"Hospitalised (hospitalisation cohort), n / N (%)",12 / 303 (3.96),"25,351 / 775,769 (3.27)",NA,NA,NA,NA
+Hospitalisations observed / expected; standardised ratio (95% CI): all-14-positive,12 / 15.8; 0.76 (0.39–1.33),1 (reference: neither pattern),NA,NA,NA,NA
+   … all-14-positive only (not all-7-positive),8 / 7.6; 1.05 (0.46–2.08),1 (reference: neither pattern),NA,NA,NA,NA
+"Chikungunya deaths (mortality cohort), n / N (%)",0 / 801 (0.000),"1,050 / 983,146 (0.107)",NA,NA,NA,NA
+Deaths observed / expected; upper 97.5% limit of ratio: all-14-positive,0 / 1.98; upper limit 1.87,1 (reference: neither pattern),NA,NA,NA,NA
+   … all-14-positive only (not all-7-positive),0 / 0.82; upper limit 4.52,1 (reference: neither pattern),NA,NA,NA,NA

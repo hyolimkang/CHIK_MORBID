@@ -1,0 +1,31 @@
+panel,item,row,k,N,pct
+A,All-seven-positive only,2,793,1074796,NA
+A,Both patterns,2,82,1074796,NA
+A,Both patterns,1,82,1074796,NA
+A,All-fourteen-positive only,1,766,1074796,NA
+B,All-fourteen-positive,CKD,1,1826,0.054764512595837894
+B,All-seven-positive,CKD,0,1826,0
+B,All-fourteen-positive,DM,6,16688,0.03595397890699904
+B,All-seven-positive,DM,0,16688,0
+B,All-fourteen-positive,DM+CKD,0,340,0
+B,All-seven-positive,DM+CKD,0,340,0
+B,All-fourteen-positive,DM+HTN,4,31046,0.012884107453456162
+B,All-seven-positive,DM+HTN,0,31046,0
+B,All-fourteen-positive,DM+HTN+CKD,83,1693,4.90253987005316
+B,All-seven-positive,DM+HTN+CKD,875,1693,51.683402244536325
+B,All-fourteen-positive,HTN,16,87125,0.01836441893830703
+B,All-seven-positive,HTN,0,87125,0
+B,All-fourteen-positive,HTN+CKD,1,1040,0.09615384615384616
+B,All-seven-positive,HTN+CKD,0,1040,0
+B,All-fourteen-positive,None,737,935038,0.0788203260188356
+B,All-seven-positive,None,0,935038,0
+C,All-fourteen-positive,0-14,64,119373,0.05361346368106691
+C,All-seven-positive,0-14,96,119373,0.08042019552160036
+C,All-fourteen-positive,15-39,329,422576,0.07785581765173602
+C,All-seven-positive,15-39,379,422576,0.0896880087842187
+C,All-fourteen-positive,40-59,275,340810,0.08069012059505296
+C,All-seven-positive,40-59,297,340810,0.08714533024265719
+C,All-fourteen-positive,60-74,138,146461,0.09422303548384894
+C,All-seven-positive,60-74,86,146461,0.05871870327254355
+C,All-fourteen-positive,75+,42,45576,0.09215376513954714
+C,All-seven-positive,75+,17,45576,0.03730033350886432

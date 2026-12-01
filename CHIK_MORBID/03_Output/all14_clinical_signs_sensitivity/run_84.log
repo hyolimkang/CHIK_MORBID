@@ -1,0 +1,652 @@
+    raw_field dictionary_item    dictionary_label_pt dictionary_section
+1       FEBRE              24                  Febre    Sinais clínicos
+2     MIALGIA              25                Mialgia    Sinais clínicos
+3    CEFALEIA              26               Cefaleia    Sinais clínicos
+4    EXANTEMA              27               Exantema    Sinais clínicos
+5      VOMITO              28                 Vômito    Sinais clínicos
+6      NAUSEA              29                 Náusea    Sinais clínicos
+7  DOR_COSTAS              30        Dor nas  costas    Sinais clínicos
+8  CONJUNTVIT              31           Conjuntivite    Sinais clínicos
+9     ARTRITE              32                Artrite    Sinais clínicos
+10  ARTRALGIA              33     Artralgia  intensa    Sinais clínicos
+11 PETEQUIA_N              34              Petéquias    Sinais clínicos
+12 LEUCOPENIA              35             Leucopenia    Sinais clínicos
+13       LACO              36          Prova do laço    Sinais clínicos
+14  DOR_RETRO              37      Dor  retroorbital    Sinais clínicos
+15   DIABETES              38               Diabetes            Doenças
+16 HIPERTENSA              42  Hipertensão  arterial            Doenças
+17      RENAL              41  Doença renal  crônica            Doenças
+18  HEPATOPAT              40           Hepatopatias            Doenças
+19  HEMATOLOG              39 Doenças  hematológicas            Doenças
+20 ACIDO_PEPT              43 Doença ácido-  péptica            Doenças
+21 AUTO_IMUNE              44  Doenças auto-  imunes            Doenças
+   documented_1_sim documented_2_nao documented_9_ignorado mandatory_field
+1              TRUE             TRUE                 FALSE            TRUE
+2              TRUE             TRUE                 FALSE            TRUE
+3              TRUE             TRUE                 FALSE            TRUE
+4              TRUE             TRUE                 FALSE            TRUE
+5              TRUE             TRUE                 FALSE            TRUE
+6              TRUE             TRUE                 FALSE            TRUE
+7              TRUE             TRUE                 FALSE            TRUE
+8              TRUE             TRUE                 FALSE            TRUE
+9              TRUE             TRUE                 FALSE            TRUE
+10             TRUE             TRUE                 FALSE            TRUE
+11             TRUE             TRUE                 FALSE            TRUE
+12             TRUE             TRUE                 FALSE            TRUE
+13             TRUE             TRUE                 FALSE            TRUE
+14             TRUE             TRUE                 FALSE            TRUE
+15             TRUE             TRUE                 FALSE            TRUE
+16             TRUE             TRUE                 FALSE            TRUE
+17             TRUE             TRUE                 FALSE            TRUE
+18             TRUE             TRUE                 FALSE            TRUE
+19             TRUE             TRUE                 FALSE            TRUE
+20             TRUE             TRUE                 FALSE            TRUE
+21             TRUE             TRUE                 FALSE            TRUE
+[84 15:51:59] dictionary: 14 sign fields verified (items 24-37, 'Sinais clinicos', 1 = Sim, 2 = Nao); laco_n listed separately: TRUE
+[84 15:51:59] CHIKBR15.csv.zip: 53271 rows; 0 of 14 sign fields; 0 comorbidity fields; readr problems 0
+[84 15:52:00] CHIKBR16.csv.zip: 316602 rows; 0 of 14 sign fields; 0 comorbidity fields; readr problems 0
+[84 15:52:04] CHIKBR17.csv.zip: 247662 rows; 14 of 14 sign fields; 7 comorbidity fields; readr problems 0
+[84 15:52:06] CHIKBR18.csv.zip: 118779 rows; 14 of 14 sign fields; 7 comorbidity fields; readr problems 0
+[84 15:52:09] CHIKBR19.csv.zip: 178147 rows; 14 of 14 sign fields; 7 comorbidity fields; readr problems 0
+[84 15:52:11] CHIKBR20.csv.zip: 102496 rows; 14 of 14 sign fields; 7 comorbidity fields; readr problems 0
+[84 15:52:13] CHIKBR21.csv.zip: 128991 rows; 14 of 14 sign fields; 7 comorbidity fields; readr problems 0
+[84 15:52:18] CHIKBR22.csv.zip: 274331 rows; 14 of 14 sign fields; 7 comorbidity fields; readr problems 0
+[84 15:52:22] CHIKBR23.csv.zip: 266442 rows; 14 of 14 sign fields; 7 comorbidity fields; readr problems 0
+[84 15:52:29] CHIKBR24.csv.zip: 426214 rows; 14 of 14 sign fields; 7 comorbidity fields; readr problems 0
+[84 15:52:33] CHIKBR25.csv.zip: 253753 rows; 14 of 14 sign fields; 7 comorbidity fields; readr problems 0
+               file source_year  raw_field field_in_header n_rows n_blank
+1  CHIKBR15.csv.zip        2015 ID_UNIDADE           FALSE  53271   53271
+2  CHIKBR16.csv.zip        2016 ID_UNIDADE           FALSE 316602  316602
+3  CHIKBR17.csv.zip        2017 ID_UNIDADE            TRUE 247662     178
+4  CHIKBR18.csv.zip        2018 ID_UNIDADE            TRUE 118779     534
+5  CHIKBR19.csv.zip        2019 ID_UNIDADE            TRUE 178147  178147
+6  CHIKBR20.csv.zip        2020 ID_UNIDADE            TRUE 102496      39
+7  CHIKBR21.csv.zip        2021 ID_UNIDADE            TRUE 128991       5
+8  CHIKBR22.csv.zip        2022 ID_UNIDADE            TRUE 274331      55
+9  CHIKBR23.csv.zip        2023 ID_UNIDADE            TRUE 266442     510
+10 CHIKBR24.csv.zip        2024 ID_UNIDADE            TRUE 426214    2085
+11 CHIKBR25.csv.zip        2025 ID_UNIDADE            TRUE 253753      78
+      pct_blank                                        status
+1  1.000000e+02                              absent from file
+2  1.000000e+02                              absent from file
+3  7.187215e-02                                     available
+4  4.495744e-01                                     available
+5  1.000000e+02 blank in every row (structurally unavailable)
+6  3.805027e-02                                     available
+7  3.876239e-03                                     available
+8  2.004877e-02                                     available
+9  1.914113e-01                                     available
+10 4.891909e-01                                     available
+11 3.073855e-02                                     available
+   check                                                                   
+1  Rows after reproduced cleaning filter = rows in cleaned file            
+2  Source year                                                             
+3  Notification date                                                       
+4  Onset date                                                              
+5  Decoded age (exact)                                                     
+6  Sex (CS_SEXO M/F/I)                                                     
+7  Residence state code                                                    
+8  Residence municipality (6-digit codes)                                  
+9  Sign field FEBRE -> cleaned fever (documented recode)                   
+10 Sign field ARTRALGIA -> cleaned arthralgia (documented recode)          
+11 Sign field EXANTEMA -> cleaned rash (documented recode)                 
+12 Sign field MIALGIA -> cleaned myalgia (documented recode)               
+13 Sign field CEFALEIA -> cleaned headache (documented recode)             
+14 Comorbidity field DIABETES -> cleaned diabetes (documented recode)      
+15 Comorbidity field HIPERTENSA -> cleaned hypertension (documented recode)
+16 Comorbidity field RENAL -> cleaned renal_disease (documented recode)    
+17 Comorbidity field HEPATOPAT -> cleaned hepatopathy (documented recode)  
+18 Comorbidity field HEMATOLOG -> cleaned hematologic (documented recode)  
+19 Comorbidity field ACIDO_PEPT -> cleaned peptic_ulcer (documented recode)
+20 Comorbidity field AUTO_IMUNE -> cleaned autoimmune (documented recode)  
+21 HOSPITALIZ -> hospitalised                                              
+22 CLASSI_FIN = 13 <-> is_confirmed_chik                                   
+23 CRITERIO -> criterion                                                   
+24 EVOLUCAO -> evolution                                                   
+   n_compared n_mismatch pass
+1  2362820    0          TRUE
+2  2362820    0          TRUE
+3  2362820    0          TRUE
+4  2362820    0          TRUE
+5  2362820    0          TRUE
+6  2362820    0          TRUE
+7  2362820    0          TRUE
+8  2362820    0          TRUE
+9  2362820    0          TRUE
+10 2362820    0          TRUE
+11 2362820    0          TRUE
+12 2362820    0          TRUE
+13 2362820    0          TRUE
+14 2362820    0          TRUE
+15 2362820    0          TRUE
+16 2362820    0          TRUE
+17 2362820    0          TRUE
+18 2362820    0          TRUE
+19 2362820    0          TRUE
+20 2362820    0          TRUE
+21 2362820    0          TRUE
+22 2362820    0          TRUE
+23 2362820    0          TRUE
+24 2362820    0          TRUE
+[84 15:54:13] alignment: 24 / 24 row-by-row checks passed on 2362820 records
+    eligible       hosp_n  hosp_events      death_n death_events 
+        TRUE         TRUE         TRUE         TRUE         TRUE 
+                                                                                 check
+1                                                           Cleaned records with flags
+2                                                     all14_yes implies all14_recorded
+3                                       all14_recorded implies all 14 fields available
+4                                          n_signs_recorded = n_signs_yes + n_signs_no
+5                              n_signs_yes + no + 9 + blank + other + unavailable = 14
+6  Sign fields structurally unavailable only in files without the fields (CHIKBR15-16)
+7                  Raw all-seven (codes = 1) = cleaned all-seven ('yes'), every record
+8                       Records with a code outside {1, 2, 9, blank} in any sign field
+9                                                          Exactly 14 sign fields used
+10                                           Field names = data-dictionary items 24-37
+     value
+1  2362820
+2        1
+3        1
+4        1
+5        1
+6        1
+7        1
+8        4
+9        1
+10       1
+[84 15:55:05] record-level flags saved (git-ignored)
+                                               universe n_total
+1 All raw records (11 annual files, before date filter) 2366688
+2                   Cleaned file (event date 2015-2025) 2362820
+3    Cleaned file, files with sign fields (CHIKBR17-25) 1994712
+4                                 Confirmed chikungunya 1167917
+5                                Core-3 eligible cohort 1074796
+6                                Hospitalisation cohort  776072
+7                                      Mortality cohort  983947
+  n_all14_recorded n_all14_yes pct_all14_yes_of_total
+1          1930084        1320                0.05577
+2          1928117        1320                0.05587
+3          1928117        1320                0.06617
+4          1077998         850                0.07278
+5          1074796         848                0.07890
+6           776072         303                0.03904
+7           983947         801                0.08141
+  pct_all14_yes_of_all14_recorded n_both_all7_all14 events_excluded_C
+1                         0.06839               184                NA
+2                         0.06846               184                NA
+3                         0.06846               184                NA
+4                         0.07885                82                NA
+5                         0.07890                82                NA
+6                         0.03904                54                12
+7                         0.08141                78                 0
+                             universe denominator_all14_recorded   n_0  n_10
+1 Cleaned file (event date 2015-2025)                    1928117 50552 24890
+2               Confirmed chikungunya                    1077998 30881 15176
+3              Core-3 eligible cohort                    1074796 30680 15104
+4              Hospitalisation cohort                     776072 13948 11160
+5                    Mortality cohort                     983947 26424 13599
+  n_11 n_12 n_13 n_14 ratio_11_to_10 ratio_12_to_11 ratio_13_to_12
+1 9364 2995 1003 1320         0.3762         0.3198         0.3349
+2 5759 1777  551  850         0.3795         0.3086         0.3101
+3 5735 1769  551  848         0.3797         0.3085         0.3115
+4 4278 1241  372  303         0.3833         0.2901         0.2998
+5 5167 1539  486  801         0.3800         0.2979         0.3158
+  ratio_14_to_13 excess_factor_14
+1         1.3161            3.930
+2         1.5426            4.975
+3         1.5390            4.941
+4         0.8145            2.717
+5         1.6481            5.219
+                              universe         stratifier
+                                <char>             <char>
+1: Cleaned file (event date 2015-2025)         Event year
+2: Cleaned file (event date 2015-2025)  Notification year
+3: Cleaned file (event date 2015-2025) State of residence
+4: Cleaned file (event date 2015-2025)        Source file
+5:              Core-3 eligible cohort         Event year
+6:              Core-3 eligible cohort  Notification year
+7:              Core-3 eligible cohort State of residence
+8:              Core-3 eligible cohort        Source file
+   n_strata_ge1000_recorded n_with_14_gt_13 n_with_any_14  min_pct14 max_pct14
+                      <int>           <int>         <int>      <num>     <num>
+1:                       10               3            10 0.02093541 0.3832728
+2:                       10               2             9 0.00000000 0.3846497
+3:                       27               7            23 0.00000000 0.3820818
+4:                        9               2             9 0.02084536 0.3854219
+5:                        9               2             9 0.02558550 0.4100756
+6:                        9               2             9 0.02545455 0.4112048
+7:                       22               6            19 0.00000000 0.3341667
+8:                        9               2             9 0.02544807 0.4119245
+                             universe
+1 Cleaned file (event date 2015-2025)
+2              Core-3 eligible cohort
+3 Cleaned file (event date 2015-2025)
+4              Core-3 eligible cohort
+                                                          level
+1 Notifying health unit (ID_UNIDADE; files other than CHIKBR19)
+2 Notifying health unit (ID_UNIDADE; files other than CHIKBR19)
+3                Notifying municipality (ID_MUNICIP; all files)
+4                Notifying municipality (ID_MUNICIP; all files)
+  n_records_covered n_all14_covered n_units n_units_with_all14 n_all14_records
+1           1756778             673   36705                286             673
+2            968286             422   25047                171             422
+3           1928117            1320    4773                197            1320
+4           1074796             848    3776                113             848
+  pct_all14_from_top1_unit pct_all14_from_top10_units
+1                     9.36                       42.8
+2                    13.03                       52.6
+3                    45.68                       72.2
+4                    46.70                       79.1
+  pct_all14_from_top50_units pct_recorded_records_in_top10_all14_units
+1                       63.2                                     0.153
+2                       71.3                                     0.444
+3                       87.3                                     7.293
+4                       92.6                                     9.786
+  n_units_with_ge10_all14 median_within_unit_pct_all14_units_ge10
+1                      12                                   10.77
+2                       7                                   21.88
+3                      15                                    2.09
+4                      10                                    4.14
+  n_units_ge20_recorded_with_within_pct_ge10
+1                                          7
+2                                          8
+3                                          5
+4                                          4
+  n_all14_in_units_ge20_recorded_with_within_pct_ge10 n_units_ge500_recorded
+1                                                 218                    619
+2                                                 183                    321
+3                                                 713                    588
+4                                                 501                    302
+  n_units_ge500_with_14_gt_13 n_units_ge500_with_any_14
+1                          39                        70
+2                          17                        31
+3                          63                       132
+4                          33                        74
+  n_units_ge500_with_zero_14
+1                        549
+2                        290
+3                        456
+4                        228
+                                       cl_grp       n n_event_year_2019
+1         Other records (not all-14-positive) 1073948            103943
+2       All-14-positive, other municipalities     452                33
+3 All-14-positive, top notifying municipality     396               395
+4   Other records, top notifying municipality    1273               698
+  notifying_state pct_hosp_field_missing_or_unknown n_in_hosp_cohort
+1            <NA>                              27.8           775769
+2            <NA>                              34.1              298
+3              RJ                              98.7                5
+4              RJ                              57.3              544
+  n_hospitalised n_in_mortality_cohort pct_lab_confirmed median_age n_all7
+1          25351                983146              41.0       39.0    793
+2             11                   406              41.6       39.0     77
+3              1                   395              99.2       44.5      5
+4             18                  1263              87.6       47.0      0
+  pct_unit_code_not_published
+1                        9.59
+2                        6.86
+3                       99.75
+4                       54.36
+                                                                                          subset
+1                                                            Core-3 eligible cohort, all records
+2                                               Excluding state of residence Rio de Janeiro (RJ)
+3                                                                      Excluding event year 2019
+4                                                               Excluding RJ and event year 2019
+5                         Excluding the notifying municipality with most all-14-positive records
+6                    Excluding the 10 notifying municipalities with most all-14-positive records
+7 Files with unit codes (not CHIKBR19), excluding the 10 units with most all-14-positive records
+8      Files with unit codes (not CHIKBR19), excluding units with >= 10% all-14-positive records
+9                                                           Excluding all-seven-positive records
+  n_recorded n_11 n_12 n_13 n_14 pct_14 ratio_13_to_12 ratio_14_to_13
+1    1074796 5735 1769  551  848 0.0789          0.311          1.539
+2     950008 5357 1624  514  431 0.0454          0.317          0.839
+3     970425 5200 1599  501  420 0.0433          0.313          0.838
+4     923716 5064 1532  493  414 0.0448          0.322          0.840
+5    1073127 5732 1768  546  452 0.0421          0.309          0.828
+6     969618 5239 1571  428  177 0.0183          0.272          0.414
+7     967077 5146 1527  412  200 0.0207          0.270          0.485
+8     970485 5167 1568  427  246 0.0253          0.272          0.576
+9    1073921 5694 1731  524  766 0.0713          0.303          1.462
+  excess_factor_14
+1             4.94
+2             2.65
+3             2.68
+4             2.61
+5             2.68
+6             1.52
+7             1.80
+8             2.12
+9             4.83
+     state event_year n_recorded  n_13  n_14 pct_of_all14 pct_within_cell
+    <char>      <int>      <int> <int> <int>        <num>           <num>
+ 1:     RJ       2019      78079    29   411    48.466981      0.52638994
+ 2:     BA       2022      14554     4    60     7.075472      0.41225780
+ 3:     MG       2024     149421    85    44     5.188679      0.02944700
+ 4:     MG       2023      85004    27    42     4.952830      0.04940944
+ 5:     CE       2022      50934    40    38     4.481132      0.07460635
+ 6:     CE       2017     107312    40    35     4.127358      0.03261518
+ 7:     SP       2023       2687    35    31     3.655660      1.15370301
+ 8:     PE       2022      13069     1    30     3.537736      0.22955085
+ 9:     PB       2018        621     4    17     2.004717      2.73752013
+10:     PB       2021       9256     5    16     1.886792      0.17286085
+                universe                  group       n mean_age median_age
+1  Confirmed chikungunya  All-fourteen-positive     850     42.1       41.5
+2  Confirmed chikungunya Other, all 14 recorded 1077148     39.8       39.0
+3  Confirmed chikungunya   Other, any recording 1167067     39.7       39.0
+4 Core-3 eligible cohort  All-fourteen-positive     848     42.1       41.0
+5 Core-3 eligible cohort Other, all 14 recorded 1073948     39.8       39.0
+6 Core-3 eligible cohort   Other, any recording 1073948     39.8       39.0
+  q1_age q3_age pct_female n_units
+1     27     57       61.4     172
+2     24     54       60.9   25093
+3     24     54       61.1   25093
+4     27     57       61.4     171
+5     24     54       61.0   25043
+6     24     54       61.0   25043
+                  cohort                  group      n events crude_risk_pct
+1 Hospitalisation cohort  All-fourteen-positive    303     12          3.960
+2 Hospitalisation cohort Other, all 14 recorded 775769  25351          3.268
+3 Hospitalisation cohort   Other, any recording 775769  25351          3.268
+4 Hospitalisation cohort            All records 776072  25363          3.268
+5       Mortality cohort  All-fourteen-positive    801      0          0.000
+6       Mortality cohort Other, all 14 recorded 983146   1050          0.107
+7       Mortality cohort   Other, any recording 983146   1050          0.107
+8       Mortality cohort            All records 983947   1050          0.107
+  lower_pct upper_pct
+1     2.280     6.794
+2     3.229     3.308
+3     3.229     3.308
+4     3.229     3.308
+5     0.000     0.477
+6     0.101     0.113
+7     0.101     0.113
+8     0.100     0.113
+                 universe
+1   Confirmed chikungunya
+2   Confirmed chikungunya
+3   Confirmed chikungunya
+4   Confirmed chikungunya
+5   Confirmed chikungunya
+6   Confirmed chikungunya
+7   Confirmed chikungunya
+8   Confirmed chikungunya
+9   Confirmed chikungunya
+10 Core-3 eligible cohort
+11 Core-3 eligible cohort
+12 Core-3 eligible cohort
+13 Core-3 eligible cohort
+14 Core-3 eligible cohort
+15 Core-3 eligible cohort
+16 Core-3 eligible cohort
+17 Core-3 eligible cohort
+18 Core-3 eligible cohort
+                                                                                                                                      marker
+1                                                                                                                              Aged < 1 year
+2                                                                                                                             Aged 1-4 years
+3                                                                                 Aged < 1 year with all six patient-reported symptoms 'yes'
+4                                                                                                     Laboratory confirmation (CRITERIO = 1)
+5                                                                                                                Hospitalisation field 'yes'
+6                                                                                                      All seven underlying conditions 'yes'
+7                                                                                                              Any alarm sign recorded 'yes'
+8  From a unit with >= 10% all-14-positive records (units with >= 20 records with all 14 recorded, cleaned file; CHIKBR19 has no unit codes)
+9                                                                             Notified by the municipality with most all-14-positive records
+10                                                                                                                             Aged < 1 year
+11                                                                                                                            Aged 1-4 years
+12                                                                                Aged < 1 year with all six patient-reported symptoms 'yes'
+13                                                                                                    Laboratory confirmation (CRITERIO = 1)
+14                                                                                                               Hospitalisation field 'yes'
+15                                                                                                     All seven underlying conditions 'yes'
+16                                                                                                             Any alarm sign recorded 'yes'
+17 From a unit with >= 10% all-14-positive records (units with >= 20 records with all 14 recorded, cleaned file; CHIKBR19 has no unit codes)
+18                                                                            Notified by the municipality with most all-14-positive records
+   n_all14 denom_all14 pct_all14 n_other_all14_recorded denom_other pct_other
+1        4         850     0.471                   8755     1077148    0.8128
+2       10         850     1.176                  18110     1077148    1.6813
+3        4         850     0.471                    234     1077148    0.0217
+4      583         850    68.588                 441398     1077148   40.9784
+5       13         850     1.529                  25515     1077148    2.3688
+6       82         850     9.647                    795     1077148    0.0738
+7        0         850     0.000                      0     1077148    0.0000
+8      176         850    20.706                    719     1077148    0.0668
+9      396         850    46.588                   1276     1077148    0.1185
+10       4         848     0.472                   8692     1073948    0.8094
+11      10         848     1.179                  18074     1073948    1.6829
+12       4         848     0.472                    234     1073948    0.0218
+13     581         848    68.514                 440015     1073948   40.9717
+14      12         848     1.415                  25351     1073948    2.3605
+15      82         848     9.670                    793     1073948    0.0738
+16       0         848     0.000                      0     1073948    0.0000
+17     176         848    20.755                    718     1073948    0.0669
+18     396         848    46.698                   1273     1073948    0.1185
+                                cohort                      group       n
+1  Cleaned file (event date 2015-2025)            Neither pattern 2360144
+2  Cleaned file (event date 2015-2025)    All-seven-positive only    1356
+3  Cleaned file (event date 2015-2025) All-fourteen-positive only    1136
+4  Cleaned file (event date 2015-2025)              Both patterns     184
+5                Confirmed chikungunya            Neither pattern 1166272
+6                Confirmed chikungunya    All-seven-positive only     795
+7                Confirmed chikungunya All-fourteen-positive only     768
+8                Confirmed chikungunya              Both patterns      82
+9               Core-3 eligible cohort            Neither pattern 1073155
+10              Core-3 eligible cohort    All-seven-positive only     793
+11              Core-3 eligible cohort All-fourteen-positive only     766
+12              Core-3 eligible cohort              Both patterns      82
+13              Hospitalisation cohort            Neither pattern  775202
+14              Hospitalisation cohort    All-seven-positive only     567
+15              Hospitalisation cohort All-fourteen-positive only     249
+16              Hospitalisation cohort              Both patterns      54
+17                    Mortality cohort            Neither pattern  982428
+18                    Mortality cohort    All-seven-positive only     718
+19                    Mortality cohort All-fourteen-positive only     723
+20                    Mortality cohort              Both patterns      78
+   pct_of_cohort events crude_risk_pct lower_pct upper_pct
+1       99.88675     NA             NA        NA        NA
+2        0.05739     NA             NA        NA        NA
+3        0.04808     NA             NA        NA        NA
+4        0.00779     NA             NA        NA        NA
+5       99.85915     NA             NA        NA        NA
+6        0.06807     NA             NA        NA        NA
+7        0.06576     NA             NA        NA        NA
+8        0.00702     NA             NA        NA        NA
+9       99.84732     NA             NA        NA        NA
+10       0.07378     NA             NA        NA        NA
+11       0.07127     NA             NA        NA        NA
+12       0.00763     NA             NA        NA        NA
+13      99.88790  25334          3.268     3.229     3.308
+14       0.07306     17          2.998     1.880     4.749
+15       0.03208      8          3.213     1.637     6.211
+16       0.00696      4          7.407     2.918    17.554
+17      99.84562   1050          0.107     0.101     0.114
+18       0.07297      0          0.000     0.000     0.532
+19       0.07348      0          0.000     0.000     0.529
+20       0.00793      0          0.000     0.000     4.694
+                               cohort n_total n_all7 n_all14 n_both
+1 Cleaned file (event date 2015-2025) 2362820   1540    1320    184
+2               Confirmed chikungunya 1167917    877     850     82
+3              Core-3 eligible cohort 1074796    875     848     82
+4              Hospitalisation cohort  776072    621     303     54
+5                    Mortality cohort  983947    796     801     78
+  n_all14_only_additional_after_all7 n_union_D
+1                               1136      2676
+2                                768      1645
+3                                766      1641
+4                                249       870
+5                                723      1519
+  pct_all14_already_removed_by_all7 events_total events_all7 events_all14
+1                         13.939394           NA          NA           NA
+2                          9.647059           NA          NA           NA
+3                          9.669811           NA          NA           NA
+4                         17.821782        25363          21           12
+5                          9.737828         1050           0            0
+  events_all14_only_additional_after_all7 events_union_D
+1                                      NA             NA
+2                                      NA             NA
+3                                      NA             NA
+4                                       8             29
+5                                       0              0
+                                                                                      definition
+1 Script 70 definition: cleaned file, all seven comorbidity fields recorded (any sign recording)
+2 Script 70 definition: cleaned file, all seven comorbidity fields recorded (any sign recording)
+3                            Cleaned file, all seven comorbidity AND all 14 sign fields recorded
+4                            Cleaned file, all seven comorbidity AND all 14 sign fields recorded
+5                                                         Core-3 eligible cohort (any recording)
+6                                                         Core-3 eligible cohort (any recording)
+7                  Core-3 eligible cohort, all seven comorbidity AND all 14 sign fields recorded
+8                  Core-3 eligible cohort, all seven comorbidity AND all 14 sign fields recorded
+                          group denominator n_all14_yes pct_all14_yes
+1 All seven comorbidities 'yes'        1540         184      11.94805
+2                 Other records     1926223        1136       0.05898
+3 All seven comorbidities 'yes'        1540         184      11.94805
+4                 Other records     1926223        1136       0.05898
+5 All seven comorbidities 'yes'         875          82       9.37143
+6                 Other records     1073921         766       0.07133
+7 All seven comorbidities 'yes'         875          82       9.37143
+8                 Other records     1073907         766       0.07133
+  reproduces_script70
+1                TRUE
+2                TRUE
+3                  NA
+4                  NA
+5                  NA
+6                  NA
+7                  NA
+8                  NA
+                                            universe       n n_both n_all7_only
+1           Cleaned file, both blocks fully recorded 1927763    184        1356
+2 Core-3 eligible cohort, both blocks fully recorded 1074782     82         793
+  n_all14_only n_neither p_all14_given_all7_pct p_all14_given_not_all7_pct
+1         1136   1925087                 11.948                    0.05898
+2          766   1073141                  9.371                    0.07133
+  rr_all14_given_all7 p_all7_given_all14_pct p_all7_given_not_all14_pct
+1               202.6                  13.94                    0.07039
+2               131.4                   9.67                    0.07384
+  odds_ratio or_lower or_upper expected_both_under_independence
+1      229.9    195.0    271.1                           1.0545
+2      144.9    114.2    183.8                           0.6904
+  observed_to_expected_both
+1                     174.5
+2                     118.8
+                                         site_level n_sites
+1 Notifying health unit (files other than CHIKBR19)   36704
+2                Notifying municipality (all files)    4773
+  n_sites_ge200_both_recorded spearman_site_rate_all7_vs_all14_naive
+1                        1728                                  0.198
+2                        1070                                  0.288
+  spearman_site_rate_all7only_vs_all14only n_sites_with_all14 n_sites_with_all7
+1                                   0.0805                286               964
+2                                   0.1752                197               530
+  n_sites_with_both_patterns
+1                        133
+2                        134
+  pct_all14_records_in_sites_reporting_any_all7_naive
+1                                                51.7
+2                                                89.3
+  pct_all14only_records_in_sites_reporting_any_all7only
+1                                                  31.7
+2                                                  32.0
+  pct_all_records_in_sites_reporting_any_all7only
+1                                            30.1
+2                                            69.6
+  outcome scenario
+1    hosp        B
+2    hosp        C
+3    hosp        D
+4   death        B
+5   death        C
+6   death        D
+                                                   scenario_label n_total
+1              B: all-seven-positive comorbidity records excluded  776072
+2         C: all-fourteen-positive clinical-sign records excluded  776072
+3 D: all-seven-positive OR all-fourteen-positive records excluded  776072
+4              B: all-seven-positive comorbidity records excluded  983947
+5         C: all-fourteen-positive clinical-sign records excluded  983947
+6 D: all-seven-positive OR all-fourteen-positive records excluded  983947
+  events_total n_removed pct_removed events_removed pct_events_removed
+1        25363       621      0.0800             21             0.0828
+2        25363       303      0.0390             12             0.0473
+3        25363       870      0.1121             29             0.1143
+4         1050       796      0.0809              0             0.0000
+5         1050       801      0.0814              0             0.0000
+6         1050      1519      0.1544              0             0.0000
+  n_retained events_retained crude_risk_removed_pct crude_risk_retained_pct
+1     775451           25342                   3.38                   3.268
+2     775769           25351                   3.96                   3.268
+3     775202           25334                   3.33                   3.268
+4     983151            1050                   0.00                   0.107
+5     983146            1050                   0.00                   0.107
+6     982428            1050                   0.00                   0.107
+  crude_risk_total_pct crude_risk_ratio_removed_vs_retained
+1                3.268                                 1.03
+2                3.268                                 1.21
+3                3.268                                 1.02
+4                0.107                                 0.00
+5                0.107                                 0.00
+6                0.107                                 0.00
+   outcome                       group    n observed_events
+1     hosp All-fourteen-positive (any)  303              12
+2     hosp  All-fourteen-positive only  249               8
+3     hosp     All-seven-positive only  567              17
+4     hosp               Both patterns   54               4
+5     hosp             Removed under C  303              12
+6     hosp             Removed under D  870              29
+7    death All-fourteen-positive (any)  801               0
+8    death  All-fourteen-positive only  723               0
+9    death     All-seven-positive only  718               0
+10   death               Both patterns   78               0
+11   death             Removed under C  801               0
+12   death             Removed under D 1519               0
+   n_in_strata_without_reference observed_in_matched_strata
+1                              2                         12
+2                              0                          8
+3                             57                         12
+4                              2                          4
+5                              2                         12
+6                             59                         24
+7                              3                          0
+8                              0                          0
+9                             94                          0
+10                             3                          0
+11                             3                          0
+12                            97                          0
+   expected_in_matched_strata standardised_ratio  lower upper crude_risk_pct
+1                      15.805              0.759 0.3923 1.326           3.96
+2                       7.584              1.055 0.4554 2.078           3.21
+3                      65.928              0.182 0.0941 0.318           3.00
+4                       8.221              0.487 0.1326 1.246           7.41
+5                      15.805              0.759 0.3923 1.326           3.96
+6                      81.733              0.294 0.1881 0.437           3.33
+7                       1.975              0.000 0.0000 1.867           0.00
+8                       0.815              0.000 0.0000 4.524           0.00
+9                       6.670              0.000 0.0000 0.553           0.00
+10                      1.160              0.000 0.0000 3.180           0.00
+11                      1.975              0.000 0.0000 1.867           0.00
+12                      8.645              0.000 0.0000 0.427           0.00
+   crude_risk_reference_pct
+1                     3.268
+2                     3.268
+3                     3.268
+4                     3.268
+5                     3.268
+6                     3.268
+7                     0.107
+8                     0.107
+9                     0.107
+10                    0.107
+11                    0.107
+12                    0.107
+  outcome scenario age_group core_profile n_original n_removed events_removed
+1    hosp        B      0-14   DM+HTN+CKD         85        75              7
+2    hosp        B     15-39   DM+HTN+CKD        331       270              7
+3    hosp        D      0-14   DM+HTN+CKD         85        75              7
+4    hosp        D     15-39   DM+HTN+CKD        331       271              7
+                            support_original    support_retained
+1 Adequate (>=10 events and >=10 non-events) Sparse (1-9 events)
+2 Adequate (>=10 events and >=10 non-events) Sparse (1-9 events)
+3 Adequate (>=10 events and >=10 non-events) Sparse (1-9 events)
+4 Adequate (>=10 events and >=10 non-events) Sparse (1-9 events)
+# All-fourteen-positive clinical-sign records: audit summary (script 84)
+
+- Cleaned file: 2,362,820 records; 1,928,117 with all 14 sign fields recorded (1/2); 1,320 all-14-positive (0.068% of recorded).
+- Core-3 eligible cohort: 848 all-14-positive of 1,074,796 (0.079%); hospitalisation cohort 303 (12 events); mortality cohort 801 (0 deaths).
+- Script 70 reconciliation: 184/1540 = 11.948% of all-seven-positive vs 1136/1926223 = 0.0590% of other records (all seven comorbidity fields recorded).
+- Runtime 4.2 min.
+[84 15:56:09] done

@@ -1,0 +1,55 @@
+scenario,outcome,model_id,check,pass
+B,hosp,H2_restricted_all7,"Model frame = scenario cohort, row by row (y, profile, age, sex, year, state)",TRUE
+B,hosp,H2_restricted_all7,Formula identical to primary (and to primary_models definition),TRUE
+B,hosp,H2_restricted_all7,Coefficient names/order identical to primary,TRUE
+B,hosp,H2_restricted_all7,"core_profile levels identical (8, reference None)",TRUE
+B,hosp,H2_restricted_all7,"sex, year and state levels identical",TRUE
+B,hosp,H2_restricted_all7,"Smooth classes, labels and basis dimensions identical",TRUE
+B,hosp,H2_restricted_all7,"binomial-logit bam, fREML, discrete = TRUE",TRUE
+B,hosp,H2_restricted_all7,"Only primary covariates (no clinical-sign, no non-core variable)",TRUE
+B,hosp,H2_restricted_all7,Age-by-profile factor-smooth interaction retained (H2),TRUE
+B,death,H0_restricted_all7,"Model frame = scenario cohort, row by row (y, profile, age, sex, year, state)",TRUE
+B,death,H0_restricted_all7,Formula identical to primary (and to primary_models definition),TRUE
+B,death,H0_restricted_all7,Coefficient names/order identical to primary,TRUE
+B,death,H0_restricted_all7,"core_profile levels identical (8, reference None)",TRUE
+B,death,H0_restricted_all7,"sex, year and state levels identical",TRUE
+B,death,H0_restricted_all7,"Smooth classes, labels and basis dimensions identical",TRUE
+B,death,H0_restricted_all7,"binomial-logit bam, fREML, discrete = TRUE",TRUE
+B,death,H0_restricted_all7,"Only primary covariates (no clinical-sign, no non-core variable)",TRUE
+B,death,H0_restricted_all7,No age-by-profile interaction (H0),TRUE
+C,hosp,H2_C_all14_excluded,"Model frame = scenario cohort, row by row (y, profile, age, sex, year, state)",TRUE
+C,hosp,H2_C_all14_excluded,Formula identical to primary (and to primary_models definition),TRUE
+C,hosp,H2_C_all14_excluded,Coefficient names/order identical to primary,TRUE
+C,hosp,H2_C_all14_excluded,"core_profile levels identical (8, reference None)",TRUE
+C,hosp,H2_C_all14_excluded,"sex, year and state levels identical",TRUE
+C,hosp,H2_C_all14_excluded,"Smooth classes, labels and basis dimensions identical",TRUE
+C,hosp,H2_C_all14_excluded,"binomial-logit bam, fREML, discrete = TRUE",TRUE
+C,hosp,H2_C_all14_excluded,"Only primary covariates (no clinical-sign, no non-core variable)",TRUE
+C,hosp,H2_C_all14_excluded,Age-by-profile factor-smooth interaction retained (H2),TRUE
+C,death,H0_C_all14_excluded,"Model frame = scenario cohort, row by row (y, profile, age, sex, year, state)",TRUE
+C,death,H0_C_all14_excluded,Formula identical to primary (and to primary_models definition),TRUE
+C,death,H0_C_all14_excluded,Coefficient names/order identical to primary,TRUE
+C,death,H0_C_all14_excluded,"core_profile levels identical (8, reference None)",TRUE
+C,death,H0_C_all14_excluded,"sex, year and state levels identical",TRUE
+C,death,H0_C_all14_excluded,"Smooth classes, labels and basis dimensions identical",TRUE
+C,death,H0_C_all14_excluded,"binomial-logit bam, fREML, discrete = TRUE",TRUE
+C,death,H0_C_all14_excluded,"Only primary covariates (no clinical-sign, no non-core variable)",TRUE
+C,death,H0_C_all14_excluded,No age-by-profile interaction (H0),TRUE
+D,hosp,H2_D_all7_or_all14_excluded,"Model frame = scenario cohort, row by row (y, profile, age, sex, year, state)",TRUE
+D,hosp,H2_D_all7_or_all14_excluded,Formula identical to primary (and to primary_models definition),TRUE
+D,hosp,H2_D_all7_or_all14_excluded,Coefficient names/order identical to primary,TRUE
+D,hosp,H2_D_all7_or_all14_excluded,"core_profile levels identical (8, reference None)",TRUE
+D,hosp,H2_D_all7_or_all14_excluded,"sex, year and state levels identical",TRUE
+D,hosp,H2_D_all7_or_all14_excluded,"Smooth classes, labels and basis dimensions identical",TRUE
+D,hosp,H2_D_all7_or_all14_excluded,"binomial-logit bam, fREML, discrete = TRUE",TRUE
+D,hosp,H2_D_all7_or_all14_excluded,"Only primary covariates (no clinical-sign, no non-core variable)",TRUE
+D,hosp,H2_D_all7_or_all14_excluded,Age-by-profile factor-smooth interaction retained (H2),TRUE
+D,death,H0_D_all7_or_all14_excluded,"Model frame = scenario cohort, row by row (y, profile, age, sex, year, state)",TRUE
+D,death,H0_D_all7_or_all14_excluded,Formula identical to primary (and to primary_models definition),TRUE
+D,death,H0_D_all7_or_all14_excluded,Coefficient names/order identical to primary,TRUE
+D,death,H0_D_all7_or_all14_excluded,"core_profile levels identical (8, reference None)",TRUE
+D,death,H0_D_all7_or_all14_excluded,"sex, year and state levels identical",TRUE
+D,death,H0_D_all7_or_all14_excluded,"Smooth classes, labels and basis dimensions identical",TRUE
+D,death,H0_D_all7_or_all14_excluded,"binomial-logit bam, fREML, discrete = TRUE",TRUE
+D,death,H0_D_all7_or_all14_excluded,"Only primary covariates (no clinical-sign, no non-core variable)",TRUE
+D,death,H0_D_all7_or_all14_excluded,No age-by-profile interaction (H0),TRUE

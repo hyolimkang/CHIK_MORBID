@@ -1,0 +1,84 @@
+check,outcome,expected,observed,pass
+Core-3 eligible cohort N,both,1074796,1074796,TRUE
+Cohort N,hosp,776072,776072,TRUE
+Events,hosp,25363,25363,TRUE
+Cohort N,death,983947,983947,TRUE
+Events,death,1050,1050,TRUE
+Mutual exclusivity: dm+htn+ckd count reproduces profile,both,TRUE,TRUE,TRUE
+Profile DM/HTN/CKD indicators reproduce profile label,both,TRUE,TRUE,TRUE
+Profile N match primary profile_event_support.csv,hosp,"668110,12791,67094,1379,24338,262,828,1270","668110,12791,67094,1379,24338,262,828,1270",TRUE
+Profile events match primary profile_event_support.csv,hosp,"20134,598,2756,124,1447,27,131,146","20134,598,2756,124,1447,27,131,146",TRUE
+Rows match primary model frame (N),hosp,776072,776072,TRUE
+"Outcome identical to primary model frame, row by row",hosp,TRUE,TRUE,TRUE
+"Core profile identical to primary model frame, row by row",hosp,TRUE,TRUE,TRUE
+"Exact age identical to primary model frame, row by row",hosp,TRUE,TRUE,TRUE
+"Sex identical to primary model frame, row by row",hosp,TRUE,TRUE,TRUE
+"Year identical to primary model frame, row by row",hosp,TRUE,TRUE,TRUE
+"State identical to primary model frame, row by row",hosp,TRUE,TRUE,TRUE
+Sex distribution matches primary,hosp,female=472487;male=303585,female=472487;male=303585,TRUE
+Year distribution matches primary,hosp,2017=96562;2018=53002;2019=87098;2020=27312;2021=45166;2022=98272;2023=92220;2024=181748;2025=94692,2017=96562;2018=53002;2019=87098;2020=27312;2021=45166;2022=98272;2023=92220;2024=181748;2025=94692,TRUE
+State distribution matches primary,hosp,11=4139;12=776;13=698;14=3303;15=13312;16=727;17=9522;21=10693;22=17412;23=94705;24=11361;25=19772;26=21960;27=15789;28=9277;29=51906;31=224999;32=27277;33=107061;35=31488;41=7740;42=891;43=785;50=7509;51=66205;52=16302;53=463,11=4139;12=776;13=698;14=3303;15=13312;16=727;17=9522;21=10693;22=17412;23=94705;24=11361;25=19772;26=21960;27=15789;28=9277;29=51906;31=224999;32=27277;33=107061;35=31488;41=7740;42=891;43=785;50=7509;51=66205;52=16302;53=463,TRUE
+Age-group distribution matches primary,hosp,0-14=85840;15-39=305029;40-59=245474;60-74=106721;75+=33008,0-14=85840;15-39=305029;40-59=245474;60-74=106721;75+=33008,TRUE
+Mean exact age matches primary,hosp,39.8027163497,39.8027163497,TRUE
+"Eight profiles present, none missing",hosp,8,8,TRUE
+Non-core raw codes limited to yes/no/unknown/NA,hosp,TRUE,TRUE,TRUE
+"Non-core factor = raw value where recorded, NA otherwise",hosp,TRUE,TRUE,TRUE
+Profile N match primary profile_event_support.csv,death,"856342,15302,79512,1640,28379,313,924,1535","856342,15302,79512,1640,28379,313,924,1535",TRUE
+Profile events match primary profile_event_support.csv,death,"522,53,228,12,181,4,22,28","522,53,228,12,181,4,22,28",TRUE
+Rows match primary model frame (N),death,983947,983947,TRUE
+"Outcome identical to primary model frame, row by row",death,TRUE,TRUE,TRUE
+"Core profile identical to primary model frame, row by row",death,TRUE,TRUE,TRUE
+"Exact age identical to primary model frame, row by row",death,TRUE,TRUE,TRUE
+"Sex identical to primary model frame, row by row",death,TRUE,TRUE,TRUE
+"Year identical to primary model frame, row by row",death,TRUE,TRUE,TRUE
+"State identical to primary model frame, row by row",death,TRUE,TRUE,TRUE
+Sex distribution matches primary,death,female=600128;male=383819,female=600128;male=383819,TRUE
+Year distribution matches primary,death,2017=156818;2018=66214;2019=83178;2020=38376;2021=58783;2022=140431;2023=120220;2024=218819;2025=101108,2017=156818;2018=66214;2019=83178;2020=38376;2021=58783;2022=140431;2023=120220;2024=218819;2025=101108,TRUE
+State distribution matches primary,death,11=4442;12=893;13=765;14=3985;15=15927;16=755;17=11903;21=11261;22=17594;23=163155;24=16457;25=30523;26=41520;27=18087;28=12544;29=74611;31=282154;32=27282;33=103526;35=27511;41=8313;42=931;43=738;50=10845;51=79019;52=18646;53=560,11=4442;12=893;13=765;14=3985;15=15927;16=755;17=11903;21=11261;22=17594;23=163155;24=16457;25=30523;26=41520;27=18087;28=12544;29=74611;31=282154;32=27282;33=103526;35=27511;41=8313;42=931;43=738;50=10845;51=79019;52=18646;53=560,TRUE
+Age-group distribution matches primary,death,0-14=109123;15-39=388230;40-59=311544;60-74=133407;75+=41643,0-14=109123;15-39=388230;40-59=311544;60-74=133407;75+=41643,TRUE
+Mean exact age matches primary,death,39.7143856801,39.7143856801,TRUE
+"Eight profiles present, none missing",death,8,8,TRUE
+Non-core raw codes limited to yes/no/unknown/NA,death,TRUE,TRUE,TRUE
+"Non-core factor = raw value where recorded, NA otherwise",death,TRUE,TRUE,TRUE
+Flag: all-seven-yes records in cleaned file,all,1540,1540,TRUE
+Flag: all-seven-yes among confirmed records,all,877,877,TRUE
+Flag: all-seven-yes in core-3 eligible cohort,both,875,875,TRUE
+Flag attached by row order: eligible rows aligned on exact age and sex,both,TRUE,TRUE,TRUE
+"Flag = DM+HTN+CKD with all four non-core 'yes' (eligible), row by row",both,TRUE,TRUE,TRUE
+"Flag = derived definition (hospitalisation cohort), row by row",hosp,TRUE,TRUE,TRUE
+"Flag = derived definition (mortality cohort), row by row",death,TRUE,TRUE,TRUE
+Excluded records,hosp,621,621,TRUE
+Excluded events,hosp,21,21,TRUE
+Excluded records,death,796,796,TRUE
+Excluded events,death,0,0,TRUE
+Restricted core-3 eligible N,both,1073921,1073921,TRUE
+Restricted N,hosp,775451,775451,TRUE
+Restricted events,hosp,25342,25342,TRUE
+Restricted N,death,983151,983151,TRUE
+Restricted events,death,1050,1050,TRUE
+All excluded records are DM+HTN+CKD,both,TRUE,TRUE,TRUE
+"All-14 flags: one row per cleaned record, built from this cleaned file (md5)",all,TRUE,TRUE,TRUE
+"All-14 flags: decoded raw age identical to cleaned age_years, every record",all,TRUE,TRUE,TRUE
+"All-14 flags: source year identical to cleaned source_year, every record",all,TRUE,TRUE,TRUE
+All-14 flags attached by eligible-row mask; eligible rows aligned on exact age and sex,both,TRUE,TRUE,TRUE
+"Raw all-seven (all seven codes = 1) = cleaned all-seven flag, eligible cohort, row by row",both,TRUE,TRUE,TRUE
+"Raw all-seven = cleaned all-seven flag, hospitalisation cohort, row by row",hosp,TRUE,TRUE,TRUE
+"Raw all-seven = cleaned all-seven flag, mortality cohort, row by row",death,TRUE,TRUE,TRUE
+No missing flag values in the eligible cohort,both,TRUE,TRUE,TRUE
+all14_yes implies all14_recorded (eligible),both,TRUE,TRUE,TRUE
+A: no record removed,hosp,776072,776072,TRUE
+B: retained N = all-seven analysis (script 71),hosp,775451,775451,TRUE
+B: retained events = all-seven analysis (script 71),hosp,25342,25342,TRUE
+C: removed = all-fourteen-positive records,hosp,303,303,TRUE
+D: removed = all7 + all14 - both (overlap counted once),hosp,870,870,TRUE
+"D cohort = rows retained by both B and C, row by row",hosp,TRUE,TRUE,TRUE
+Retained + removed = original (every scenario),hosp,TRUE,TRUE,TRUE
+Eight profiles present in every scenario cohort,hosp,TRUE,TRUE,TRUE
+A: no record removed,death,983947,983947,TRUE
+B: retained N = all-seven analysis (script 71),death,983151,983151,TRUE
+B: retained events = all-seven analysis (script 71),death,1050,1050,TRUE
+C: removed = all-fourteen-positive records,death,801,801,TRUE
+D: removed = all7 + all14 - both (overlap counted once),death,1519,1519,TRUE
+"D cohort = rows retained by both B and C, row by row",death,TRUE,TRUE,TRUE
+Retained + removed = original (every scenario),death,TRUE,TRUE,TRUE
+Eight profiles present in every scenario cohort,death,TRUE,TRUE,TRUE

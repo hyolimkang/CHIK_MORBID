@@ -1,0 +1,121 @@
+universe,level,rank,notifying_state,n_recorded,n_13,n_14,pct_14,n_all7
+Cleaned file (event date 2015-2025),unit,1,SP,352,75,63,17.897727272727273,4
+Cleaned file (event date 2015-2025),unit,2,BA,216,0,55,25.462962962962962,0
+Cleaned file (event date 2015-2025),unit,3,MG,611,6,31,5.073649754500818,0
+Cleaned file (event date 2015-2025),unit,4,CE,215,4,31,14.418604651162791,33
+Cleaned file (event date 2015-2025),unit,5,BA,499,1,29,5.811623246492986,31
+Cleaned file (event date 2015-2025),unit,6,PE,116,0,23,19.82758620689655,2
+Cleaned file (event date 2015-2025),unit,7,MG,184,16,19,10.326086956521738,0
+Cleaned file (event date 2015-2025),unit,8,MG,67,19,15,22.388059701492537,1
+Cleaned file (event date 2015-2025),unit,9,SP,107,7,12,11.214953271028037,0
+Cleaned file (event date 2015-2025),unit,10,CE,314,2,10,3.1847133757961785,0
+Cleaned file (event date 2015-2025),unit,11,PE,292,0,10,3.4246575342465753,7
+Cleaned file (event date 2015-2025),unit,12,PA,130,2,10,7.6923076923076925,12
+Cleaned file (event date 2015-2025),unit,13,CE,3830,9,8,0.20887728459530025,5
+Cleaned file (event date 2015-2025),unit,14,PB,81,1,7,8.641975308641975,0
+Cleaned file (event date 2015-2025),unit,15,RR,712,0,6,0.8426966292134831,0
+Cleaned file (event date 2015-2025),unit,16,MG,251,0,5,1.9920318725099602,5
+Cleaned file (event date 2015-2025),unit,17,PB,8,0,5,62.5,0
+Cleaned file (event date 2015-2025),unit,18,MG,573,0,4,0.6980802792321117,2
+Cleaned file (event date 2015-2025),unit,19,RN,520,1,4,0.7692307692307693,0
+Cleaned file (event date 2015-2025),unit,20,CE,79,14,4,5.063291139240507,0
+Cleaned file (event date 2015-2025),unit,21,PB,4492,1,3,0.06678539626001781,2
+Cleaned file (event date 2015-2025),unit,22,CE,3796,3,3,0.07903055848261328,2
+Cleaned file (event date 2015-2025),unit,23,MT,574,0,3,0.5226480836236934,0
+Cleaned file (event date 2015-2025),unit,24,BA,528,1,3,0.5681818181818182,4
+Cleaned file (event date 2015-2025),unit,25,ES,522,4,3,0.5747126436781609,0
+Cleaned file (event date 2015-2025),unit,26,MT,373,2,3,0.8042895442359249,0
+Cleaned file (event date 2015-2025),unit,27,CE,323,0,3,0.9287925696594427,2
+Cleaned file (event date 2015-2025),unit,28,BA,266,1,3,1.1278195488721805,4
+Cleaned file (event date 2015-2025),unit,29,SP,243,4,3,1.2345679012345678,0
+Cleaned file (event date 2015-2025),unit,30,BA,141,0,3,2.127659574468085,4
+Core-3 eligible cohort,unit,1,BA,200,0,55,27.5,0
+Core-3 eligible cohort,unit,2,SP,134,35,30,22.388059701492537,1
+Core-3 eligible cohort,unit,3,MG,480,5,29,6.041666666666667,0
+Core-3 eligible cohort,unit,4,CE,165,2,27,16.363636363636363,29
+Core-3 eligible cohort,unit,5,PE,90,0,22,24.444444444444443,1
+Core-3 eligible cohort,unit,6,MG,179,16,19,10.614525139664805,0
+Core-3 eligible cohort,unit,7,MG,64,19,14,21.875,1
+Core-3 eligible cohort,unit,8,CE,293,2,9,3.0716723549488054,0
+Core-3 eligible cohort,unit,9,SP,62,4,9,14.516129032258064,0
+Core-3 eligible cohort,unit,10,CE,2635,8,8,0.3036053130929791,4
+Core-3 eligible cohort,unit,11,PB,32,1,7,21.875,0
+Core-3 eligible cohort,unit,12,PE,188,0,6,3.1914893617021276,3
+Core-3 eligible cohort,unit,13,PB,7,0,5,71.42857142857143,0
+Core-3 eligible cohort,unit,14,MG,502,0,4,0.796812749003984,2
+Core-3 eligible cohort,unit,15,PB,4058,1,3,0.07392804337111877,2
+Core-3 eligible cohort,unit,16,MT,323,2,3,0.9287925696594427,0
+Core-3 eligible cohort,unit,17,PB,4,0,3,75,0
+Core-3 eligible cohort,unit,18,PA,3415,6,2,0.05856515373352855,2
+Core-3 eligible cohort,unit,19,CE,1995,3,2,0.10025062656641603,1
+Core-3 eligible cohort,unit,20,MG,1055,4,2,0.1895734597156398,1
+Core-3 eligible cohort,unit,21,SP,374,0,2,0.5347593582887701,1
+Core-3 eligible cohort,unit,22,ES,223,33,2,0.8968609865470852,0
+Core-3 eligible cohort,unit,23,MG,136,1,2,1.4705882352941178,0
+Core-3 eligible cohort,unit,24,PI,125,0,2,1.6,0
+Core-3 eligible cohort,unit,25,BA,50,2,2,4,0
+Core-3 eligible cohort,unit,26,MG,31,0,2,6.451612903225806,0
+Core-3 eligible cohort,unit,27,PB,17,0,2,11.764705882352942,0
+Core-3 eligible cohort,unit,28,SP,14,0,2,14.285714285714286,0
+Core-3 eligible cohort,unit,29,CE,8,0,2,25,2
+Core-3 eligible cohort,unit,30,PB,7,1,2,28.571428571428573,0
+Cleaned file (event date 2015-2025),municipality,1,RJ,2461,11,603,24.502234863876474,7
+Cleaned file (event date 2015-2025),municipality,2,SP,4219,75,64,1.5169471438729556,7
+Cleaned file (event date 2015-2025),municipality,3,BA,374,0,55,14.705882352941176,1
+Cleaned file (event date 2015-2025),municipality,4,BA,1703,3,39,2.2900763358778624,44
+Cleaned file (event date 2015-2025),municipality,5,CE,111255,38,37,0.033256932272706846,92
+Cleaned file (event date 2015-2025),municipality,6,CE,1630,4,34,2.085889570552147,36
+Cleaned file (event date 2015-2025),municipality,7,MG,256,37,34,13.28125,1
+Cleaned file (event date 2015-2025),municipality,8,PE,4708,0,33,0.7009345794392523,10
+Cleaned file (event date 2015-2025),municipality,9,MG,752,6,32,4.25531914893617,0
+Cleaned file (event date 2015-2025),municipality,10,PB,13253,3,22,0.1660001509092281,14
+Cleaned file (event date 2015-2025),municipality,11,PB,118,3,18,15.254237288135593,0
+Cleaned file (event date 2015-2025),municipality,12,MG,26830,10,14,0.05218039508013418,23
+Cleaned file (event date 2015-2025),municipality,13,SP,11603,13,14,0.12065845040075843,7
+Cleaned file (event date 2015-2025),municipality,14,ES,1612,12,14,0.8684863523573201,0
+Cleaned file (event date 2015-2025),municipality,15,PA,304,2,10,3.289473684210526,12
+Cleaned file (event date 2015-2025),municipality,16,MG,24936,11,6,0.02406159769008662,6
+Cleaned file (event date 2015-2025),municipality,17,MT,16110,6,6,0.037243947858473,22
+Cleaned file (event date 2015-2025),municipality,18,MT,7419,7,6,0.08087343307723413,3
+Cleaned file (event date 2015-2025),municipality,19,RR,1042,0,6,0.5758157389635317,1
+Cleaned file (event date 2015-2025),municipality,20,ES,14175,61,5,0.03527336860670194,1
+Cleaned file (event date 2015-2025),municipality,21,RN,13323,2,5,0.037529085040906705,11
+Cleaned file (event date 2015-2025),municipality,22,SP,2597,10,5,0.19252984212552945,0
+Cleaned file (event date 2015-2025),municipality,23,RJ,1622,1,5,0.3082614056720099,22
+Cleaned file (event date 2015-2025),municipality,24,MG,364,1,5,1.3736263736263736,1
+Cleaned file (event date 2015-2025),municipality,25,MG,323,0,5,1.5479876160990713,5
+Cleaned file (event date 2015-2025),municipality,26,SE,7578,4,4,0.05278437582475587,10
+Cleaned file (event date 2015-2025),municipality,27,RJ,1852,0,4,0.2159827213822894,4
+Cleaned file (event date 2015-2025),municipality,28,MG,656,0,4,0.6097560975609756,4
+Cleaned file (event date 2015-2025),municipality,29,CE,432,14,4,0.9259259259259259,3
+Cleaned file (event date 2015-2025),municipality,30,RJ,57924,13,3,0.005179200331468821,39
+Core-3 eligible cohort,municipality,1,RJ,1669,5,396,23.72678250449371,5
+Core-3 eligible cohort,municipality,2,BA,352,0,55,15.625,1
+Core-3 eligible cohort,municipality,3,MG,247,37,33,13.360323886639677,1
+Core-3 eligible cohort,municipality,4,CE,86416,33,32,0.03703017959637104,76
+Core-3 eligible cohort,municipality,5,SP,1191,35,31,2.6028547439126783,1
+Core-3 eligible cohort,municipality,6,CE,937,2,30,3.2017075773746,32
+Core-3 eligible cohort,municipality,7,MG,590,5,30,5.084745762711864,0
+Core-3 eligible cohort,municipality,8,PE,2825,0,28,0.9911504424778761,5
+Core-3 eligible cohort,municipality,9,PB,10892,3,19,0.1744399559309585,13
+Core-3 eligible cohort,municipality,10,PB,59,3,17,28.8135593220339,0
+Core-3 eligible cohort,municipality,11,SP,4109,6,9,0.21903139449987832,4
+Core-3 eligible cohort,municipality,12,ES,632,4,9,1.4240506329113924,0
+Core-3 eligible cohort,municipality,13,MG,23052,10,6,0.026028110359187923,4
+Core-3 eligible cohort,municipality,14,MG,18178,5,5,0.02750577621300473,7
+Core-3 eligible cohort,municipality,15,ES,10912,52,5,0.04582111436950147,0
+Core-3 eligible cohort,municipality,16,MT,6696,5,5,0.07467144563918758,3
+Core-3 eligible cohort,municipality,17,RJ,1021,1,5,0.48971596474045054,19
+Core-3 eligible cohort,municipality,18,MT,14766,5,4,0.027089259108763374,21
+Core-3 eligible cohort,municipality,19,RJ,1670,0,4,0.23952095808383234,3
+Core-3 eligible cohort,municipality,20,MG,562,0,4,0.7117437722419929,4
+Core-3 eligible cohort,municipality,21,MG,272,0,4,1.4705882352941178,1
+Core-3 eligible cohort,municipality,22,RJ,54913,12,3,0.005463187223426147,38
+Core-3 eligible cohort,municipality,23,MG,34722,12,3,0.008640055296353897,32
+Core-3 eligible cohort,municipality,24,BA,14977,1,3,0.020030713761100355,7
+Core-3 eligible cohort,municipality,25,CE,1682,0,3,0.178359096313912,8
+Core-3 eligible cohort,municipality,26,MG,50,0,3,6,0
+Core-3 eligible cohort,municipality,27,MG,19445,5,2,0.010285420416559526,22
+Core-3 eligible cohort,municipality,28,MT,15662,3,2,0.012769761205465458,7
+Core-3 eligible cohort,municipality,29,PI,9841,2,2,0.0203231378924906,4
+Core-3 eligible cohort,municipality,30,AL,9539,0,2,0.02096655833944858,5

@@ -1,0 +1,25 @@
+check,n_compared,n_mismatch,pass
+Rows after reproduced cleaning filter = rows in cleaned file,2362820,0,TRUE
+Source year,2362820,0,TRUE
+Notification date,2362820,0,TRUE
+Onset date,2362820,0,TRUE
+Decoded age (exact),2362820,0,TRUE
+Sex (CS_SEXO M/F/I),2362820,0,TRUE
+Residence state code,2362820,0,TRUE
+Residence municipality (6-digit codes),2362820,0,TRUE
+Sign field FEBRE -> cleaned fever (documented recode),2362820,0,TRUE
+Sign field ARTRALGIA -> cleaned arthralgia (documented recode),2362820,0,TRUE
+Sign field EXANTEMA -> cleaned rash (documented recode),2362820,0,TRUE
+Sign field MIALGIA -> cleaned myalgia (documented recode),2362820,0,TRUE
+Sign field CEFALEIA -> cleaned headache (documented recode),2362820,0,TRUE
+Comorbidity field DIABETES -> cleaned diabetes (documented recode),2362820,0,TRUE
+Comorbidity field HIPERTENSA -> cleaned hypertension (documented recode),2362820,0,TRUE
+Comorbidity field RENAL -> cleaned renal_disease (documented recode),2362820,0,TRUE
+Comorbidity field HEPATOPAT -> cleaned hepatopathy (documented recode),2362820,0,TRUE
+Comorbidity field HEMATOLOG -> cleaned hematologic (documented recode),2362820,0,TRUE
+Comorbidity field ACIDO_PEPT -> cleaned peptic_ulcer (documented recode),2362820,0,TRUE
+Comorbidity field AUTO_IMUNE -> cleaned autoimmune (documented recode),2362820,0,TRUE
+HOSPITALIZ -> hospitalised,2362820,0,TRUE
+CLASSI_FIN = 13 <-> is_confirmed_chik,2362820,0,TRUE
+CRITERIO -> criterion,2362820,0,TRUE
+EVOLUCAO -> evolution,2362820,0,TRUE

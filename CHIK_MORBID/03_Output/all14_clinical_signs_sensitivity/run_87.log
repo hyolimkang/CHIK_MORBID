@@ -1,0 +1,599 @@
+[87 16:01:11] raw re-parse checks done
+    item
+1    3  
+2    2  
+3    2  
+4    2  
+5    2  
+6    2  
+7    4  
+8    4  
+9    4  
+10   4  
+11   5  
+12   1  
+13   5  
+14   1  
+15   5  
+16   6  
+17   7  
+18   7  
+19   7  
+20   1  
+21   5  
+22   6  
+23   7  
+24   7  
+25   7  
+26   7  
+27   8  
+28   8  
+29   8  
+30   9  
+31   8  
+32   8  
+33   8  
+34   9  
+35   8  
+36   8  
+37   8  
+38   9  
+39   8  
+40   8  
+41   8  
+42   9  
+43  10  
+44  10  
+45  11  
+46  11  
+47  11  
+48  10  
+49  10  
+50  10  
+51  11  
+52  11  
+53  11  
+54  10  
+55  10  
+56  10  
+57  11  
+58  11  
+59  11  
+60  10  
+61  10  
+62  10  
+63  11  
+64  11  
+65  11  
+66  10  
+67  10  
+68  10  
+69  11  
+70  11  
+71  11  
+72  10  
+73  10  
+74  10  
+75  11  
+76  11  
+77  11  
+78  10  
+79  10  
+80  10  
+81  11  
+82  11  
+83  11  
+84  10  
+85  10  
+86  10  
+87  11  
+88  11  
+89  11  
+90  10  
+91  10  
+92  10  
+93  11  
+94  11  
+95  11  
+96  10  
+97  10  
+98  10  
+99  11  
+100 11  
+101 11  
+102 10  
+103 10  
+104 10  
+105 11  
+106 11  
+107 11  
+108 10  
+109 10  
+110 10  
+111 11  
+112 11  
+113 11  
+114 10  
+115 10  
+116 10  
+117 11  
+118 11  
+119 11  
+120 10  
+121 10  
+122 10  
+123 11  
+124 11  
+125 11  
+126 10  
+127 10  
+128 10  
+129 11  
+130 11  
+131 11  
+132 10  
+133 10  
+134 10  
+135 11  
+136 11  
+137 11  
+138 10  
+139 10  
+140 10  
+141 11  
+142 11  
+143 11  
+144 10  
+145 10  
+146 10  
+147 11  
+148 11  
+149 11  
+150 10  
+151 10  
+152 10  
+153 11  
+154 11  
+155 11  
+156 10  
+157 10  
+158 10  
+159 11  
+160 11  
+161 11  
+162 10  
+163 10  
+164 10  
+165 10  
+166 10  
+167 12  
+168 12  
+169 12  
+170 12  
+171 12  
+172 12  
+173 12  
+174 12  
+175 13  
+176 13  
+177 13  
+178 13  
+179 13  
+180 13  
+181 13  
+182 13  
+183 13  
+184 13  
+185 13  
+186 13  
+187 13  
+188 13  
+189 13  
+190 13  
+191 13  
+192 14  
+193 14  
+194 14  
+195 15  
+196 15  
+197 16  
+198 16  
+    check                                                                                                                                          
+1   Exactly 14 sign fields; same set as the analysis; dictionary items 24-37, section 'Sinais clinicos', coded 1 = Sim / 2 = Nao                   
+2   fread parse after the date filter has as many rows as the cleaned file (2,362,820)                                                             
+3   fread rows aligned with cleaned rows: source year, notification date, exact age identical row by row                                           
+4   Independent (fread) flags = script 84 flags in every confirmed record (n_signs_yes, n_signs_recorded, all14_yes, all14_recorded, all7_yes)     
+5   Independent flags: at most the 4 known corrupted CHIKBR21 rows differ in the whole cleaned file; none is confirmed                             
+6   Independent all14_yes count in cleaned file = script 84                                                                                        
+7   Only code 1 counts as yes: no all14_yes record has a 9, blank or unavailable field (independent parse)                                         
+8   Records with any 9 or any unavailable field are never all14_yes or all14_recorded                                                              
+9   Structural unavailability confined to the 2015-2016 files (no sign columns); all 14 fields present in CHIKBR17-25                              
+10  Every core-3 eligible record has all 14 fields recorded (denominators of the audit)                                                            
+11  Script 70 figures reproduced independently: 184 / 1,540 all-seven vs 1,136 / 1,926,223 others with all-14 positive                             
+12  Core-3 eligible cohort N = 1,074,796                                                                                                           
+13  Four overlap groups partition the eligible cohort and equal the audit counts                                                                   
+14  Primary cohort reconstructed row by row (y, profile, age, sex, year, state): hosp                                                              
+15  Overlap groups partition the cohort and equal the audit counts: hosp                                                                           
+16  Combined exclusion D removes |all7 union all14| (overlap once) and no other record: hosp                                                       
+17  Scenario B model frame = primary frame minus flagged rows only, row by row (N, events, y, profile, age, sex, year, state): hosp                
+18  Scenario C model frame = primary frame minus flagged rows only, row by row (N, events, y, profile, age, sex, year, state): hosp                
+19  Scenario D model frame = primary frame minus flagged rows only, row by row (N, events, y, profile, age, sex, year, state): hosp                
+20  Primary cohort reconstructed row by row (y, profile, age, sex, year, state): death                                                             
+21  Overlap groups partition the cohort and equal the audit counts: death                                                                          
+22  Combined exclusion D removes |all7 union all14| (overlap once) and no other record: death                                                      
+23  Scenario B model frame = primary frame minus flagged rows only, row by row (N, events, y, profile, age, sex, year, state): death               
+24  Scenario C model frame = primary frame minus flagged rows only, row by row (N, events, y, profile, age, sex, year, state): death               
+25  Scenario D model frame = primary frame minus flagged rows only, row by row (N, events, y, profile, age, sex, year, state): death               
+26  Scenario B cohorts equal the earlier all-seven analysis (775,451 / 25,342; 983,151 / 1,050)                                                    
+27  Formula identical to primary H2; bam binomial-logit fREML discrete; converged; covariance PD: C hosp                                           
+28  Factor levels (8 profiles, reference None; sex; year; state), coefficient names and smooths identical to primary: C hosp                       
+29  H2 keeps the age-by-profile factor smooth: C                                                                                                   
+30  No clinical-sign, non-core or flag variable in the model: C hosp                                                                               
+31  Formula identical to primary H2; bam binomial-logit fREML discrete; converged; covariance PD: D hosp                                           
+32  Factor levels (8 profiles, reference None; sex; year; state), coefficient names and smooths identical to primary: D hosp                       
+33  H2 keeps the age-by-profile factor smooth: D                                                                                                   
+34  No clinical-sign, non-core or flag variable in the model: D hosp                                                                               
+35  Formula identical to primary H0; bam binomial-logit fREML discrete; converged; covariance PD: C death                                          
+36  Factor levels (8 profiles, reference None; sex; year; state), coefficient names and smooths identical to primary: C death                      
+37  H0 has no age-by-profile interaction: C                                                                                                        
+38  No clinical-sign, non-core or flag variable in the model: C death                                                                              
+39  Formula identical to primary H0; bam binomial-logit fREML discrete; converged; covariance PD: D death                                          
+40  Factor levels (8 profiles, reference None; sex; year; state), coefficient names and smooths identical to primary: D death                      
+41  H0 has no age-by-profile interaction: D                                                                                                        
+42  No clinical-sign, non-core or flag variable in the model: D death                                                                              
+43  Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): hosp A_TA                                               
+44  Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: hosp A_TA                                                           
+45  Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: hosp A_TA                                                                     
+46  Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): hosp A_TA                                                   
+47  Age-specific risks, RRs and CIs reproduce the draws: hosp A_TA                                                                                 
+48  Overall = target-weighted mean of age-specific risks (point and all draws): hosp A_TA                                                          
+49  Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): hosp B_TB                                               
+50  Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: hosp B_TB                                                           
+51  Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: hosp B_TB                                                                     
+52  Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): hosp B_TB                                                   
+53  Age-specific risks, RRs and CIs reproduce the draws: hosp B_TB                                                                                 
+54  Overall = target-weighted mean of age-specific risks (point and all draws): hosp B_TB                                                          
+55  Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): hosp C_TC                                               
+56  Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: hosp C_TC                                                           
+57  Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: hosp C_TC                                                                     
+58  Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): hosp C_TC                                                   
+59  Age-specific risks, RRs and CIs reproduce the draws: hosp C_TC                                                                                 
+60  Overall = target-weighted mean of age-specific risks (point and all draws): hosp C_TC                                                          
+61  Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): hosp D_TD                                               
+62  Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: hosp D_TD                                                           
+63  Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: hosp D_TD                                                                     
+64  Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): hosp D_TD                                                   
+65  Age-specific risks, RRs and CIs reproduce the draws: hosp D_TD                                                                                 
+66  Overall = target-weighted mean of age-specific risks (point and all draws): hosp D_TD                                                          
+67  Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): hosp A_TB                                               
+68  Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: hosp A_TB                                                           
+69  Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: hosp A_TB                                                                     
+70  Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): hosp A_TB                                                   
+71  Age-specific risks, RRs and CIs reproduce the draws: hosp A_TB                                                                                 
+72  Overall = target-weighted mean of age-specific risks (point and all draws): hosp A_TB                                                          
+73  Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): hosp A_TC                                               
+74  Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: hosp A_TC                                                           
+75  Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: hosp A_TC                                                                     
+76  Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): hosp A_TC                                                   
+77  Age-specific risks, RRs and CIs reproduce the draws: hosp A_TC                                                                                 
+78  Overall = target-weighted mean of age-specific risks (point and all draws): hosp A_TC                                                          
+79  Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): hosp A_TD                                               
+80  Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: hosp A_TD                                                           
+81  Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: hosp A_TD                                                                     
+82  Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): hosp A_TD                                                   
+83  Age-specific risks, RRs and CIs reproduce the draws: hosp A_TD                                                                                 
+84  Overall = target-weighted mean of age-specific risks (point and all draws): hosp A_TD                                                          
+85  Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): hosp B_TA                                               
+86  Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: hosp B_TA                                                           
+87  Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: hosp B_TA                                                                     
+88  Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): hosp B_TA                                                   
+89  Age-specific risks, RRs and CIs reproduce the draws: hosp B_TA                                                                                 
+90  Overall = target-weighted mean of age-specific risks (point and all draws): hosp B_TA                                                          
+91  Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): hosp C_TA                                               
+92  Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: hosp C_TA                                                           
+93  Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: hosp C_TA                                                                     
+94  Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): hosp C_TA                                                   
+95  Age-specific risks, RRs and CIs reproduce the draws: hosp C_TA                                                                                 
+96  Overall = target-weighted mean of age-specific risks (point and all draws): hosp C_TA                                                          
+97  Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): hosp D_TA                                               
+98  Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: hosp D_TA                                                           
+99  Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: hosp D_TA                                                                     
+100 Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): hosp D_TA                                                   
+101 Age-specific risks, RRs and CIs reproduce the draws: hosp D_TA                                                                                 
+102 Overall = target-weighted mean of age-specific risks (point and all draws): hosp D_TA                                                          
+103 Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): death A_TA                                              
+104 Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: death A_TA                                                          
+105 Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: death A_TA                                                                    
+106 Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): death A_TA                                                  
+107 Age-specific risks, RRs and CIs reproduce the draws: death A_TA                                                                                
+108 Overall = target-weighted mean of age-specific risks (point and all draws): death A_TA                                                         
+109 Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): death B_TB                                              
+110 Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: death B_TB                                                          
+111 Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: death B_TB                                                                    
+112 Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): death B_TB                                                  
+113 Age-specific risks, RRs and CIs reproduce the draws: death B_TB                                                                                
+114 Overall = target-weighted mean of age-specific risks (point and all draws): death B_TB                                                         
+115 Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): death C_TC                                              
+116 Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: death C_TC                                                          
+117 Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: death C_TC                                                                    
+118 Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): death C_TC                                                  
+119 Age-specific risks, RRs and CIs reproduce the draws: death C_TC                                                                                
+120 Overall = target-weighted mean of age-specific risks (point and all draws): death C_TC                                                         
+121 Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): death D_TD                                              
+122 Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: death D_TD                                                          
+123 Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: death D_TD                                                                    
+124 Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): death D_TD                                                  
+125 Age-specific risks, RRs and CIs reproduce the draws: death D_TD                                                                                
+126 Overall = target-weighted mean of age-specific risks (point and all draws): death D_TD                                                         
+127 Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): death A_TB                                              
+128 Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: death A_TB                                                          
+129 Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: death A_TB                                                                    
+130 Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): death A_TB                                                  
+131 Age-specific risks, RRs and CIs reproduce the draws: death A_TB                                                                                
+132 Overall = target-weighted mean of age-specific risks (point and all draws): death A_TB                                                         
+133 Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): death A_TC                                              
+134 Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: death A_TC                                                          
+135 Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: death A_TC                                                                    
+136 Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): death A_TC                                                  
+137 Age-specific risks, RRs and CIs reproduce the draws: death A_TC                                                                                
+138 Overall = target-weighted mean of age-specific risks (point and all draws): death A_TC                                                         
+139 Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): death A_TD                                              
+140 Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: death A_TD                                                          
+141 Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: death A_TD                                                                    
+142 Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): death A_TD                                                  
+143 Age-specific risks, RRs and CIs reproduce the draws: death A_TD                                                                                
+144 Overall = target-weighted mean of age-specific risks (point and all draws): death A_TD                                                         
+145 Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): death B_TA                                              
+146 Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: death B_TA                                                          
+147 Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: death B_TA                                                                    
+148 Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): death B_TA                                                  
+149 Age-specific risks, RRs and CIs reproduce the draws: death B_TA                                                                                
+150 Overall = target-weighted mean of age-specific risks (point and all draws): death B_TA                                                         
+151 Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): death C_TA                                              
+152 Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: death C_TA                                                          
+153 Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: death C_TA                                                                    
+154 Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): death C_TA                                                  
+155 Age-specific risks, RRs and CIs reproduce the draws: death C_TA                                                                                
+156 Overall = target-weighted mean of age-specific risks (point and all draws): death C_TA                                                         
+157 Standardised risks (overall, age-specific; point and every draw) finite and in (0, 1): death D_TA                                              
+158 Risk, RR = risk / risk(None) and RD vs None reproduce the point estimates: death D_TA                                                          
+159 Risk, RR and RD 95% CIs = 2.5th/97.5th percentiles of the draws: death D_TA                                                                    
+160 Within-count RD and contrast-RR intervals from paired draws (RR CI not collapsed): death D_TA                                                  
+161 Age-specific risks, RRs and CIs reproduce the draws: death D_TA                                                                                
+162 Overall = target-weighted mean of age-specific risks (point and all draws): death D_TA                                                         
+163 Scenario A equals the canonical primary estimates (RR and CI)                                                                                  
+164 Scenario B equals the earlier all-seven restricted estimates (RR and CI)                                                                       
+165 Between-model changes use the stated definitions; no interval is reported for them                                                             
+166 Sets sharing a target use an identical target; targets equal the scenario cohorts; weighted = individual-level standardisation (C, D)          
+167 Age x profile cases, events and support category = recount from the fitted model frame: A hosp                                                 
+168 Age x profile cases, events and support category = recount from the fitted model frame: B hosp                                                 
+169 Age x profile cases, events and support category = recount from the fitted model frame: C hosp                                                 
+170 Age x profile cases, events and support category = recount from the fitted model frame: D hosp                                                 
+171 Age x profile cases, events and support category = recount from the fitted model frame: A death                                                
+172 Age x profile cases, events and support category = recount from the fitted model frame: B death                                                
+173 Age x profile cases, events and support category = recount from the fitted model frame: C death                                                
+174 Age x profile cases, events and support category = recount from the fitted model frame: D death                                                
+175 Script 86 figure / table / estimate cross-checks passed (Figures 1A-C, 2A-C, 3, 4; Tables 1-3 CSV)                                             
+176 Figure 3 values = estimate file (56 points)                                                                                                    
+177 Figure 4 values and event support = estimate file (240 cells)                                                                                  
+178 Figure 1A counts = audit distribution; the 14-positive bar = all-14-positive records in the eligible cohort                                    
+179 Table 2 (.docx): every RR (95% CI) for A-D appears in the Word table                                                                           
+180 Table 3 (.docx): every within-count RD (95% CI) for A-D appears in the Word table                                                              
+181 Table 1 (.docx): all-14-positive counts of all six populations (raw to mortality cohort) appear in the Word table                              
+182 Table 1 (.docx): every overlap-group N (% of cohort) for the three analytic cohorts appears in the Word table                                  
+183 Table 2 (.docx, Risks sheet): every absolute risk (95% CI) for A-D appears in the Word table                                                   
+184 Figure 2B-C flagged counts and denominators = independent recount from the cohort and fread flags (26 points)                                  
+185 Figure 2A overlap segments = independent recount (all-7 only, both, all-14 only)                                                               
+186 Table 1 (.docx): unknown/missing counts, removed N / events and retained N (C / D) of every population appear in the Word table                
+187 Table 1 (.docx, Profiles sheet): every profile row carries the independently recounted N, all-14 and all-7 counts and removed N / events (C, D)
+188 Table 1 (.docx, Characteristics sheet): standardised hospitalisation ratios (all-14-positive, all-14-positive only) appear in the Word table   
+189 Table 3 (.docx, Age-specific sheet): every age-specific risk and RR (95% CI) for A, C and D appears in the Word table                          
+190 Every figure exists as PDF, PNG and SVG                                                                                                        
+191 Every table exists as DOCX, XLSX and CSV                                                                                                       
+192 4,000 draws per model; seeds 6201/6202 (A), 7211/7212 (B), 8521/8522 (C), 8531/8532 (D); names match the fitted coefficients                   
+193 Provenance records formula, seeds, draws, data and flag md5, R and package versions                                                            
+194 C/D fits: only the documented H2 warning (repeated 1-d smooths of age); none for H0                                                            
+195 Primary, non-core and all-seven outputs and scripts, functions, cleaned data, raw files and dictionary unchanged since script 84 started       
+196 No new file written into protected folders                                                                                                     
+197 Record-level flags and all model / draw objects are git-ignored                                                                                
+198 Tracked CSV outputs are aggregates (no record identifiers or unit codes; <= 5,000 rows)                                                        
+    pass
+1   TRUE
+2   TRUE
+3   TRUE
+4   TRUE
+5   TRUE
+6   TRUE
+7   TRUE
+8   TRUE
+9   TRUE
+10  TRUE
+11  TRUE
+12  TRUE
+13  TRUE
+14  TRUE
+15  TRUE
+16  TRUE
+17  TRUE
+18  TRUE
+19  TRUE
+20  TRUE
+21  TRUE
+22  TRUE
+23  TRUE
+24  TRUE
+25  TRUE
+26  TRUE
+27  TRUE
+28  TRUE
+29  TRUE
+30  TRUE
+31  TRUE
+32  TRUE
+33  TRUE
+34  TRUE
+35  TRUE
+36  TRUE
+37  TRUE
+38  TRUE
+39  TRUE
+40  TRUE
+41  TRUE
+42  TRUE
+43  TRUE
+44  TRUE
+45  TRUE
+46  TRUE
+47  TRUE
+48  TRUE
+49  TRUE
+50  TRUE
+51  TRUE
+52  TRUE
+53  TRUE
+54  TRUE
+55  TRUE
+56  TRUE
+57  TRUE
+58  TRUE
+59  TRUE
+60  TRUE
+61  TRUE
+62  TRUE
+63  TRUE
+64  TRUE
+65  TRUE
+66  TRUE
+67  TRUE
+68  TRUE
+69  TRUE
+70  TRUE
+71  TRUE
+72  TRUE
+73  TRUE
+74  TRUE
+75  TRUE
+76  TRUE
+77  TRUE
+78  TRUE
+79  TRUE
+80  TRUE
+81  TRUE
+82  TRUE
+83  TRUE
+84  TRUE
+85  TRUE
+86  TRUE
+87  TRUE
+88  TRUE
+89  TRUE
+90  TRUE
+91  TRUE
+92  TRUE
+93  TRUE
+94  TRUE
+95  TRUE
+96  TRUE
+97  TRUE
+98  TRUE
+99  TRUE
+100 TRUE
+101 TRUE
+102 TRUE
+103 TRUE
+104 TRUE
+105 TRUE
+106 TRUE
+107 TRUE
+108 TRUE
+109 TRUE
+110 TRUE
+111 TRUE
+112 TRUE
+113 TRUE
+114 TRUE
+115 TRUE
+116 TRUE
+117 TRUE
+118 TRUE
+119 TRUE
+120 TRUE
+121 TRUE
+122 TRUE
+123 TRUE
+124 TRUE
+125 TRUE
+126 TRUE
+127 TRUE
+128 TRUE
+129 TRUE
+130 TRUE
+131 TRUE
+132 TRUE
+133 TRUE
+134 TRUE
+135 TRUE
+136 TRUE
+137 TRUE
+138 TRUE
+139 TRUE
+140 TRUE
+141 TRUE
+142 TRUE
+143 TRUE
+144 TRUE
+145 TRUE
+146 TRUE
+147 TRUE
+148 TRUE
+149 TRUE
+150 TRUE
+151 TRUE
+152 TRUE
+153 TRUE
+154 TRUE
+155 TRUE
+156 TRUE
+157 TRUE
+158 TRUE
+159 TRUE
+160 TRUE
+161 TRUE
+162 TRUE
+163 TRUE
+164 TRUE
+165 TRUE
+166 TRUE
+167 TRUE
+168 TRUE
+169 TRUE
+170 TRUE
+171 TRUE
+172 TRUE
+173 TRUE
+174 TRUE
+175 TRUE
+176 TRUE
+177 TRUE
+178 TRUE
+179 TRUE
+180 TRUE
+181 TRUE
+182 TRUE
+183 TRUE
+184 TRUE
+185 TRUE
+186 TRUE
+187 TRUE
+188 TRUE
+189 TRUE
+190 TRUE
+191 TRUE
+192 TRUE
+193 TRUE
+194 TRUE
+195 TRUE
+196 TRUE
+197 TRUE
+198 TRUE
+[87] required checks: 198 / 198 passed
