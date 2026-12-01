@@ -1,0 +1,33 @@
+script,section,check,expected,observed,pass
+101,1 case mix,Eligible v3 population size,1065236,1065236,TRUE
+101,1 case mix,"No missing age group, profile, state or event year",0,0,TRUE
+101,1 case mix,"Outcome-known subsets equal the v3 outcome cohorts (769,108; 975,439)",769108 975439,769108 975439,TRUE
+101,1 case mix,Every state code maps to an abbreviation,0,0,TRUE
+101,1 case mix,State-year table aligned with the count matrix; counts sum to the eligible population,TRUE,TRUE,TRUE
+101,1 case mix,Event years within 2017-2025,TRUE,TRUE,TRUE
+101,1 case mix,National joint distribution sums to 1,1,1,TRUE
+101,1 case mix,National conditional profile distribution sums to 1 within every age group,"1,1,1,1,1,1","1,1,1,1,1,1",TRUE
+101,1 case mix,Every state-year joint distribution sums to 1 (all state-years),0,4.44089209850063e-16,TRUE
+101,1 case mix,Every state-year age distribution sums to 1,0,2.22044604925031e-16,TRUE
+101,1 case mix,Scenario 1 weights sum to 1 and reproduce the state-year age distribution,0,6.66133814775094e-16,TRUE
+101,1 case mix,All weights are valid proportions,TRUE,TRUE,TRUE
+101,1 case mix,State-year conditional profile distributions sum to 1 within each populated age group,0,4.44089209850063e-16,TRUE
+101,2 risk surface,hosp : risk surface equals the canonical v3 age-specific estimates (point),0,3.5527136788005e-15,TRUE
+101,2 risk surface,"hosp : 4,000 x 48 paired draws, all valid probabilities",TRUE,TRUE,TRUE
+101,2 risk surface,hosp : reference covariate distribution = national outcome cohort within each age group,769108,769108,TRUE
+101,2 risk surface,death : risk surface equals the canonical v3 age-specific estimates (point),0,1.77635683940025e-15,TRUE
+101,2 risk surface,"death : 4,000 x 48 paired draws, all valid probabilities",TRUE,TRUE,TRUE
+101,2 risk surface,death : reference covariate distribution = national outcome cohort within each age group,975439,975439,TRUE
+101,3 scenarios,"hosp : B2 - B0 = (B1 - B0) + (B2 - B1), point and every draw",0,0,TRUE
+101,3 scenarios,"hosp : expected outcomes are valid (0 < B < 10,000) for every draw",TRUE,TRUE,TRUE
+101,3 scenarios,hosp : cell attribution of the composition contribution sums exactly to B2 - B1 (point and draws),0,5.40012479177676e-13,TRUE
+101,3 scenarios,hosp : age-group attribution sums exactly to B1 - B0,0,1.72306613421824e-13,TRUE
+101,3 scenarios,"death : B2 - B0 = (B1 - B0) + (B2 - B1), point and every draw",0,0,TRUE
+101,3 scenarios,"death : expected outcomes are valid (0 < B < 10,000) for every draw",TRUE,TRUE,TRUE
+101,3 scenarios,death : cell attribution of the composition contribution sums exactly to B2 - B1 (point and draws),0,1.13242748511766e-14,TRUE
+101,3 scenarios,death : age-group attribution sums exactly to B1 - B0,0,5.21804821573824e-15,TRUE
+101,5 summaries,Retained + excluded state-years = all state-years with cases,242,242,TRUE
+101,5 summaries,"Every retained state-year has >= 1,000 eligible cases; every excluded one has fewer",TRUE,TRUE,TRUE
+101,5 summaries,Selected state-years are retained state-years and the selection rule is deterministic,TRUE,TRUE,TRUE
+101,5 summaries,"hosp : B0 within 10% of the observed outcome rate per 10,000 (sanity check)",TRUE,TRUE,TRUE
+101,5 summaries,"death : B0 within 10% of the observed outcome rate per 10,000 (sanity check)",TRUE,TRUE,TRUE

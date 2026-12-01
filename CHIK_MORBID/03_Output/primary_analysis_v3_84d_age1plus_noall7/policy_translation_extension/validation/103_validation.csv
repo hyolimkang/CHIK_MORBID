@@ -1,0 +1,39 @@
+script,section,check,expected,observed,pass
+103,1 strata,hosp : stratum cases and events equal a base-R tabulation of the v3 cohort,TRUE,TRUE,TRUE
+103,1 strata,"hosp : burden share = events / all cohort events x 100, summing to 100",TRUE,TRUE,TRUE
+103,1 strata,hosp : cohort share = cases / cohort N x 100,0,4.44089209850063e-16,TRUE
+103,1 strata,hosp : marginal risk and CI equal the canonical v3 age-specific estimates,0,1.77635683940025e-15,TRUE
+103,1 strata,hosp : support class equals the canonical classification,TRUE,TRUE,TRUE
+103,1 strata,death : stratum cases and events equal a base-R tabulation of the v3 cohort,TRUE,TRUE,TRUE
+103,1 strata,"death : burden share = events / all cohort events x 100, summing to 100",TRUE,TRUE,TRUE
+103,1 strata,death : cohort share = cases / cohort N x 100,0,1.77635683940025e-15,TRUE
+103,1 strata,death : marginal risk and CI equal the canonical v3 age-specific estimates,0,1.13686837721616e-13,TRUE
+103,1 strata,death : support class equals the canonical classification,TRUE,TRUE,TRUE
+103,1 strata,Figure 4A plotted values = adequately supported strata of the stratum dataset,TRUE,TRUE,TRUE
+103,2 case mix,State-year x cell counts equal an independent xtabs of the eligible population (all state-years),TRUE,TRUE,TRUE
+103,2 case mix,Each state-year joint case-mix distribution sums to 1,0,5.55111512312578e-16,TRUE
+103,2 case mix,Each state-year profile distribution sums to 1 within every populated age group,0,4.44089209850063e-16,TRUE
+103,2 case mix,National conditional profile distributions sum to 1 within each age group,"1,1,1,1,1,1","1,1,1,1,1,1",TRUE
+103,2 case mix,"Retained state-years: >= 1,000 eligible cases (96)",96,96,TRUE
+103,3 scenarios,hosp : B0 point and 95% interval recomputed by loop,0,0,TRUE
+103,3 scenarios,"hosp : B1, B2 and all contrasts (point) recomputed by loop for all 96 state-years",0,2.27373675443232e-13,TRUE
+103,3 scenarios,"hosp : paired-draw 95% intervals of B1, B2, B1 - B0, B2 - B1, B2 - B0 and B2/B1 recomputed",0,2.79776202205539e-13,TRUE
+103,3 scenarios,"hosp : expected outcomes per 10,000 valid for every draw and state-year",TRUE,TRUE,TRUE
+103,3 scenarios,hosp : B2 - B0 = (B1 - B0) + (B2 - B1) at draw level,0,0,TRUE
+103,3 scenarios,hosp : B2 - B0 = (B1 - B0) + (B2 - B1) in the output table,0,2.8421709430404e-14,TRUE
+103,3 scenarios,hosp : composition = CKD terms + non-CKD terms; ages 1-39 + ages >= 40,0,2.79776202205539e-13,TRUE
+103,3 scenarios,hosp : every interval contains its point estimate,TRUE,TRUE,TRUE
+103,3 scenarios,death : B0 point and 95% interval recomputed by loop,0,3.5527136788005e-15,TRUE
+103,3 scenarios,"death : B1, B2 and all contrasts (point) recomputed by loop for all 96 state-years",0,1.11022302462516e-13,TRUE
+103,3 scenarios,"death : paired-draw 95% intervals of B1, B2, B1 - B0, B2 - B1, B2 - B0 and B2/B1 recomputed",0,1.11022302462516e-13,TRUE
+103,3 scenarios,"death : expected outcomes per 10,000 valid for every draw and state-year",TRUE,TRUE,TRUE
+103,3 scenarios,death : B2 - B0 = (B1 - B0) + (B2 - B1) at draw level,0,0,TRUE
+103,3 scenarios,death : B2 - B0 = (B1 - B0) + (B2 - B1) in the output table,0,4.44089209850063e-16,TRUE
+103,3 scenarios,death : composition = CKD terms + non-CKD terms; ages 1-39 + ages >= 40,0,6.99440505513849e-15,TRUE
+103,3 scenarios,death : every interval contains its point estimate,TRUE,TRUE,TRUE
+103,4 figures,"Figure 4B panels A-B: x = B1, y = B2, B0 and fill values equal the scenario table (192 points)",TRUE,TRUE,TRUE
+103,4 figures,"Figure 4B panels C-D: age, composition and total contributions with intervals equal the scenario table",TRUE,TRUE,TRUE
+103,4 figures,"All figure files (PDF, PNG) and legends (docx) exist",TRUE,TRUE,TRUE
+103,4 figures,Both main PDFs embed their fonts (every BaseFont is a subset with a FontFile stream),TRUE,TRUE,TRUE
+103,5 preservation,"Every v3 output, model object and draw file outside the extension is unchanged (md5 before = after)",TRUE,TRUE,TRUE
+103,5 preservation,"git: no tracked v3, primary-model or manuscript-output file modified (outside the extension)",,,TRUE

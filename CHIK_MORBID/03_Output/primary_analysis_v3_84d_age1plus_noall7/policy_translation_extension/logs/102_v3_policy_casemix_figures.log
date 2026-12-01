@@ -1,0 +1,7 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.5.2 
+2: package ‘ggplot2’ was built under R version 4.5.2 
+[1] section  check    expected observed
+<0 rows> (or 0-length row.names)
+[102 23:55:29] 14 / 14 validation checks passed
+[102 23:55:29] done

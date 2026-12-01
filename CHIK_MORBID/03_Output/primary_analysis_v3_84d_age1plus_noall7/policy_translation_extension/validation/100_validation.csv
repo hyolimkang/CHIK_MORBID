@@ -1,0 +1,41 @@
+script,section,check,expected,observed,pass
+100,1 inputs,hosp : cohort size and events equal the v3 key counts,769108 24134,769108 24134,TRUE
+100,1 inputs,hosp : no missing age group or profile,0,0,TRUE
+100,1 inputs,death : cohort size and events equal the v3 key counts,975439 992,975439 992,TRUE
+100,1 inputs,death : no missing age group or profile,0,0,TRUE
+100,2 strata,"96 strata (48 per outcome), complete grid","96,48,48","96,48,48",TRUE
+100,2 strata,Stratum cases / events / non-events equal canonical age-specific estimates (script 94),TRUE,TRUE,TRUE
+100,2 strata,"Stratum counts and support class equal the Checkpoint 1 support table (1_5a, scenario D)",TRUE,TRUE,TRUE
+100,2 strata,Support class follows the rule (>= 10 events and >= 10 non-events = adequate),TRUE,TRUE,TRUE
+100,2 strata,hosp : stratum cases and events sum to the cohort totals,769108 24134,769108 24134,TRUE
+100,2 strata,hosp : observed burden shares sum to 100%,100,100,TRUE
+100,2 strata,hosp : cohort shares sum to 100%,100,100,TRUE
+100,2 strata,hosp : marginal risks equal the saved point estimates (draw file),0,3.5527136788005e-15,TRUE
+100,2 strata,"hosp : 95% CIs equal 2.5th / 97.5th percentiles of the 4,000 saved draws",0,3.5527136788005e-15,TRUE
+100,2 strata,"hosp : draws are 4,000 x 48 and every risk is a valid probability",TRUE,TRUE,TRUE
+100,2 strata,death : stratum cases and events sum to the cohort totals,975439 992,975439 992,TRUE
+100,2 strata,death : observed burden shares sum to 100%,100,100,TRUE
+100,2 strata,death : cohort shares sum to 100%,100,100,TRUE
+100,2 strata,death : marginal risks equal the saved point estimates (draw file),0,1.77635683940025e-15,TRUE
+100,2 strata,"death : 95% CIs equal 2.5th / 97.5th percentiles of the 4,000 saved draws",0,1.77635683940025e-15,TRUE
+100,2 strata,"death : draws are 4,000 x 48 and every risk is a valid probability",TRUE,TRUE,TRUE
+100,3 summaries,hosp : adequate + limited strata = 100% of events and cases,"100,100","100,100",TRUE
+100,3 summaries,"hosp : None + (DM, HTN, DM+HTN) + CKD-containing = 100% of events",100,100,TRUE
+100,3 summaries,hosp : risk-ranked cumulative shares end at 100% and are monotone,TRUE,TRUE,TRUE
+100,3 summaries,death : adequate + limited strata = 100% of events and cases,"100,100","100,100",TRUE
+100,3 summaries,"death : None + (DM, HTN, DM+HTN) + CKD-containing = 100% of events",100,100,TRUE
+100,3 summaries,death : risk-ranked cumulative shares end at 100% and are monotone,TRUE,TRUE,TRUE
+100,4 figure,"Figure 4A main hosp : points drawn = strata, x and y equal the CSV values",TRUE,TRUE,TRUE
+100,4 figure,Figure 4A main hosp : interval ends equal the CSV CIs; no point outside the axis limits,TRUE,TRUE,TRUE
+100,4 figure,Figure 4A main hosp : bubble area proportional to cases (size^2 / n constant),TRUE,TRUE,TRUE
+100,4 figure,"Figure 4A main death : points drawn = strata, x and y equal the CSV values",TRUE,TRUE,TRUE
+100,4 figure,Figure 4A main death : interval ends equal the CSV CIs; no point outside the axis limits,TRUE,TRUE,TRUE
+100,4 figure,Figure 4A main death : bubble area proportional to cases (size^2 / n constant),TRUE,TRUE,TRUE
+100,4 figure,"SF P1 all strata hosp : points drawn = strata, x and y equal the CSV values",TRUE,TRUE,TRUE
+100,4 figure,SF P1 all strata hosp : interval ends equal the CSV CIs; no point outside the axis limits,TRUE,TRUE,TRUE
+100,4 figure,SF P1 all strata hosp : bubble area proportional to cases (size^2 / n constant),TRUE,TRUE,TRUE
+100,4 figure,"SF P1 all strata death : points drawn = strata, x and y equal the CSV values",TRUE,TRUE,TRUE
+100,4 figure,SF P1 all strata death : interval ends equal the CSV CIs; no point outside the axis limits,TRUE,TRUE,TRUE
+100,4 figure,SF P1 all strata death : bubble area proportional to cases (size^2 / n constant),TRUE,TRUE,TRUE
+100,4 figure,"Main landscape shows only adequately supported strata (32 hospitalisation, 17 death)","32,17","32,17",TRUE
+100,4 figure,Every annotated stratum in the main landscape is adequately supported and present,TRUE,TRUE,TRUE

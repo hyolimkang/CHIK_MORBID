@@ -1,0 +1,29 @@
+outcome,risk_unit,group,n_strata,n_cases,pct_of_cases,n_events,pct_of_events,observed_risk
+Hospitalisation,%,"None (no recorded DM, HTN or CKD)",6,662147,86.09285041892686,18952,78.52821745255656,2.862204314147765
+Hospitalisation,%,"DM, HTN or DM + HTN (no CKD)",18,103860,13.503955231254908,4777,19.79365210905776,4.5994608126323895
+Hospitalisation,%,CKD-containing profiles,24,3101,0.403194349818231,405,1.6781304383856799,13.060303128023218
+Hospitalisation,%,DM + HTN + CKD,6,648,0.08425344685011728,125,0.5179414933289136,19.290123456790123
+Hospitalisation,%,"Aged 1-59 years, any profile",32,629451,81.84169193403267,18268,75.69404160106075,2.9022116097996506
+Hospitalisation,%,"Aged 1-59 years, None",4,573114,74.51671286737363,16292,67.50642247451728,2.8427154108955635
+Hospitalisation,%,"Aged >= 60 years, any profile",16,139657,18.15830806596733,5866,24.305958398939257,4.200290712245001
+Hospitalisation,%,"Aged >= 60 years, HTN or DM + HTN",4,44748,5.818168579705321,2679,11.100522085025275,5.986859747921695
+Hospitalisation,%,"Aged >= 60 years, CKD-containing",8,1309,0.1701971634672894,252,1.0441700505510898,19.25133689839572
+Hospitalisation,%,"Aged >= 75 years, DM + HTN + CKD",1,157,0.020413257955969773,43,0.17817187370514626,27.388535031847134
+Hospitalisation,%,Strata with adequate support (shown in main landscape),32,768645,99.93980039214259,24077,99.76381867904202,3.1323953190354454
+Hospitalisation,%,Strata with limited support (omitted from main landscape),16,463,0.060199607857414045,57,0.23618132095798458,12.311015118790497
+Hospitalisation,%,  of which: no observed events,4,6,7.801245078714562e-4,0,0,0
+Hospitalisation,%,  of which: no observed cases,2,0,0,0,0,NA
+Death within 84 days,"per 10,000 cases","None (no recorded DM, HTN or CKD)",6,849089,87.0468578762998,470,47.37903225806452,5.535344351416636
+Death within 84 days,"per 10,000 cases","DM, HTN or DM + HTN (no CKD)",18,122754,12.58448759994218,457,46.068548387096776,37.22892940352249
+Death within 84 days,"per 10,000 cases",CKD-containing profiles,24,3596,0.36865452375802077,65,6.55241935483871,180.7563959955506
+Death within 84 days,"per 10,000 cases",DM + HTN + CKD,6,738,0.07565824208382071,27,2.721774193548387,365.8536585365854
+Death within 84 days,"per 10,000 cases","Aged 1-59 years, any profile",32,800483,82.06387072897434,343,34.57661290322581,4.28491298378604
+Death within 84 days,"per 10,000 cases","Aged 1-59 years, None",4,733257,75.17199947920885,251,25.302419354838708,3.423083584609489
+Death within 84 days,"per 10,000 cases","Aged >= 60 years, any profile",16,174956,17.93612927102566,649,65.42338709677419,37.095041038889775
+Death within 84 days,"per 10,000 cases","Aged >= 60 years, HTN or DM + HTN",4,52312,5.362918644835813,334,33.66935483870968,63.84768313197737
+Death within 84 days,"per 10,000 cases","Aged >= 60 years, CKD-containing",8,1457,0.14936864324678426,56,5.645161290322581,384.3514070006863
+Death within 84 days,"per 10,000 cases","Aged >= 75 years, DM + HTN + CKD",1,174,0.017838122117323586,17,1.7137096774193548,977.0114942528736
+Death within 84 days,"per 10,000 cases",Strata with adequate support (shown in main landscape),17,956768,98.08588748245661,940,94.75806451612904,9.824743302451587
+Death within 84 days,"per 10,000 cases",Strata with limited support (omitted from main landscape),31,18671,1.914112517543383,52,5.241935483870968,27.8506775212897
+Death within 84 days,"per 10,000 cases",  of which: no observed events,19,1816,0.18617258485666455,0,0,0
+Death within 84 days,"per 10,000 cases",  of which: no observed cases,2,0,0,0,0,NA

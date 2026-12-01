@@ -1,0 +1,15 @@
+script,section,check,expected,observed,pass
+102,Figure 4B,"Panel A : one point per retained state-year (96); x = B1, y = B2 as in the scenario table",TRUE,TRUE,TRUE
+102,Figure 4B,"Panel A : identical x and y ranges, fixed 1:1 aspect, no point outside",TRUE,TRUE,TRUE
+102,Figure 4B,Panel A : bubble area proportional to eligible cases,TRUE,TRUE,TRUE
+102,Figure 4B,"Panel A : equality line has slope 1, intercept 0; B0 reference equals scenario B0",TRUE,TRUE,TRUE
+102,Figure 4B,"Panel B : one point per retained state-year (96); x = B1, y = B2 as in the scenario table",TRUE,TRUE,TRUE
+102,Figure 4B,"Panel B : identical x and y ranges, fixed 1:1 aspect, no point outside",TRUE,TRUE,TRUE
+102,Figure 4B,Panel B : bubble area proportional to eligible cases,TRUE,TRUE,TRUE
+102,Figure 4B,"Panel B : equality line has slope 1, intercept 0; B0 reference equals scenario B0",TRUE,TRUE,TRUE
+102,Figure 4B,Panel C : age bars end at B1 - B0; composition arrows run from B1 - B0 to B2 - B0; totals and intervals match,TRUE,TRUE,TRUE
+102,Figure 4B,Panel C : selected state-years = the documented selection (A2_selected_state_years.csv),TRUE,TRUE,TRUE
+102,Figure 4B,Panel D : age bars end at B1 - B0; composition arrows run from B1 - B0 to B2 - B0; totals and intervals match,TRUE,TRUE,TRUE
+102,Figure 4B,Panel D : selected state-years = the documented selection (A2_selected_state_years.csv),TRUE,TRUE,TRUE
+102,SF P2,"hosp : 96 points; x = B1 - B0, y = B2 - B1",TRUE,TRUE,TRUE
+102,SF P2,"death : 96 points; x = B1 - B0, y = B2 - B1",TRUE,TRUE,TRUE
