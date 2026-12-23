@@ -1,0 +1,29 @@
+"row","characteristic","hospitalisation","mortality","is_section_heading"
+1,"Cohort selection and outcome completeness","","",TRUE
+2,"Eligible core-3 population, N","1,074,796","1,074,796",FALSE
+3,"Outcome status unknown, n (%)","298,724 (27.8%)","90,849 (8.5%)",FALSE
+4,"Other-condition status unclassifiable, nᵃ","4","4",FALSE
+5,"Final analysis cohort, N","776,068","983,943",FALSE
+6,"Demographic characteristics","","",TRUE
+7,"Age, median (IQR), years","39 (24–54)","39 (24–54)",FALSE
+8,"Female, n (%)","472,485 (60.9%)","600,126 (61.0%)",FALSE
+9,"Male, n (%)","303,583 (39.1%)","383,817 (39.0%)",FALSE
+10,"Clinical outcomes","","",TRUE
+11,"Hospitalised, n (%)","25,363 (3.3%)","—",FALSE
+12,"Died from chikungunya, n (%)","—","1,050 (0.1%)",FALSE
+13,"Core conditions","","",TRUE
+14,"Diabetes mellitus (DM), n (%)","38,661 (5.0%)","45,529 (4.6%)",FALSE
+15,"Hypertension (HTN), n (%)","93,530 (12.1%)","110,350 (11.2%)",FALSE
+16,"Chronic kidney disease (CKD), n (%)","3,739 (0.5%)","4,412 (0.4%)",FALSE
+17,"Other recorded conditions","","",TRUE
+18,"Any of the four other conditions, n (%)ᵇ","13,541 (1.7%)","16,153 (1.6%)",FALSE
+19,"Joint comorbidity profiles","","",TRUE
+20,"No recorded underlying conditionsᶜ, n (%)","659,839 (85.0%)","846,427 (86.0%)",FALSE
+21,"Other conditions onlyᵈ, n (%)","8,267 (1.1%)","9,911 (1.0%)",FALSE
+22,"DM, n (%)","12,791 (1.6%)","15,302 (1.6%)",FALSE
+23,"HTN, n (%)","67,094 (8.6%)","79,512 (8.1%)",FALSE
+24,"CKD, n (%)","1,379 (0.2%)","1,640 (0.2%)",FALSE
+25,"DM + HTN, n (%)","24,338 (3.1%)","28,379 (2.9%)",FALSE
+26,"DM + CKD, n (%)","262 (0.03%)","313 (0.03%)",FALSE
+27,"HTN + CKD, n (%)","828 (0.11%)","924 (0.09%)",FALSE
+28,"DM + HTN + CKD, n (%)","1,270 (0.2%)","1,535 (0.2%)",FALSE

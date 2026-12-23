@@ -1,0 +1,169 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.5.2 
+2: package ‘tibble’ was built under R version 4.5.2 
+             model_id
+1  hospitalisation_H2
+2  hospitalisation_H2
+3  hospitalisation_H2
+4  hospitalisation_H2
+5  hospitalisation_H2
+6  hospitalisation_H2
+7  hospitalisation_H2
+8  hospitalisation_H2
+9  hospitalisation_H2
+10       mortality_H0
+11       mortality_H0
+12       mortality_H0
+13       mortality_H0
+14       mortality_H0
+15       mortality_H0
+16       mortality_H0
+17       mortality_H0
+18       mortality_H0
+                                                                      check
+1                         Counts and events per profile identical (0 = yes)
+2                                          Overall standardised risk, point
+3                                     Overall standardised risk, 95% limits
+4                                 Overall RR vs None, point (non-reference)
+5                            Overall RR vs None, 95% limits (non-reference)
+6                                     Age-specific standardised risk, point
+7                                Age-specific standardised risk, 95% limits
+8                                                    Within-count RD, point
+9  Within-count RD, 95% limits (max ABSOLUTE difference, percentage points)
+10                        Counts and events per profile identical (0 = yes)
+11                                         Overall standardised risk, point
+12                                    Overall standardised risk, 95% limits
+13                                Overall RR vs None, point (non-reference)
+14                           Overall RR vs None, 95% limits (non-reference)
+15                                    Age-specific standardised risk, point
+16                               Age-specific standardised risk, 95% limits
+17                                                   Within-count RD, point
+18 Within-count RD, 95% limits (max ABSOLUTE difference, percentage points)
+   n_values max_abs_relative_difference
+1         8                    0.00e+00
+2         8                    1.19e-12
+3        16                    1.59e-02
+4         7                    7.48e-13
+5        14                    1.50e-02
+6        40                    2.74e-12
+7        80                    2.37e-02
+8         6                    4.07e-12
+9        12                    2.98e-01
+10        8                    0.00e+00
+11        8                    3.46e-08
+12       16                    3.06e-02
+13        7                    3.59e-08
+14       14                    1.97e-02
+15       40                    4.63e-08
+16       80                    3.46e-02
+17        6                    1.35e-07
+18       12                    3.88e-02
+             model_id              quantity
+1  hospitalisation_H2          age-specific
+2  hospitalisation_H2          age-specific
+3  hospitalisation_H2          age-specific
+4  hospitalisation_H2               overall
+5  hospitalisation_H2               overall
+6  hospitalisation_H2               overall
+7  hospitalisation_H2 within-count contrast
+8  hospitalisation_H2 within-count contrast
+9        mortality_H0          age-specific
+10       mortality_H0          age-specific
+11       mortality_H0          age-specific
+12       mortality_H0               overall
+13       mortality_H0               overall
+14       mortality_H0               overall
+15       mortality_H0 within-count contrast
+16       mortality_H0 within-count contrast
+                                                                metric n_values
+1                                  RD vs reference (percentage points)       40
+2                                                      RR vs reference       40
+3                                                Standardised risk (%)       40
+4                                  RD vs reference (percentage points)        8
+5                                                      RR vs reference        8
+6                                                Standardised risk (%)        8
+7                                  Within-count RD (percentage points)        6
+8  Within-count RD, Bonferroni-simultaneous limits (percentage points)        6
+9                                  RD vs reference (percentage points)       40
+10                                                     RR vs reference       40
+11                                               Standardised risk (%)       40
+12                                 RD vs reference (percentage points)        8
+13                                                     RR vs reference        8
+14                                               Standardised risk (%)        8
+15                                 Within-count RD (percentage points)        6
+16 Within-count RD, Bonferroni-simultaneous limits (percentage points)        6
+   max_abs_difference_B_minus_A max_abs_pct_difference
+1                      8.50e-05               0.003972
+2                      1.21e-04               0.002476
+3                      1.58e-04               0.002279
+4                      1.51e-05               0.001046
+5                      2.08e-05               0.000592
+6                      2.87e-05               0.000648
+7                      2.17e-05               0.001496
+8                      2.17e-05               0.001496
+9                      1.47e-05               0.001059
+10                     4.79e-05               0.000397
+11                     1.59e-05               0.001302
+12                     1.93e-06               0.000243
+13                     4.34e-05               0.000389
+14                     2.25e-06               0.000478
+15                     1.73e-06               0.000380
+16                     1.73e-06               0.000380
+             model_id              quantity
+1  hospitalisation_H2          age-specific
+2  hospitalisation_H2          age-specific
+3  hospitalisation_H2          age-specific
+4  hospitalisation_H2               overall
+5  hospitalisation_H2               overall
+6  hospitalisation_H2               overall
+7        mortality_H0          age-specific
+8        mortality_H0          age-specific
+9        mortality_H0          age-specific
+10       mortality_H0               overall
+11       mortality_H0               overall
+12       mortality_H0               overall
+13 hospitalisation_H2 within-count contrast
+14 hospitalisation_H2 within-count contrast
+15       mortality_H0 within-count contrast
+16       mortality_H0 within-count contrast
+                                                                metric n_values
+1                                  RD vs reference (percentage points)       35
+2                                                      RR vs reference       35
+3                                                Standardised risk (%)       35
+4                                  RD vs reference (percentage points)        7
+5                                                      RR vs reference        7
+6                                                Standardised risk (%)        7
+7                                  RD vs reference (percentage points)       35
+8                                                      RR vs reference       35
+9                                                Standardised risk (%)       35
+10                                 RD vs reference (percentage points)        7
+11                                                     RR vs reference        7
+12                                               Standardised risk (%)        7
+13                                 Within-count RD (percentage points)        6
+14 Within-count RD, Bonferroni-simultaneous limits (percentage points)        6
+15                                 Within-count RD (percentage points)        6
+16 Within-count RD, Bonferroni-simultaneous limits (percentage points)        6
+   min_C_minus_B max_C_minus_B min_pct_change max_pct_change median_pct_change
+1      -0.250898       0.96947       -64.7997         22.214            1.4978
+2      -0.012647       0.14849        -0.4733          7.389            2.2163
+3      -0.355184       0.86824        -2.3769          5.962            0.0982
+4       0.005337       0.15845         0.1716          2.877            1.7932
+5       0.022111       0.09731         1.0788          3.026            1.9710
+6      -0.050824       0.10229        -0.8368          1.073            0.0384
+7       0.000807       0.03415         0.1608          4.256            1.3153
+8       0.130536       0.88877         4.9649          5.389            5.2652
+9      -0.003984       0.01075        -0.3685          1.000            0.1317
+10      0.003449       0.00596         0.5847          3.628            0.7869
+11      0.133155       0.83620         5.0084          5.360            5.2711
+12      0.000238       0.00274         0.0438          0.379            0.2941
+13     -0.032726       0.15311        -2.4687          4.431            0.6866
+14     -0.032726       0.15311        -2.4687          4.431            0.6866
+15     -0.000638       0.00122        -0.2263          0.532            0.1554
+16     -0.000638       0.00122        -0.2263          0.532            0.1554
+            model_id B_old_none_risk_pct C_none7_risk_pct C_other_only_risk_pct
+1 hospitalisation_H2             2.96329          2.90713                7.3206
+2       mortality_H0             0.06792          0.06471                0.3376
+  other_only_vs_none7_rr reference_risk_change_pct
+1                  2.518                    -1.895
+2                  5.217                    -4.728
+[r9-62b 17:21:55] done

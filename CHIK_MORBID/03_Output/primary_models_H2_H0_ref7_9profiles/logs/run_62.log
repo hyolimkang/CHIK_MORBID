@@ -1,0 +1,374 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.5.2 
+2: package ‘tibble’ was built under R version 4.5.2 
+   check                                                                                             
+1  Eligible core-3 population                                                                        
+2  Original cohort N                                                                                 
+3  Original cohort events                                                                            
+4  Original cohort N                                                                                 
+5  Original cohort events                                                                            
+6  EVOLUCAO mapping (2 = event; 1,3 = non-event; other = excluded)                                   
+7  Cohort identical to pm_build_cohorts() (rows, outcome, covariates, eight-level profile)           
+8  Cohort identical to pm_build_cohorts() (rows, outcome, covariates, eight-level profile)           
+9  Eligible rows identical to pm_build_cohorts() (eight-level profile, age, sex, year, state)        
+10 Mutual exclusivity: dm+htn+ckd recode reproduces eight-level profile                              
+11 Additional-field codes present in the eligible population (expected subset of yes/no/unknown/NA)  
+12 Chikungunya-attributed deaths (EVOLUCAO 2) among eligible records = original endpoint events      
+13 84-day endpoint cohort N (v2-v4 analyses; NOT used in this run)                                   
+14 84-day endpoint deaths (v2-v4 analyses; NOT used in this run)                                     
+15 Input md5 vs md5 recorded in the original model_provenance.csv (Windows build of the same extract)
+16 No record outside the allowed old-by-new cells (all populations, all age bands)                   
+17 Old None = none7 + other_only + unclassifiable: counts (every population x age stratum)           
+18 Old None = none7 + other_only + unclassifiable: events (outcome cohorts x age stratum)            
+19 Seven core-positive profiles: row-level membership unchanged                                      
+20 Seven core-positive profiles: denominators unchanged (every population x age stratum)             
+21 Seven core-positive profiles: events unchanged (outcome cohorts x age stratum)                    
+22 Every eligible record has exactly one status (nine profiles or unclassifiable)                    
+23 profile9 is missing only for unclassifiable records                                               
+24 Nine-profile cohort = original cohort - unclassifiable                                            
+25 Nine mutually exclusive profiles, none missing                                                    
+26 Age groups partition nine-profile cohort                                                          
+27 Nine-profile cohort = original cohort - unclassifiable                                            
+28 Nine mutually exclusive profiles, none missing                                                    
+29 Age groups partition nine-profile cohort                                                          
+   population expected                         observed                        
+1  eligible   1074796                          1074796                         
+2  hosp       776072                           776072                          
+3  hosp       25363                            25363                           
+4  death      983947                           983947                          
+5  death      1050                             1050                            
+6  death      TRUE                             TRUE                            
+7  hosp       TRUE                             TRUE                            
+8  death      TRUE                             TRUE                            
+9  eligible   TRUE                             TRUE                            
+10 eligible   TRUE                             TRUE                            
+11 eligible   TRUE                             TRUE                            
+12 death      1050                             1050                            
+13 death84    983946                           983946                          
+14 death84    1033                             1033                            
+15 input      f243cff83ead0965518f241f69a1ba31 b19d870043db6214b5841c1a10e6d5dd
+16 all        0                                0                               
+17 all        TRUE                             TRUE                            
+18 all        TRUE                             TRUE                            
+19 eligible   TRUE                             TRUE                            
+20 all        TRUE                             TRUE                            
+21 all        TRUE                             TRUE                            
+22 eligible   TRUE                             TRUE                            
+23 eligible   TRUE                             TRUE                            
+24 hosp       776068                           776068                          
+25 hosp       9                                9                               
+26 hosp       776068                           776068                          
+27 death      983943                           983943                          
+28 death      9                                9                               
+29 death      983943                           983943                          
+   type        pass
+1  check       TRUE
+2  check       TRUE
+3  check       TRUE
+4  check       TRUE
+5  check       TRUE
+6  check       TRUE
+7  check       TRUE
+8  check       TRUE
+9  check       TRUE
+10 check       TRUE
+11 check       TRUE
+12 check       TRUE
+13 information   NA
+14 information   NA
+15 information   NA
+16 check       TRUE
+17 check       TRUE
+18 check       TRUE
+19 check       TRUE
+20 check       TRUE
+21 check       TRUE
+22 check       TRUE
+23 check       TRUE
+24 check       TRUE
+25 check       TRUE
+26 check       TRUE
+27 check       TRUE
+28 check       TRUE
+29 check       TRUE
+   population age_group old_none_n none7_n other_only_n unclassifiable_n
+1    eligible  All ages     935038  923915        11119                4
+2    eligible      0-14     117852  116719         1132                1
+3    eligible     15-39     407805  403486         4318                1
+4    eligible     40-59     282172  278235         3937                0
+5    eligible     60-74      98683   97307         1374                2
+6    eligible       75+      28526   28168          358                0
+7        hosp  All ages     668110  659839         8267                4
+8        hosp      0-14      84738   83908          829                1
+9        hosp     15-39     293837  290659         3177                1
+10       hosp     40-59     200502  197571         2931                0
+11       hosp     60-74      69404   68333         1069                2
+12       hosp       75+      19629   19368          261                0
+13      death  All ages     856342  846427         9911                4
+14      death      0-14     107764  106771          992                1
+15      death     15-39     374825  370965         3859                1
+16      death     40-59     257921  254412         3509                0
+17      death     60-74      89825   88591         1232                2
+18      death       75+      26007   25688          319                0
+   other_only_pct_of_old_none
+1                      1.1891
+2                      0.9605
+3                      1.0588
+4                      1.3952
+5                      1.3923
+6                      1.2550
+7                      1.2374
+8                      0.9783
+9                      1.0812
+10                     1.4618
+11                     1.5403
+12                     1.3297
+13                     1.1574
+14                     0.9205
+15                     1.0295
+16                     1.3605
+17                     1.3716
+18                     1.2266
+[r9-62 17:09:43] A8_original_cohort: fitting hospitalisation_H2 (n = 776072, events = 25363)
+[r9-62 17:09:47] A8_original_cohort: standardising hospitalisation_H2 (B = 4000)
+[r9-62 17:10:34] A8_original_cohort: individual-level point check hospitalisation_H2
+[r9-62 17:10:40] A8_original_cohort: fitting mortality_H0 (n = 983947, events = 1050)
+[r9-62 17:10:43] A8_original_cohort: standardising mortality_H0 (B = 4000)
+[r9-62 17:11:09] A8_original_cohort: individual-level point check mortality_H0
+[r9-62 17:11:14] B8_same_records: fitting hospitalisation_H2 (n = 776068, events = 25363)
+[r9-62 17:11:18] B8_same_records: standardising hospitalisation_H2 (B = 4000)
+[r9-62 17:12:05] B8_same_records: individual-level point check hospitalisation_H2
+[r9-62 17:12:11] B8_same_records: fitting mortality_H0 (n = 983943, events = 1050)
+[r9-62 17:12:14] B8_same_records: standardising mortality_H0 (B = 4000)
+[r9-62 17:12:40] B8_same_records: individual-level point check mortality_H0
+[r9-62 17:12:45] C9_ref7: fitting hospitalisation_H2 (n = 776068, events = 25363)
+[r9-62 17:12:50] C9_ref7: standardising hospitalisation_H2 (B = 4000)
+[r9-62 17:18:21] C9_ref7: individual-level point check hospitalisation_H2
+[r9-62 17:18:24] C9_ref7: fitting mortality_H0 (n = 983943, events = 1050)
+[r9-62 17:18:27] C9_ref7: standardising mortality_H0 (B = 4000)
+[r9-62 17:21:45] C9_ref7: individual-level point check mortality_H0
+             analysis           model_id    profile
+1  A8_original_cohort hospitalisation_H2       None
+2  A8_original_cohort hospitalisation_H2         DM
+3  A8_original_cohort hospitalisation_H2        HTN
+4  A8_original_cohort hospitalisation_H2        CKD
+5  A8_original_cohort hospitalisation_H2     DM+HTN
+6  A8_original_cohort hospitalisation_H2     DM+CKD
+7  A8_original_cohort hospitalisation_H2    HTN+CKD
+8  A8_original_cohort hospitalisation_H2 DM+HTN+CKD
+9  A8_original_cohort       mortality_H0       None
+10 A8_original_cohort       mortality_H0         DM
+11 A8_original_cohort       mortality_H0        HTN
+12 A8_original_cohort       mortality_H0        CKD
+13 A8_original_cohort       mortality_H0     DM+HTN
+14 A8_original_cohort       mortality_H0     DM+CKD
+15 A8_original_cohort       mortality_H0    HTN+CKD
+16 A8_original_cohort       mortality_H0 DM+HTN+CKD
+17    B8_same_records hospitalisation_H2       None
+18    B8_same_records hospitalisation_H2         DM
+19    B8_same_records hospitalisation_H2        HTN
+20    B8_same_records hospitalisation_H2        CKD
+21    B8_same_records hospitalisation_H2     DM+HTN
+22    B8_same_records hospitalisation_H2     DM+CKD
+23    B8_same_records hospitalisation_H2    HTN+CKD
+24    B8_same_records hospitalisation_H2 DM+HTN+CKD
+25    B8_same_records       mortality_H0       None
+26    B8_same_records       mortality_H0         DM
+27    B8_same_records       mortality_H0        HTN
+28    B8_same_records       mortality_H0        CKD
+29    B8_same_records       mortality_H0     DM+HTN
+30    B8_same_records       mortality_H0     DM+CKD
+31    B8_same_records       mortality_H0    HTN+CKD
+32    B8_same_records       mortality_H0 DM+HTN+CKD
+33            C9_ref7 hospitalisation_H2      none7
+34            C9_ref7 hospitalisation_H2 other_only
+35            C9_ref7 hospitalisation_H2         DM
+36            C9_ref7 hospitalisation_H2        HTN
+37            C9_ref7 hospitalisation_H2        CKD
+38            C9_ref7 hospitalisation_H2     DM+HTN
+39            C9_ref7 hospitalisation_H2     DM+CKD
+40            C9_ref7 hospitalisation_H2    HTN+CKD
+41            C9_ref7 hospitalisation_H2 DM+HTN+CKD
+42            C9_ref7       mortality_H0      none7
+43            C9_ref7       mortality_H0 other_only
+44            C9_ref7       mortality_H0         DM
+45            C9_ref7       mortality_H0        HTN
+46            C9_ref7       mortality_H0        CKD
+47            C9_ref7       mortality_H0     DM+HTN
+48            C9_ref7       mortality_H0     DM+CKD
+49            C9_ref7       mortality_H0    HTN+CKD
+50            C9_ref7       mortality_H0 DM+HTN+CKD
+   point_overall_minus_weighted_age max_abs_draw_overall_minus_weighted_age
+1                     -1.075529e-16                            6.938894e-16
+2                     -3.400058e-16                            1.096345e-15
+3                     -1.804112e-16                            8.743006e-16
+4                     -3.469447e-16                            1.401657e-15
+5                     -1.734723e-16                            1.401657e-15
+6                      8.881784e-16                            2.248202e-15
+7                     -4.024558e-16                            2.275957e-15
+8                      5.551115e-17                            1.901257e-15
+9                      1.192622e-18                            1.019150e-17
+10                    -1.734723e-18                            4.163336e-17
+11                    -3.035766e-18                            2.341877e-17
+12                    -1.647987e-17                            1.075529e-16
+13                    -8.239937e-18                            4.857226e-17
+14                    -4.336809e-18                            2.185752e-16
+15                     1.387779e-17                            2.012279e-16
+16                    -7.459311e-17                            1.804112e-16
+17                    -6.938894e-18                            5.932754e-16
+18                     2.428613e-16                            1.144917e-15
+19                    -2.289835e-16                            8.534840e-16
+20                    -1.387779e-16                            1.651457e-15
+21                    -6.938894e-18                            1.332268e-15
+22                     1.804112e-16                            2.386980e-15
+23                    -5.412337e-16                            2.275957e-15
+24                     1.804112e-16                            1.401657e-15
+25                    -4.336809e-18                            9.866240e-18
+26                    -3.903128e-18                            4.943962e-17
+27                    -1.062518e-17                            2.255141e-17
+28                     4.510281e-17                            1.439820e-16
+29                    -6.938894e-18                            4.900594e-17
+30                    -6.071532e-18                            2.081668e-16
+31                     1.561251e-17                            1.682682e-16
+32                    -3.642919e-17                            1.804112e-16
+33                     4.163336e-17                            6.279699e-16
+34                    -4.302114e-16                            1.373901e-15
+35                     9.020562e-17                            1.096345e-15
+36                    -5.551115e-17                            9.922618e-16
+37                    -1.665335e-16                            1.706968e-15
+38                    -3.469447e-16                            1.262879e-15
+39                     7.771561e-16                            2.470246e-15
+40                    -8.604228e-16                            2.095546e-15
+41                    -7.355228e-16                            1.859624e-15
+42                     2.927346e-18                            9.540979e-18
+43                     1.040834e-17                            5.637851e-17
+44                    -5.204170e-18                            3.773024e-17
+45                     3.252607e-18                            2.211772e-17
+46                    -8.673617e-18                            1.196959e-16
+47                     1.257675e-17                            5.724587e-17
+48                     3.556183e-17                            2.636780e-16
+49                    -3.469447e-18                            1.717376e-16
+50                     5.204170e-17                            1.838807e-16
+        rel_diff identity_pass
+1  -2.486900e-14          TRUE
+2   1.998401e-15          TRUE
+3  -9.170442e-14          TRUE
+4   9.947598e-14          TRUE
+5  -6.938894e-14          TRUE
+6  -3.508305e-14          TRUE
+7   3.352874e-14          TRUE
+8   8.326673e-14          TRUE
+9  -3.763656e-14          TRUE
+10 -5.428991e-14          TRUE
+11  2.664535e-14          TRUE
+12 -4.152234e-14          TRUE
+13 -5.884182e-14          TRUE
+14  6.905587e-14          TRUE
+15  9.325873e-14          TRUE
+16  3.685940e-14          TRUE
+17 -1.678657e-13          TRUE
+18 -1.554312e-15          TRUE
+19  1.354472e-14          TRUE
+20 -2.353673e-14          TRUE
+21 -4.896084e-14          TRUE
+22 -2.164935e-14          TRUE
+23 -6.883383e-15          TRUE
+24  9.392487e-14          TRUE
+25 -1.196820e-13          TRUE
+26  5.107026e-14          TRUE
+27  2.486900e-14          TRUE
+28  8.459899e-14          TRUE
+29  5.728751e-14          TRUE
+30  3.019807e-14          TRUE
+31 -1.914024e-13          TRUE
+32  2.753353e-14          TRUE
+33 -1.743050e-14          TRUE
+34 -1.163514e-13          TRUE
+35 -5.218048e-14          TRUE
+36  1.789680e-13          TRUE
+37  6.239453e-14          TRUE
+38  2.731149e-14          TRUE
+39  5.551115e-14          TRUE
+40 -4.107825e-14          TRUE
+41 -1.049161e-13          TRUE
+42  2.842171e-14          TRUE
+43 -1.554312e-15          TRUE
+44  2.886580e-14          TRUE
+45  1.487699e-14          TRUE
+46 -2.320366e-14          TRUE
+47 -1.560974e-13          TRUE
+48 -4.107825e-14          TRUE
+49 -7.105427e-15          TRUE
+50 -2.087219e-14          TRUE
+            analysis           model_id      n events converged n_warnings
+1 A8_original_cohort hospitalisation_H2 776072  25363      TRUE          2
+2 A8_original_cohort       mortality_H0 983947   1050      TRUE          1
+3    B8_same_records hospitalisation_H2 776068  25363      TRUE          2
+4    B8_same_records       mortality_H0 983943   1050      TRUE          1
+5            C9_ref7 hospitalisation_H2 776068  25363      TRUE          2
+6            C9_ref7       mortality_H0 983943   1050      TRUE          1
+        aic total_edf design_columns design_rank vcov_condition
+1 204302.08  81.89461            133         133       782365.0
+2  13738.63  43.62679             53          53       129734.8
+3 204301.86  81.89491            133         133       782421.0
+4  13738.63  43.62669             53          53       129734.9
+5 203890.05  86.62780            144         144       547751.7
+6  13691.14  44.57860             54          54       129974.2
+   outcome model_id          
+1  hosp    hospitalisation_H2
+2  hosp    hospitalisation_H2
+3  hosp    hospitalisation_H2
+4  hosp    hospitalisation_H2
+5  hosp    hospitalisation_H2
+6  hosp    hospitalisation_H2
+7  hosp    hospitalisation_H2
+8  hosp    hospitalisation_H2
+9  hosp    hospitalisation_H2
+10 death   mortality_H0      
+11 death   mortality_H0      
+12 death   mortality_H0      
+13 death   mortality_H0      
+14 death   mortality_H0      
+15 death   mortality_H0      
+16 death   mortality_H0      
+17 death   mortality_H0      
+18 death   mortality_H0      
+   step                                                                                
+1  Eligible core-3 population (both analyses)                                          
+2  Outcome status not explicit / unknown (excluded, both analyses)                     
+3  Original outcome cohort (eight profiles)                                            
+4  Excluded from nine-profile fit: old None, additional-condition status unclassifiable
+5  Nine-profile outcome cohort                                                         
+6  Rows used by fit A (eight profiles, original cohort)                                
+7  Rows used by fit B (eight profiles, nine-profile records)                           
+8  Rows used by fit C (nine profiles)                                                  
+9  Rows dropped by the model for missing predictors (A / B / C)                        
+10 Eligible core-3 population (both analyses)                                          
+11 Outcome status not explicit / unknown (excluded, both analyses)                     
+12 Original outcome cohort (eight profiles)                                            
+13 Excluded from nine-profile fit: old None, additional-condition status unclassifiable
+14 Nine-profile outcome cohort                                                         
+15 Rows used by fit A (eight profiles, original cohort)                                
+16 Rows used by fit B (eight profiles, nine-profile records)                           
+17 Rows used by fit C (nine profiles)                                                  
+18 Rows dropped by the model for missing predictors (A / B / C)                        
+   n       events
+1  1074796    NA 
+2   298724    NA 
+3   776072 25363 
+4        4     0 
+5   776068 25363 
+6   776072 25363 
+7   776068 25363 
+8   776068 25363 
+9        0    NA 
+10 1074796    NA 
+11   90849    NA 
+12  983947  1050 
+13       4     0 
+14  983943  1050 
+15  983947  1050 
+16  983943  1050 
+17  983943  1050 
+18       0    NA 
+[r9-62 17:21:54] done in 12.5 min

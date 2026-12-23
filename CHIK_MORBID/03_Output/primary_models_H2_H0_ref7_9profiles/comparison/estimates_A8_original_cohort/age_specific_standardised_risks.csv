@@ -1,0 +1,81 @@
+outcome,model_id,age_group,core_profile,n_cases,n_events,n_nonevents,support_category,n_target_age,std_risk_pct,std_risk_lower_pct,std_risk_upper_pct
+Hospitalisation,hospitalisation_H2,0-14,None,84738,6492,78246,Adequate (>=10 events and >=10 non-events),85840,7.616932025936449,7.454989200956537,7.790029862523927
+Hospitalisation,hospitalisation_H2,0-14,DM,308,25,283,Adequate (>=10 events and >=10 non-events),85840,9.065646465571284,6.776684675362763,12.138216026259787
+Hospitalisation,hospitalisation_H2,0-14,HTN,452,32,420,Adequate (>=10 events and >=10 non-events),85840,7.517898032573665,5.655180911424754,9.940850814048122
+Hospitalisation,hospitalisation_H2,0-14,CKD,129,24,105,Adequate (>=10 events and >=10 non-events),85840,16.189629159433114,11.693667737782334,22.05744506951135
+Hospitalisation,hospitalisation_H2,0-14,DM+HTN,105,10,95,Adequate (>=10 events and >=10 non-events),85840,10.166719416150658,6.4704430090841925,15.612344500482974
+Hospitalisation,hospitalisation_H2,0-14,DM+CKD,8,1,7,Sparse (1-9 events),85840,14.562297625212048,5.80752143977337,32.05801976673325
+Hospitalisation,hospitalisation_H2,0-14,HTN+CKD,15,1,14,Sparse (1-9 events),85840,15.372531385373925,7.750127655772575,27.3967614143766
+Hospitalisation,hospitalisation_H2,0-14,DM+HTN+CKD,85,10,75,Adequate (>=10 events and >=10 non-events),85840,9.673247548777935,6.023986702878012,15.248467337300042
+Hospitalisation,hospitalisation_H2,15-39,None,293837,6876,286961,Adequate (>=10 events and >=10 non-events),305029,2.3633285098913115,2.313823736666776,2.4160563129203405
+Hospitalisation,hospitalisation_H2,15-39,DM,2206,113,2093,Adequate (>=10 events and >=10 non-events),305029,5.515869990600027,4.65117714116657,6.5672820938408965
+Hospitalisation,hospitalisation_H2,15-39,HTN,7086,281,6805,Adequate (>=10 events and >=10 non-events),305029,4.422552173519947,3.894728599470551,5.048392841383581
+Hospitalisation,hospitalisation_H2,15-39,CKD,441,33,408,Adequate (>=10 events and >=10 non-events),305029,7.812158924813932,6.055278847514863,10.255572273510701
+Hospitalisation,hospitalisation_H2,15-39,DM+HTN,1003,57,946,Adequate (>=10 events and >=10 non-events),305029,6.3143785247478075,4.8928991143177125,8.183675504096048
+Hospitalisation,hospitalisation_H2,15-39,DM+CKD,38,1,37,Sparse (1-9 events),305029,8.43452184995208,4.36230028924356,16.161210932822513
+Hospitalisation,hospitalisation_H2,15-39,HTN+CKD,87,12,75,Adequate (>=10 events and >=10 non-events),305029,9.182597465684287,5.711092635175913,14.436271053746239
+Hospitalisation,hospitalisation_H2,15-39,DM+HTN+CKD,331,15,316,Adequate (>=10 events and >=10 non-events),305029,5.72357585043746,4.056207137854181,8.118053496221322
+Hospitalisation,hospitalisation_H2,40-59,None,200502,4106,196396,Adequate (>=10 events and >=10 non-events),245474,2.0333955331464626,1.9753672787743808,2.0943474856818733
+Hospitalisation,hospitalisation_H2,40-59,DM,5710,185,5525,Adequate (>=10 events and >=10 non-events),245474,3.2307844338595166,2.835576042515803,3.6866787493182347
+Hospitalisation,hospitalisation_H2,40-59,HTN,29481,827,28654,Adequate (>=10 events and >=10 non-events),245474,2.8616667504835305,2.686097942629992,3.0504716311211584
+Hospitalisation,hospitalisation_H2,40-59,CKD,477,24,453,Adequate (>=10 events and >=10 non-events),245474,4.847964729459731,3.6065587717210175,6.662272761888122
+Hospitalisation,hospitalisation_H2,40-59,DM+HTN,8557,317,8240,Adequate (>=10 events and >=10 non-events),245474,3.8030478017764615,3.4171844551299437,4.2435940457616566
+Hospitalisation,hospitalisation_H2,40-59,DM+CKD,101,8,93,Sparse (1-9 events),245474,7.197591204944792,4.3766059857510635,11.800212171303311
+Hospitalisation,hospitalisation_H2,40-59,HTN+CKD,283,19,264,Adequate (>=10 events and >=10 non-events),245474,7.676570978385426,5.587721724114517,10.542138418633948
+Hospitalisation,hospitalisation_H2,40-59,DM+HTN+CKD,363,25,338,Adequate (>=10 events and >=10 non-events),245474,6.726704176618155,5.076625877305772,8.933154891600816
+Hospitalisation,hospitalisation_H2,60-74,None,69404,1720,67684,Adequate (>=10 events and >=10 non-events),106721,2.4818202290993745,2.3773245410563653,2.5920788296638473
+Hospitalisation,hospitalisation_H2,60-74,DM,3573,154,3419,Adequate (>=10 events and >=10 non-events),106721,4.142600572761658,3.624334305757572,4.7573345394049404
+Hospitalisation,hospitalisation_H2,60-74,HTN,21944,846,21098,Adequate (>=10 events and >=10 non-events),106721,3.8406607038091094,3.6206343788034974,4.08054168237
+Hospitalisation,hospitalisation_H2,60-74,CKD,231,15,216,Adequate (>=10 events and >=10 non-events),106721,8.243196659516986,6.184201577091684,11.160777485620745
+Hospitalisation,hospitalisation_H2,60-74,DM+HTN,10936,602,10334,Adequate (>=10 events and >=10 non-events),106721,5.334778587243512,4.9714736191572255,5.729255829540212
+Hospitalisation,hospitalisation_H2,60-74,DM+CKD,70,8,62,Sparse (1-9 events),106721,10.248182363568798,6.6459075802394185,15.664809453460302
+Hospitalisation,hospitalisation_H2,60-74,HTN+CKD,238,41,197,Adequate (>=10 events and >=10 non-events),106721,14.511108023378542,11.343606162501441,18.298419479261604
+Hospitalisation,hospitalisation_H2,60-74,DM+HTN+CKD,325,52,273,Adequate (>=10 events and >=10 non-events),106721,13.777654624007052,11.108886410461334,17.06438494701305
+Hospitalisation,hospitalisation_H2,75+,None,19629,940,18689,Adequate (>=10 events and >=10 non-events),33008,4.877131076920465,4.613950016019075,5.173375357112232
+Hospitalisation,hospitalisation_H2,75+,DM,994,121,873,Adequate (>=10 events and >=10 non-events),33008,11.945529332472079,10.245206931478597,13.886789125406096
+Hospitalisation,hospitalisation_H2,75+,HTN,8131,770,7361,Adequate (>=10 events and >=10 non-events),33008,9.383862108475077,8.843612741966398,10.007348616922473
+Hospitalisation,hospitalisation_H2,75+,CKD,101,28,73,Adequate (>=10 events and >=10 non-events),33008,22.49509458788376,16.77897387158064,29.49003262349004
+Hospitalisation,hospitalisation_H2,75+,DM+HTN,3737,461,3276,Adequate (>=10 events and >=10 non-events),33008,12.474139012868655,11.53806577571848,13.485142874397132
+Hospitalisation,hospitalisation_H2,75+,DM+CKD,45,9,36,Sparse (1-9 events),33008,21.569877832027426,13.970362407559431,31.834970067922523
+Hospitalisation,hospitalisation_H2,75+,HTN+CKD,205,58,147,Adequate (>=10 events and >=10 non-events),33008,26.372392422859676,21.635067167706595,31.506190939088153
+Hospitalisation,hospitalisation_H2,75+,DM+HTN+CKD,166,44,122,Adequate (>=10 events and >=10 non-events),33008,26.62048563055468,21.39675589499283,32.30654248623635
+Chikungunya-attributed death,mortality_H0,0-14,None,107764,83,107681,Adequate (>=10 events and >=10 non-events),109123,0.0746687788735687,0.062321627491867856,0.09442519548052127
+Chikungunya-attributed death,mortality_H0,0-14,DM,373,0,373,No observed events,109123,0.2886537020633974,0.20948336586289304,0.41699215650649435
+Chikungunya-attributed death,mortality_H0,0-14,HTN,557,0,557,No observed events,109123,0.18867805383665873,0.14986794564318964,0.2516854023782928
+Chikungunya-attributed death,mortality_H0,0-14,CKD,167,1,166,Sparse (1-9 events),109123,0.6047515523022399,0.3335078154292744,1.131102920769406
+Chikungunya-attributed death,mortality_H0,0-14,DM+HTN,137,0,137,No observed events,109123,0.37936412533873226,0.2946444456484396,0.5124370258396302
+Chikungunya-attributed death,mortality_H0,0-14,DM+CKD,10,0,10,No observed events,109123,0.7505601786818971,0.2718470444018152,1.9836176964330872
+Chikungunya-attributed death,mortality_H0,0-14,HTN+CKD,18,0,18,No observed events,109123,0.9583832960600682,0.5967955072305166,1.5516376989915015
+Chikungunya-attributed death,mortality_H0,0-14,DM+HTN+CKD,97,0,97,No observed events,109123,1.223484807308881,0.8069531810007383,1.9237427993465956
+Chikungunya-attributed death,mortality_H0,15-39,None,374825,113,374712,Adequate (>=10 events and >=10 non-events),388230,0.030456347279958204,0.026335907392133234,0.03665653045520444
+Chikungunya-attributed death,mortality_H0,15-39,DM,2679,5,2674,Sparse (1-9 events),388230,0.11848206433623959,0.08750662900800309,0.16566015581271887
+Chikungunya-attributed death,mortality_H0,15-39,HTN,8456,10,8446,Adequate (>=10 events and >=10 non-events),388230,0.07721878247339697,0.06257891088138827,0.0995994748099991
+Chikungunya-attributed death,mortality_H0,15-39,CKD,536,1,535,Sparse (1-9 events),388230,0.2505115073958518,0.14072283838939104,0.46852916122456173
+Chikungunya-attributed death,mortality_H0,15-39,DM+HTN,1163,5,1158,Sparse (1-9 events),388230,0.15612792687764993,0.12452827687443493,0.20344147563429898
+Chikungunya-attributed death,mortality_H0,15-39,DM+CKD,50,0,50,No observed events,388230,0.31220780832641964,0.11291559268212788,0.8566537487355913
+Chikungunya-attributed death,mortality_H0,15-39,HTN+CKD,107,1,106,Sparse (1-9 events),388230,0.4010017826102258,0.25001301383584795,0.6562325796079725
+Chikungunya-attributed death,mortality_H0,15-39,DM+HTN+CKD,414,0,414,No observed events,388230,0.5157170461869658,0.34561441052064923,0.8002599389504941
+Chikungunya-attributed death,mortality_H0,40-59,None,257921,98,257823,Adequate (>=10 events and >=10 non-events),311544,0.03823745815323721,0.033270573133908354,0.04537405399367556
+Chikungunya-attributed death,mortality_H0,40-59,DM,6895,7,6888,Sparse (1-9 events),311544,0.14870419603273768,0.11211720385836511,0.20259619356825642
+Chikungunya-attributed death,mortality_H0,40-59,HTN,35152,34,35118,Adequate (>=10 events and >=10 non-events),311544,0.09693026864827364,0.08117987764880816,0.11894786324840477
+Chikungunya-attributed death,mortality_H0,40-59,CKD,559,0,559,No observed events,311544,0.31425928940416314,0.17698812225250407,0.5789365637655567
+Chikungunya-attributed death,mortality_H0,40-59,DM+HTN,10113,23,10090,Adequate (>=10 events and >=10 non-events),311544,0.19592560354754826,0.16187024393868515,0.2462829135241927
+Chikungunya-attributed death,mortality_H0,40-59,DM+CKD,120,0,120,No observed events,311544,0.3915671774148181,0.14593465528603783,1.0646694876581773
+Chikungunya-attributed death,mortality_H0,40-59,HTN+CKD,332,3,329,Sparse (1-9 events),311544,0.5027686691125397,0.318427677108442,0.8022113523910603
+Chikungunya-attributed death,mortality_H0,40-59,DM+HTN+CKD,452,3,449,Sparse (1-9 events),311544,0.6463269572100392,0.43446462699410987,0.9851952875758473
+Chikungunya-attributed death,mortality_H0,60-74,None,89825,91,89734,Adequate (>=10 events and >=10 non-events),133407,0.09425023667327115,0.08258812681357935,0.11093527429219703
+Chikungunya-attributed death,mortality_H0,60-74,DM,4207,9,4198,Sparse (1-9 events),133407,0.36549521328548606,0.2790705091097706,0.48835781490059865
+Chikungunya-attributed death,mortality_H0,60-74,HTN,25723,52,25671,Adequate (>=10 events and >=10 non-events),133407,0.23855867593064278,0.2058528121663178,0.284533790392359
+Chikungunya-attributed death,mortality_H0,60-74,CKD,269,0,269,No observed events,133407,0.7691616257466396,0.4308021383886726,1.404311494279816
+Chikungunya-attributed death,mortality_H0,60-74,DM+HTN,12671,67,12604,Adequate (>=10 events and >=10 non-events),133407,0.4809781464138326,0.4127415980343928,0.5805965056600592
+Chikungunya-attributed death,mortality_H0,60-74,DM+CKD,77,0,77,No observed events,133407,0.9565119901368183,0.35547241518160355,2.541412034484862
+Chikungunya-attributed death,mortality_H0,60-74,HTN+CKD,252,6,246,Sparse (1-9 events),133407,1.2247454730276688,0.79773322653450085,1.9110982351258947
+Chikungunya-attributed death,mortality_H0,60-74,DM+HTN+CKD,383,8,375,Sparse (1-9 events),133407,1.5688753517702465,1.0699769502806813,2.331595967847255
+Chikungunya-attributed death,mortality_H0,75+,None,26007,137,25870,Adequate (>=10 events and >=10 non-events),41643,0.5373214462107821,0.48162127937992677,0.6202126014798895
+Chikungunya-attributed death,mortality_H0,75+,DM,1148,32,1116,Adequate (>=10 events and >=10 non-events),41643,2.02181573988181,1.5680767198161436,2.6601200267554894
+Chikungunya-attributed death,mortality_H0,75+,HTN,9624,132,9492,Adequate (>=10 events and >=10 non-events),41643,1.3378546297764025,1.1846155960495626,1.5584375561789523
+Chikungunya-attributed death,mortality_H0,75+,CKD,109,10,99,Adequate (>=10 events and >=10 non-events),41643,4.088430959498301,2.407180017923081,6.949594138893531
+Chikungunya-attributed death,mortality_H0,75+,DM+HTN,4295,86,4209,Adequate (>=10 events and >=10 non-events),41643,2.629047970327643,2.296603747036234,3.1195967527361157
+Chikungunya-attributed death,mortality_H0,75+,DM+CKD,56,4,52,Sparse (1-9 events),41643,4.998801908456977,1.9724449133507553,11.559300198803498
+Chikungunya-attributed death,mortality_H0,75+,HTN+CKD,215,12,203,Adequate (>=10 events and >=10 non-events),41643,6.255709049530267,4.2323839143914634,9.043178034132156
+Chikungunya-attributed death,mortality_H0,75+,DM+HTN+CKD,189,17,172,Adequate (>=10 events and >=10 non-events),41643,7.796998177068884,5.548423622167361,10.853619843857633

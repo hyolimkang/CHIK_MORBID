@@ -1,0 +1,81 @@
+outcome,model_id,age_group,core_profile,n_cases,n_events,n_nonevents,crude_risk_pct,support_category,sparse_lt10_events
+hosp,hospitalisation_H2,0-14,None,84738,6492,78246,7.6612617715782765,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,0-14,DM,308,25,283,8.116883116883116,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,0-14,HTN,452,32,420,7.079646017699115,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,0-14,CKD,129,24,105,18.6046511627907,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,0-14,DM+HTN,105,10,95,9.523809523809524,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,0-14,DM+CKD,8,1,7,12.5,Sparse (1-9 events),TRUE
+hosp,hospitalisation_H2,0-14,HTN+CKD,15,1,14,6.666666666666667,Sparse (1-9 events),TRUE
+hosp,hospitalisation_H2,0-14,DM+HTN+CKD,85,10,75,11.764705882352942,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,15-39,None,293837,6876,286961,2.3400728975588505,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,15-39,DM,2206,113,2093,5.122393472348142,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,15-39,HTN,7086,281,6805,3.965565904600621,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,15-39,CKD,441,33,408,7.482993197278912,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,15-39,DM+HTN,1003,57,946,5.682951146560319,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,15-39,DM+CKD,38,1,37,2.6315789473684212,Sparse (1-9 events),TRUE
+hosp,hospitalisation_H2,15-39,HTN+CKD,87,12,75,13.793103448275861,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,15-39,DM+HTN+CKD,331,15,316,4.531722054380665,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,40-59,None,200502,4106,196396,2.047859871721978,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,40-59,DM,5710,185,5525,3.2399299474605954,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,40-59,HTN,29481,827,28654,2.8051965672806216,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,40-59,CKD,477,24,453,5.031446540880503,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,40-59,DM+HTN,8557,317,8240,3.7045693584200072,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,40-59,DM+CKD,101,8,93,7.920792079207921,Sparse (1-9 events),TRUE
+hosp,hospitalisation_H2,40-59,HTN+CKD,283,19,264,6.713780918727915,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,40-59,DM+HTN+CKD,363,25,338,6.887052341597796,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,60-74,None,69404,1720,67684,2.47824332891476,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,60-74,DM,3573,154,3419,4.310103554436048,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,60-74,HTN,21944,846,21098,3.855267954794021,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,60-74,CKD,231,15,216,6.4935064935064934,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,60-74,DM+HTN,10936,602,10334,5.504754937820044,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,60-74,DM+CKD,70,8,62,11.428571428571429,Sparse (1-9 events),TRUE
+hosp,hospitalisation_H2,60-74,HTN+CKD,238,41,197,17.22689075630252,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,60-74,DM+HTN+CKD,325,52,273,16,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,75+,None,19629,940,18689,4.788832849355545,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,75+,DM,994,121,873,12.173038229376257,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,75+,HTN,8131,770,7361,9.469929897921535,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,75+,CKD,101,28,73,27.722772277227723,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,75+,DM+HTN,3737,461,3276,12.336098474712337,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,75+,DM+CKD,45,9,36,20,Sparse (1-9 events),TRUE
+hosp,hospitalisation_H2,75+,HTN+CKD,205,58,147,28.29268292682927,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,75+,DM+HTN+CKD,166,44,122,26.50602409638554,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,0-14,None,107764,83,107681,0.07702015515385471,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,0-14,DM,373,0,373,0,No observed events,TRUE
+death,mortality_H0,0-14,HTN,557,0,557,0,No observed events,TRUE
+death,mortality_H0,0-14,CKD,167,1,166,0.5988023952095808,Sparse (1-9 events),TRUE
+death,mortality_H0,0-14,DM+HTN,137,0,137,0,No observed events,TRUE
+death,mortality_H0,0-14,DM+CKD,10,0,10,0,No observed events,TRUE
+death,mortality_H0,0-14,HTN+CKD,18,0,18,0,No observed events,TRUE
+death,mortality_H0,0-14,DM+HTN+CKD,97,0,97,0,No observed events,TRUE
+death,mortality_H0,15-39,None,374825,113,374712,0.030147402120989795,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,15-39,DM,2679,5,2674,0.1866368047779022,Sparse (1-9 events),TRUE
+death,mortality_H0,15-39,HTN,8456,10,8446,0.11825922421948912,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,15-39,CKD,536,1,535,0.1865671641791045,Sparse (1-9 events),TRUE
+death,mortality_H0,15-39,DM+HTN,1163,5,1158,0.4299226139294927,Sparse (1-9 events),TRUE
+death,mortality_H0,15-39,DM+CKD,50,0,50,0,No observed events,TRUE
+death,mortality_H0,15-39,HTN+CKD,107,1,106,0.9345794392523364,Sparse (1-9 events),TRUE
+death,mortality_H0,15-39,DM+HTN+CKD,414,0,414,0,No observed events,TRUE
+death,mortality_H0,40-59,None,257921,98,257823,0.03799613059812888,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,40-59,DM,6895,7,6888,0.10152284263959391,Sparse (1-9 events),TRUE
+death,mortality_H0,40-59,HTN,35152,34,35118,0.09672280382339554,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,40-59,CKD,559,0,559,0,No observed events,TRUE
+death,mortality_H0,40-59,DM+HTN,10113,23,10090,0.2274300405418768,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,40-59,DM+CKD,120,0,120,0,No observed events,TRUE
+death,mortality_H0,40-59,HTN+CKD,332,3,329,0.9036144578313253,Sparse (1-9 events),TRUE
+death,mortality_H0,40-59,DM+HTN+CKD,452,3,449,0.6637168141592921,Sparse (1-9 events),TRUE
+death,mortality_H0,60-74,None,89825,91,89734,0.10130809908154745,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,60-74,DM,4207,9,4198,0.21392916567625386,Sparse (1-9 events),TRUE
+death,mortality_H0,60-74,HTN,25723,52,25671,0.20215371457450532,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,60-74,CKD,269,0,269,0,No observed events,TRUE
+death,mortality_H0,60-74,DM+HTN,12671,67,12604,0.5287664746271012,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,60-74,DM+CKD,77,0,77,0,No observed events,TRUE
+death,mortality_H0,60-74,HTN+CKD,252,6,246,2.380952380952381,Sparse (1-9 events),TRUE
+death,mortality_H0,60-74,DM+HTN+CKD,383,8,375,2.088772845953003,Sparse (1-9 events),TRUE
+death,mortality_H0,75+,None,26007,137,25870,0.5267812512015996,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,75+,DM,1148,32,1116,2.7874564459930316,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,75+,HTN,9624,132,9492,1.371571072319202,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,75+,CKD,109,10,99,9.174311926605505,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,75+,DM+HTN,4295,86,4209,2.0023282887077998,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,75+,DM+CKD,56,4,52,7.142857142857143,Sparse (1-9 events),TRUE
+death,mortality_H0,75+,HTN+CKD,215,12,203,5.5813953488372094,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,75+,DM+HTN+CKD,189,17,172,8.994708994708995,Adequate (>=10 events and >=10 non-events),FALSE

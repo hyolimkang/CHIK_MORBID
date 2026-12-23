@@ -1,0 +1,126 @@
+section,check,pass,detail
+A,Only primary model IDs in risks,TRUE,"hospitalisation_H2, mortality_H0"
+A,Only primary model IDs in rrs,TRUE,"hospitalisation_H2, mortality_H0"
+A,Only primary model IDs in age,TRUE,"hospitalisation_H2, mortality_H0"
+A,Only primary model IDs in age_rr,TRUE,"hospitalisation_H2, mortality_H0"
+A,Only primary model IDs in con,TRUE,"hospitalisation_H2, mortality_H0"
+A,Only primary model IDs in t2,TRUE,"hospitalisation_H2, mortality_H0"
+A,Only primary model IDs in f1,TRUE,"hospitalisation_H2, mortality_H0"
+A,Only primary model IDs in f2,TRUE,"hospitalisation_H2, mortality_H0"
+A,Only primary model IDs in f3,TRUE,"hospitalisation_H2, mortality_H0"
+A,Hospitalisation estimates from H2; mortality from H0,TRUE,
+A,Saved model formula = validated formula with profile9: hospitalisation_H2,TRUE,"y ~ profile9 + sex + year + s(uf_residence, bs = ""re"") + s(age_years, k = 10, bs = ""ts"") + s(age_years, profile9, bs = ""fs"", k = 10, m = 1)"
+A,"Saved model fitted with bam, binomial logit, fREML, discrete: hospitalisation_H2",TRUE,fREML ; discretised covariates: TRUE
+A,"Nine fitted profile levels in order, reference none7: hospitalisation_H2",TRUE,
+A,"Other covariates coded as validated (sex, factor year, state factor, exact age): hospitalisation_H2",TRUE,years 2017-2025; 27 states
+A,No extra adjustment covariate (four other conditions not in the model): hospitalisation_H2,TRUE,
+A,"Coefficient draws match saved model (names, 4,000 draws, seed): hospitalisation_H2",TRUE,4000 draws; seed 6201
+A,"Draws regenerate exactly from the saved model, unconditional covariance and seed: hospitalisation_H2",TRUE,0.00e+00
+A,Saved model formula = validated formula with profile9: mortality_H0,TRUE,"y ~ profile9 + sex + year + s(uf_residence, bs = ""re"") + s(age_years, k = 10, bs = ""ts"")"
+A,"Saved model fitted with bam, binomial logit, fREML, discrete: mortality_H0",TRUE,fREML ; discretised covariates: TRUE
+A,"Nine fitted profile levels in order, reference none7: mortality_H0",TRUE,
+A,"Other covariates coded as validated (sex, factor year, state factor, exact age): mortality_H0",TRUE,years 2017-2025; 27 states
+A,No extra adjustment covariate (four other conditions not in the model): mortality_H0,TRUE,
+A,"Coefficient draws match saved model (names, 4,000 draws, seed): mortality_H0",TRUE,4000 draws; seed 6202
+A,"Draws regenerate exactly from the saved model, unconditional covariance and seed: mortality_H0",TRUE,0.00e+00
+A,"Provenance lists analyses A, B, C for both models, with input checksum",TRUE,b19d870043db6214b5841c1a10e6d5dd
+B,All cohort / mapping reconciliation checks passed (r9_62),TRUE,26 / 26
+B,"Original benchmarks reproduced: eligible 1,074,796; hosp 776,072 / 25,363; death 983,947 / 1,050",TRUE,
+B,"Hospitalisation nine-profile cohort = 776,072 - unclassifiable; events unchanged (25,363)",TRUE,N = 776068; unclassifiable = 4
+B,"Mortality nine-profile cohort = 983,947 - unclassifiable; deaths unchanged (1,050)",TRUE,N = 983943; unclassifiable = 4
+B,Model objects fitted on exactly these cohorts (rows and events),TRUE,
+B,Profile counts and events in the model frame = support file: hosp,TRUE,
+B,Profile counts and events in the model frame = support file: death,TRUE,
+B,Cross-tab: old None = none7 + other_only + unclassifiable in all 18 population x age strata,TRUE,
+B,Cross-tab: seven core-positive profiles map only to themselves (counts off the diagonal = 0),TRUE,
+B,Seven shared profiles: N and events = ORIGINAL stored support file and original Table 1: hosp,TRUE,
+B,none7 + other_only + unclassifiable = ORIGINAL stored None (N and events): hosp,TRUE,
+B,Seven shared profiles: N and events = ORIGINAL stored support file and original Table 1: death,TRUE,
+B,none7 + other_only + unclassifiable = ORIGINAL stored None (N and events): death,TRUE,
+B,Split summary: percentages recompute from counts (full denominator and classifiable denominator),TRUE,
+B,"No rows dropped by any fit for missing predictors; rows used = cohort rows (A, B, C)",TRUE,
+C,Nine unique overall profile rows incl. none7 and other_only: hospitalisation_H2,TRUE,
+C,"45 age x profile rows before any display filter, sparse cells retained and flagged: hospitalisation_H2",TRUE,Adequate (>=10 events and >=10 non-events) 39; Sparse (1-9 events) 6
+C,Age x profile counts and events sum to the overall profile counts: hospitalisation_H2,TRUE,
+C,Support flags follow the existing rule (>=10 events and >=10 non-events = adequate): hospitalisation_H2,TRUE,
+C,Nine unique overall profile rows incl. none7 and other_only: mortality_H0,TRUE,
+C,"45 age x profile rows before any display filter, sparse cells retained and flagged: mortality_H0",TRUE,Adequate (>=10 events and >=10 non-events) 16; No observed events 12; Sparse (1-9 events) 17
+C,Age x profile counts and events sum to the overall profile counts: mortality_H0,TRUE,
+C,Support flags follow the existing rule (>=10 events and >=10 non-events = adequate): mortality_H0,TRUE,
+C,Explicit reference key = none7 in every estimate file,TRUE,
+D,"Overall = target-weighted mean of age-specific risks (point, 9 profiles): hospitalisation_H2",TRUE,8.60e-16
+D,"Overall = target-weighted mean of age-specific risks (all 4,000 draws x 9 profiles): hospitalisation_H2",TRUE,2.47e-15
+D,Identity holds in the published CSVs: hospitalisation_H2,TRUE,8.35e-14
+D,Age groups partition the target; target = fitted cohort (same target for every profile): hospitalisation_H2,TRUE,
+D,"Overall = target-weighted mean of age-specific risks (point, 9 profiles): mortality_H0",TRUE,5.20e-17
+D,"Overall = target-weighted mean of age-specific risks (all 4,000 draws x 9 profiles): mortality_H0",TRUE,2.64e-16
+D,Identity holds in the published CSVs: mortality_H0,TRUE,4.44e-15
+D,Age groups partition the target; target = fitted cohort (same target for every profile): mortality_H0,TRUE,
+E,Stored point risks = stored draws object (9 profiles): hospitalisation_H2,TRUE,
+E,Risk limits = 2.5th / 97.5th percentiles of draws: hospitalisation_H2,TRUE,
+E,"RR = risk / risk(none7), unrounded: hospitalisation_H2",TRUE,
+E,RR limits = percentiles of within-draw ratios (not ratios of limits): hospitalisation_H2,TRUE,
+E,"RD = 100 x [risk - risk(none7)], percentage points, unrounded: hospitalisation_H2",TRUE,
+E,RD limits = percentiles of within-draw differences: hospitalisation_H2,TRUE,
+E,Reference: RR = 1 and RD = 0 in the table and in every draw: hospitalisation_H2,TRUE,
+E,"Risk per 10,000 = 1e4 x risk; crude risk = events / N: hospitalisation_H2",TRUE,
+E,"Age-specific risks, RRs, RDs and limits recompute from draws (45 cells; age-matched reference): hospitalisation_H2",TRUE,3.55e-15
+E,"Age-specific reference rows: RR = 1, RD = 0: hospitalisation_H2",TRUE,
+E,Stored point risks = stored draws object (9 profiles): mortality_H0,TRUE,
+E,Risk limits = 2.5th / 97.5th percentiles of draws: mortality_H0,TRUE,
+E,"RR = risk / risk(none7), unrounded: mortality_H0",TRUE,
+E,RR limits = percentiles of within-draw ratios (not ratios of limits): mortality_H0,TRUE,
+E,"RD = 100 x [risk - risk(none7)], percentage points, unrounded: mortality_H0",TRUE,
+E,RD limits = percentiles of within-draw differences: mortality_H0,TRUE,
+E,Reference: RR = 1 and RD = 0 in the table and in every draw: mortality_H0,TRUE,
+E,"Risk per 10,000 = 1e4 x risk; crude risk = events / N: mortality_H0",TRUE,
+E,"Age-specific risks, RRs, RDs and limits recompute from draws (45 cells; age-matched reference): mortality_H0",TRUE,3.55e-15
+E,"Age-specific reference rows: RR = 1, RD = 0: mortality_H0",TRUE,
+F,"The original six contrasts, same order and direction; no zero-core-condition profile: hospitalisation_H2",TRUE,
+F,"RD = 100 x [risk(a) - risk(b)], unrounded: hospitalisation_H2",TRUE,
+F,RD pointwise limits from paired draws: hospitalisation_H2,TRUE,
+F,Bonferroni-simultaneous limits at 1 - 0.05/6 (original multiplicity adjustment): hospitalisation_H2,TRUE,
+F,Sparse flag = either profile < 10 events; counts match support file: hospitalisation_H2,TRUE,
+F,"The original six contrasts, same order and direction; no zero-core-condition profile: mortality_H0",TRUE,
+F,"RD = 100 x [risk(a) - risk(b)], unrounded: mortality_H0",TRUE,
+F,RD pointwise limits from paired draws: mortality_H0,TRUE,
+F,Bonferroni-simultaneous limits at 1 - 0.05/6 (original multiplicity adjustment): mortality_H0,TRUE,
+F,Sparse flag = either profile < 10 events; counts match support file: mortality_H0,TRUE,
+G,"Figure 1 = Table 2 (risks, RRs, CIs; 18 rows)",TRUE,
+G,"Table 2 = canonical estimates (risk, RR, RD, counts)",TRUE,
+G,Table 2 displayed strings = rounded canonical values; reference row shown as reference,TRUE,
+G,Figure 3: six comparisons per outcome; RDs = differences of Table 2 risks,TRUE,
+G,Figure 2 cells = canonical age-specific estimates (90 cells before display filter),TRUE,
+G,Figure 2 display rule: reference always shown; others only with >= 10 events and >= 10 non-events,TRUE,"shown: A 39, B 16"
+G,Figure 1 sparse flag = < 10 events (open markers),TRUE,
+G,Supplementary full table (108 rows) = canonical overall and age-specific estimates,TRUE,
+G,r9_64 cross-figure checks all passed,TRUE,8 / 8
+G,"All figure, table and legend files present and non-empty (original formats: PDF, PNG, SVG, DOCX)",TRUE,22 / 22
+G,"Legends: reference label, all-seven-fields footnote, other-conditions-allowed statement; no 'healthy'",TRUE,
+G,Legends quote the revised denominators (N and events of both nine-profile cohorts),TRUE,"983,943; 776,068"
+G,Table 1 (nine profiles) = model support counts; all Table 1 checks passed,TRUE,
+H,"All draw probabilities in (0, 1) and finite, overall and by age: hospitalisation_H2",TRUE,
+H,"All draw probabilities in (0, 1) and finite, overall and by age: mortality_H0",TRUE,
+H,Overall risk intervals ordered and contain point estimates,TRUE,
+H,Overall RR / RD intervals ordered and contain point estimates,TRUE,
+H,Age-specific risk intervals ordered and contain point estimates,TRUE,0 exceptions
+H,Age-specific RR / RD intervals ordered and contain point estimates,TRUE,
+H,Within-count RD / RR intervals ordered; simultaneous intervals contain pointwise intervals,TRUE,
+H,"No missing / infinite values in reported estimates; risks within [0, 100]%",TRUE,
+H,"Monte Carlo: first-1,000- vs 4,000-draw CI limits within 5% (profiles with >= 10 events)",TRUE,max 0.025; sparse profiles max 0.044 (reported only)
+H,"Frequency-weighted = individual-level standardisation (rel. diff < 1e-8; A, B, C)",TRUE,1.91e-13
+H,Independent g-computation from the saved model reproduces stored risks (3 profiles): hospitalisation_H2,TRUE,4.45e-14
+H,Independent g-computation from the saved model reproduces stored risks (3 profiles): mortality_H0,TRUE,4.11e-14
+H,"Fits: converged, full-rank design, finite coefficients, positive-definite covariance (A, B, C)",TRUE,
+H,Fit warnings limited to the known benign mgcv messages,TRUE,openMP not available: single threaded computation only | model has repeated 1-d smooths of same variable.
+I,"Comparison CSV covers overall, age-specific and within-count quantities for A, B and C",TRUE,
+I,Comparison C columns = canonical nine-profile estimates; C - B recomputes,TRUE,
+I,Shared profiles: N and events identical under the eight- and nine-profile definitions (B vs C),TRUE,
+I,"Reference-risk table: old None, none7 and other_only shown separately, overall and 5 age bands, both outcomes",TRUE,
+I,Analysis A reproduces the stored original point estimates (rel. diff < 1e-6) and counts,TRUE,"max point rel. diff 1.35e-07; CI limits (Monte Carlo, platform-specific draws) max rel. diff 0.035"
+I,"Sensitivity: the ten script-63 refits present, 1,000 draws each, nine profiles each, no fit warnings beyond benign",TRUE,
+I,Sensitivity: primary rows in the sensitivity file = canonical estimates; reference RR = 1 in every model,TRUE,
+I,Sensitivity: state-year completeness from the original source population; qualifying set documented,TRUE,120 qualifying state-years
+J,Original eight-profile outputs and scripts 62-65 unmodified (git status clean for those paths),TRUE,
+J,"No CSV in the output folder is record-level (all aggregate tables, <= 2,000 lines)",TRUE,63 CSV files; 
+J,Fitted model objects (embed the model frame) are confined to models/ and git-ignored,TRUE,comparison/comparator_standardised_risk_draws.rds; estimates/coefficient_draws_hospitalisation.rds; estimates/coefficient_draws_mortality.rds; estimates/primary_standardised_risk_draws.rds; models/hospitalisation_H2_profile9_primary.rds; models/mortality_H0_profile9_primary.rds

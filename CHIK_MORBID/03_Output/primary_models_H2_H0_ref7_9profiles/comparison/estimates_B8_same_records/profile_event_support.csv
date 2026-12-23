@@ -1,0 +1,17 @@
+outcome,model_id,core_profile,n_cases,n_events,n_nonevents,crude_risk_pct,support_category,sparse_lt10_events
+hosp,hospitalisation_H2,None,668106,20134,647972,3.0135936513068287,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,DM,12791,598,12193,4.675162223438355,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,HTN,67094,2756,64338,4.107669836349003,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,CKD,1379,124,1255,8.992023205221175,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,DM+HTN,24338,1447,22891,5.945435122031391,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,DM+CKD,262,27,235,10.305343511450381,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,HTN+CKD,828,131,697,15.821256038647343,Adequate (>=10 events and >=10 non-events),FALSE
+hosp,hospitalisation_H2,DM+HTN+CKD,1270,146,1124,11.496062992125983,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,None,856338,522,855816,0.06095723884727759,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,DM,15302,53,15249,0.34635995294732713,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,HTN,79512,228,79284,0.28674916993661337,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,CKD,1640,12,1628,0.7317073170731707,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,DM+HTN,28379,181,28198,0.6377955530497903,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,DM+CKD,313,4,309,1.2779552715654952,Sparse (1-9 events),TRUE
+death,mortality_H0,HTN+CKD,924,22,902,2.380952380952381,Adequate (>=10 events and >=10 non-events),FALSE
+death,mortality_H0,DM+HTN+CKD,1535,28,1507,1.8241042345276872,Adequate (>=10 events and >=10 non-events),FALSE

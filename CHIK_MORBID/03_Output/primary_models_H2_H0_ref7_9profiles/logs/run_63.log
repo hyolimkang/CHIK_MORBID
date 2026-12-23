@@ -1,0 +1,67 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.5.2 
+2: package ‘tibble’ was built under R version 4.5.2 
+  item                                                                                                  
+1 State-years in the eligible population                                                                
+2 Qualifying state-years (>= 100 eligible, >= 70% hospitalisation recording; original source population)
+3 Qualifying state-years if unclassifiable records were removed before computing completeness           
+4 Qualifying sets identical (1 = yes)                                                                   
+5 Unclassifiable eligible records located in qualifying state-years                                     
+6 C1 restricted hospitalisation cohort, eight-profile records (original analysis definition)            
+7 C1 restricted hospitalisation cohort, nine-profile records (this run)                                 
+8 Age >= 15 hospitalisation cohort, eight-profile records                                               
+9 Age >= 15 hospitalisation cohort, nine-profile records (this run)                                     
+  value 
+1    242
+2    120
+3    120
+4      1
+5      4
+6 510051
+7 510047
+8 690232
+9 690229
+[r9-63 17:23:10] fitting hosp_H0 (n = 776068)
+[r9-63 17:24:02] fitting hosp_H2_k5 (n = 776068)
+[r9-63 17:24:34] fitting hosp_H2_k15 (n = 776068)
+[r9-63 17:24:55] fitting hosp_H2_sp_x0.25 (n = 776068)
+[r9-63 17:27:13] fitting hosp_H2_sp_x4 (n = 776068)
+[r9-63 17:32:47] fitting hosp_H2_age15plus (n = 690229)
+[r9-63 17:38:32] fitting hosp_H2_C1_completeness70 (n = 510047)
+[r9-63 17:55:20] fitting death_fs_original (n = 983943)
+[r9-63 17:55:39] fitting death_fs_global (n = 983943)
+[r9-63 17:56:00] fitting death_H0_k20 (n = 983943)
+   outcome                  model_id target max_abs_log_rr_diff
+1    death              death_H0_k20   full             0.00862
+2    death           death_fs_global   full             0.29601
+3    death         death_fs_original   full             0.36369
+4     hosp                   hosp_H0   full             0.23251
+5     hosp hosp_H2_C1_completeness70     c1             0.06591
+6     hosp         hosp_H2_age15plus  age15             0.10785
+7     hosp               hosp_H2_k15   full             0.01033
+8     hosp                hosp_H2_k5   full             0.03617
+9     hosp          hosp_H2_sp_x0.25   full             0.03812
+10    hosp             hosp_H2_sp_x4   full             0.04876
+   profile_max_diff n_profiles_rr_excludes_1 other_only_rr other_only_rr_lower
+1            DM+CKD                        8          5.21                3.58
+2            DM+CKD                        8          5.10                3.72
+3           HTN+CKD                        8          5.07                3.78
+4        DM+HTN+CKD                        8          2.50                2.33
+5               CKD                        8          2.59                2.36
+6           HTN+CKD                        8          2.62                2.39
+7            DM+HTN                        8          2.52                2.35
+8               HTN                        8          2.52                2.35
+9            DM+HTN                        8          2.52                2.33
+10       DM+HTN+CKD                        8          2.52                2.34
+   other_only_rr_upper
+1                 7.47
+2                 7.87
+3                 7.91
+4                 2.67
+5                 2.86
+6                 2.87
+7                 2.73
+8                 2.72
+9                 2.70
+10                2.72
+[r9-63 17:56:11] done in 33.2 min

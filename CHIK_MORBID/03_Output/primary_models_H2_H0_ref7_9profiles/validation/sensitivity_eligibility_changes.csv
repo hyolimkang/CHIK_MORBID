@@ -1,0 +1,10 @@
+item,value
+State-years in the eligible population,242
+"Qualifying state-years (>= 100 eligible, >= 70% hospitalisation recording; original source population)",120
+Qualifying state-years if unclassifiable records were removed before computing completeness,120
+Qualifying sets identical (1 = yes),1
+Unclassifiable eligible records located in qualifying state-years,4
+"C1 restricted hospitalisation cohort, eight-profile records (original analysis definition)",510051
+"C1 restricted hospitalisation cohort, nine-profile records (this run)",510047
+"Age >= 15 hospitalisation cohort, eight-profile records",690232
+"Age >= 15 hospitalisation cohort, nine-profile records (this run)",690229

@@ -1,0 +1,47 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.5.2 
+2: package ‘officer’ was built under R version 4.5.2 
+   check                                                                             
+1  Eligible core-3 population (original benchmark)                                   
+2  Hosp: original cohort - unclassifiable = final cohort                             
+3  Death: original cohort - unclassifiable = final cohort                            
+4  Hosp: original cohort N (benchmark)                                               
+5  Death: original cohort N (benchmark)                                              
+6  Hospitalisations (benchmark; none lost)                                           
+7  Chikungunya-attributed deaths (benchmark; none lost)                              
+8  Hosp: female + male = N                                                           
+9  Death: female + male = N                                                          
+10 Hosp: sum of 9 profiles = N                                                       
+11 Death: sum of 9 profiles = N                                                      
+12 Hosp: profile counts = model support file (all 9)                                 
+13 Death: profile counts = model support file (all 9)                                
+14 Hosp: seven core-positive counts = original Table 1 (all 7)                       
+15 Death: seven core-positive counts = original Table 1 (all 7)                      
+16 Hosp: none7 + other_only + unclassifiable = original None                         
+17 Death: none7 + other_only + unclassifiable = original None                        
+18 Hosp: DM = sum of DM-containing profiles                                          
+19 Death: CKD = sum of CKD-containing profiles                                       
+20 Hosp: any other condition >= other_only (others sit inside core-positive profiles)
+   expected observed pass
+1  1074796  1074796  TRUE
+2   776068   776068  TRUE
+3   983943   983943  TRUE
+4   776072   776072  TRUE
+5   983947   983947  TRUE
+6    25363    25363  TRUE
+7     1050     1050  TRUE
+8   776068   776068  TRUE
+9   983943   983943  TRUE
+10  776068   776068  TRUE
+11  983943   983943  TRUE
+12       9        9  TRUE
+13       9        9  TRUE
+14       7        7  TRUE
+15       7        7  TRUE
+16  668110   668110  TRUE
+17  856342   856342  TRUE
+18   38661    38661  TRUE
+19    4412     4412  TRUE
+20       1        1  TRUE
+[1] "03_Output/primary_models_H2_H0_ref7_9profiles/tables/Table1_Study_Population_ref7.png"
+[r9-59 17:56:21] done

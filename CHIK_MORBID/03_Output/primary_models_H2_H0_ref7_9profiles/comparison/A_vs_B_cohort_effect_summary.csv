@@ -1,0 +1,17 @@
+model_id,quantity,metric,n_values,max_abs_difference_B_minus_A,max_abs_pct_difference
+hospitalisation_H2,age-specific,RD vs reference (percentage points),40,8.495501349869983e-5,0.003971513646949809
+hospitalisation_H2,age-specific,RR vs reference,40,1.214754321878786e-4,0.002476218385183415
+hospitalisation_H2,age-specific,Standardised risk (%),40,1.578028666884279e-4,0.002278564640989522
+hospitalisation_H2,overall,RD vs reference (percentage points),8,1.5057566419507395e-5,0.0010464394487708084
+hospitalisation_H2,overall,RR vs reference,8,2.0764394621064497e-5,5.91510267622386e-4
+hospitalisation_H2,overall,Standardised risk (%),8,2.8671376291811157e-5,6.483208613072833e-4
+hospitalisation_H2,within-count contrast,Within-count RD (percentage points),6,2.1689445216743763e-5,0.0014958033060397113
+hospitalisation_H2,within-count contrast,"Within-count RD, Bonferroni-simultaneous limits (percentage points)",6,2.1689445216743763e-5,0.0014958033060397113
+mortality_H0,age-specific,RD vs reference (percentage points),40,1.4685687009352577e-5,0.0010586341759211138
+mortality_H0,age-specific,RR vs reference,40,4.786217855823338e-5,3.9688561190853733e-4
+mortality_H0,age-specific,Standardised risk (%),40,1.5912642830739898e-5,0.0013018066214787183
+mortality_H0,overall,RD vs reference (percentage points),8,1.9261693364747146e-6,2.4327409091640106e-4
+mortality_H0,overall,RR vs reference,8,4.335604560701256e-5,3.890939866080245e-4
+mortality_H0,overall,Standardised risk (%),8,2.250998287323114e-6,4.78220529220863e-4
+mortality_H0,within-count contrast,Within-count RD (percentage points),6,1.7278682065136053e-6,3.8021323593984135e-4
+mortality_H0,within-count contrast,"Within-count RD, Bonferroni-simultaneous limits (percentage points)",6,1.7278682065136053e-6,3.8021323593984135e-4

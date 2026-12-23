@@ -1,0 +1,21 @@
+"check","expected","observed","pass"
+"Eligible core-3 population (original benchmark)",1074796,1074796,TRUE
+"Hosp: original cohort - unclassifiable = final cohort",776068,776068,TRUE
+"Death: original cohort - unclassifiable = final cohort",983943,983943,TRUE
+"Hosp: original cohort N (benchmark)",776072,776072,TRUE
+"Death: original cohort N (benchmark)",983947,983947,TRUE
+"Hospitalisations (benchmark; none lost)",25363,25363,TRUE
+"Chikungunya-attributed deaths (benchmark; none lost)",1050,1050,TRUE
+"Hosp: female + male = N",776068,776068,TRUE
+"Death: female + male = N",983943,983943,TRUE
+"Hosp: sum of 9 profiles = N",776068,776068,TRUE
+"Death: sum of 9 profiles = N",983943,983943,TRUE
+"Hosp: profile counts = model support file (all 9)",9,9,TRUE
+"Death: profile counts = model support file (all 9)",9,9,TRUE
+"Hosp: seven core-positive counts = original Table 1 (all 7)",7,7,TRUE
+"Death: seven core-positive counts = original Table 1 (all 7)",7,7,TRUE
+"Hosp: none7 + other_only + unclassifiable = original None",668110,668110,TRUE
+"Death: none7 + other_only + unclassifiable = original None",856342,856342,TRUE
+"Hosp: DM = sum of DM-containing profiles",38661,38661,TRUE
+"Death: CKD = sum of CKD-containing profiles",4412,4412,TRUE
+"Hosp: any other condition >= other_only (others sit inside core-positive profiles)",1,1,TRUE

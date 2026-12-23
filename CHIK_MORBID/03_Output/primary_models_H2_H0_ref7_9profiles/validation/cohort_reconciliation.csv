@@ -1,0 +1,30 @@
+check,population,expected,observed,type,pass
+Eligible core-3 population,eligible,1074796,1074796,check,TRUE
+Original cohort N,hosp,776072,776072,check,TRUE
+Original cohort events,hosp,25363,25363,check,TRUE
+Original cohort N,death,983947,983947,check,TRUE
+Original cohort events,death,1050,1050,check,TRUE
+"EVOLUCAO mapping (2 = event; 1,3 = non-event; other = excluded)",death,TRUE,TRUE,check,TRUE
+"Cohort identical to pm_build_cohorts() (rows, outcome, covariates, eight-level profile)",hosp,TRUE,TRUE,check,TRUE
+"Cohort identical to pm_build_cohorts() (rows, outcome, covariates, eight-level profile)",death,TRUE,TRUE,check,TRUE
+"Eligible rows identical to pm_build_cohorts() (eight-level profile, age, sex, year, state)",eligible,TRUE,TRUE,check,TRUE
+Mutual exclusivity: dm+htn+ckd recode reproduces eight-level profile,eligible,TRUE,TRUE,check,TRUE
+Additional-field codes present in the eligible population (expected subset of yes/no/unknown/NA),eligible,TRUE,TRUE,check,TRUE
+Chikungunya-attributed deaths (EVOLUCAO 2) among eligible records = original endpoint events,death,1050,1050,check,TRUE
+84-day endpoint cohort N (v2-v4 analyses; NOT used in this run),death84,983946,983946,information,NA
+84-day endpoint deaths (v2-v4 analyses; NOT used in this run),death84,1033,1033,information,NA
+Input md5 vs md5 recorded in the original model_provenance.csv (Windows build of the same extract),input,f243cff83ead0965518f241f69a1ba31,b19d870043db6214b5841c1a10e6d5dd,information,NA
+"No record outside the allowed old-by-new cells (all populations, all age bands)",all,0,0,check,TRUE
+Old None = none7 + other_only + unclassifiable: counts (every population x age stratum),all,TRUE,TRUE,check,TRUE
+Old None = none7 + other_only + unclassifiable: events (outcome cohorts x age stratum),all,TRUE,TRUE,check,TRUE
+Seven core-positive profiles: row-level membership unchanged,eligible,TRUE,TRUE,check,TRUE
+Seven core-positive profiles: denominators unchanged (every population x age stratum),all,TRUE,TRUE,check,TRUE
+Seven core-positive profiles: events unchanged (outcome cohorts x age stratum),all,TRUE,TRUE,check,TRUE
+Every eligible record has exactly one status (nine profiles or unclassifiable),eligible,TRUE,TRUE,check,TRUE
+profile9 is missing only for unclassifiable records,eligible,TRUE,TRUE,check,TRUE
+Nine-profile cohort = original cohort - unclassifiable,hosp,776068,776068,check,TRUE
+"Nine mutually exclusive profiles, none missing",hosp,9,9,check,TRUE
+Age groups partition nine-profile cohort,hosp,776068,776068,check,TRUE
+Nine-profile cohort = original cohort - unclassifiable,death,983943,983943,check,TRUE
+"Nine mutually exclusive profiles, none missing",death,9,9,check,TRUE
+Age groups partition nine-profile cohort,death,983943,983943,check,TRUE

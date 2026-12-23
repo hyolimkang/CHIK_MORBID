@@ -1,0 +1,9 @@
+population,measure,n,denominator,pct
+eligible,hepatopathy = yes (field frequency; a case may count in several),2467,11119,22.18724705459124
+eligible,hematologic = yes (field frequency; a case may count in several),2356,11119,21.18895584135264
+eligible,peptic_ulcer = yes (field frequency; a case may count in several),3144,11119,28.275924093893337
+eligible,autoimmune = yes (field frequency; a case may count in several),3782,11119,34.01385016638187
+eligible,unique cases with 1 additional condition(s),10534,11119,94.73873549779657
+eligible,unique cases with 2 additional condition(s),542,11119,4.8745390772551485
+eligible,unique cases with 3 additional condition(s),41,11119,0.36873819588092455
+eligible,unique cases with 4 additional condition(s),2,11119,0.017987229067362172

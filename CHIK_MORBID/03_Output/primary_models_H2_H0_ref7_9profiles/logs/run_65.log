@@ -1,0 +1,507 @@
+Warning message:
+package ‘dplyr’ was built under R version 4.5.2 
+    section
+1   A      
+2   A      
+3   A      
+4   A      
+5   A      
+6   A      
+7   A      
+8   A      
+9   A      
+10  A      
+11  A      
+12  A      
+13  A      
+14  A      
+15  A      
+16  A      
+17  A      
+18  A      
+19  A      
+20  A      
+21  A      
+22  A      
+23  A      
+24  A      
+25  A      
+26  B      
+27  B      
+28  B      
+29  B      
+30  B      
+31  B      
+32  B      
+33  B      
+34  B      
+35  B      
+36  B      
+37  B      
+38  B      
+39  B      
+40  B      
+41  C      
+42  C      
+43  C      
+44  C      
+45  C      
+46  C      
+47  C      
+48  C      
+49  C      
+50  D      
+51  D      
+52  D      
+53  D      
+54  D      
+55  D      
+56  D      
+57  D      
+58  E      
+59  E      
+60  E      
+61  E      
+62  E      
+63  E      
+64  E      
+65  E      
+66  E      
+67  E      
+68  E      
+69  E      
+70  E      
+71  E      
+72  E      
+73  E      
+74  E      
+75  E      
+76  E      
+77  E      
+78  F      
+79  F      
+80  F      
+81  F      
+82  F      
+83  F      
+84  F      
+85  F      
+86  F      
+87  F      
+88  G      
+89  G      
+90  G      
+91  G      
+92  G      
+93  G      
+94  G      
+95  G      
+96  G      
+97  G      
+98  G      
+99  G      
+100 G      
+101 H      
+102 H      
+103 H      
+104 H      
+105 H      
+106 H      
+107 H      
+108 H      
+109 H      
+110 H      
+111 H      
+112 H      
+113 H      
+114 H      
+115 I      
+116 I      
+117 I      
+118 I      
+119 I      
+120 I      
+121 I      
+122 I      
+123 J      
+124 J      
+125 J      
+    check                                                                                                             
+1   Only primary model IDs in risks                                                                                   
+2   Only primary model IDs in rrs                                                                                     
+3   Only primary model IDs in age                                                                                     
+4   Only primary model IDs in age_rr                                                                                  
+5   Only primary model IDs in con                                                                                     
+6   Only primary model IDs in t2                                                                                      
+7   Only primary model IDs in f1                                                                                      
+8   Only primary model IDs in f2                                                                                      
+9   Only primary model IDs in f3                                                                                      
+10  Hospitalisation estimates from H2; mortality from H0                                                              
+11  Saved model formula = validated formula with profile9: hospitalisation_H2                                         
+12  Saved model fitted with bam, binomial logit, fREML, discrete: hospitalisation_H2                                  
+13  Nine fitted profile levels in order, reference none7: hospitalisation_H2                                          
+14  Other covariates coded as validated (sex, factor year, state factor, exact age): hospitalisation_H2               
+15  No extra adjustment covariate (four other conditions not in the model): hospitalisation_H2                        
+16  Coefficient draws match saved model (names, 4,000 draws, seed): hospitalisation_H2                                
+17  Draws regenerate exactly from the saved model, unconditional covariance and seed: hospitalisation_H2              
+18  Saved model formula = validated formula with profile9: mortality_H0                                               
+19  Saved model fitted with bam, binomial logit, fREML, discrete: mortality_H0                                        
+20  Nine fitted profile levels in order, reference none7: mortality_H0                                                
+21  Other covariates coded as validated (sex, factor year, state factor, exact age): mortality_H0                     
+22  No extra adjustment covariate (four other conditions not in the model): mortality_H0                              
+23  Coefficient draws match saved model (names, 4,000 draws, seed): mortality_H0                                      
+24  Draws regenerate exactly from the saved model, unconditional covariance and seed: mortality_H0                    
+25  Provenance lists analyses A, B, C for both models, with input checksum                                            
+26  All cohort / mapping reconciliation checks passed (r9_62)                                                         
+27  Original benchmarks reproduced: eligible 1,074,796; hosp 776,072 / 25,363; death 983,947 / 1,050                  
+28  Hospitalisation nine-profile cohort = 776,072 - unclassifiable; events unchanged (25,363)                         
+29  Mortality nine-profile cohort = 983,947 - unclassifiable; deaths unchanged (1,050)                                
+30  Model objects fitted on exactly these cohorts (rows and events)                                                   
+31  Profile counts and events in the model frame = support file: hosp                                                 
+32  Profile counts and events in the model frame = support file: death                                                
+33  Cross-tab: old None = none7 + other_only + unclassifiable in all 18 population x age strata                       
+34  Cross-tab: seven core-positive profiles map only to themselves (counts off the diagonal = 0)                      
+35  Seven shared profiles: N and events = ORIGINAL stored support file and original Table 1: hosp                     
+36  none7 + other_only + unclassifiable = ORIGINAL stored None (N and events): hosp                                   
+37  Seven shared profiles: N and events = ORIGINAL stored support file and original Table 1: death                    
+38  none7 + other_only + unclassifiable = ORIGINAL stored None (N and events): death                                  
+39  Split summary: percentages recompute from counts (full denominator and classifiable denominator)                  
+40  No rows dropped by any fit for missing predictors; rows used = cohort rows (A, B, C)                              
+41  Nine unique overall profile rows incl. none7 and other_only: hospitalisation_H2                                   
+42  45 age x profile rows before any display filter, sparse cells retained and flagged: hospitalisation_H2            
+43  Age x profile counts and events sum to the overall profile counts: hospitalisation_H2                             
+44  Support flags follow the existing rule (>=10 events and >=10 non-events = adequate): hospitalisation_H2           
+45  Nine unique overall profile rows incl. none7 and other_only: mortality_H0                                         
+46  45 age x profile rows before any display filter, sparse cells retained and flagged: mortality_H0                  
+47  Age x profile counts and events sum to the overall profile counts: mortality_H0                                   
+48  Support flags follow the existing rule (>=10 events and >=10 non-events = adequate): mortality_H0                 
+49  Explicit reference key = none7 in every estimate file                                                             
+50  Overall = target-weighted mean of age-specific risks (point, 9 profiles): hospitalisation_H2                      
+51  Overall = target-weighted mean of age-specific risks (all 4,000 draws x 9 profiles): hospitalisation_H2           
+52  Identity holds in the published CSVs: hospitalisation_H2                                                          
+53  Age groups partition the target; target = fitted cohort (same target for every profile): hospitalisation_H2       
+54  Overall = target-weighted mean of age-specific risks (point, 9 profiles): mortality_H0                            
+55  Overall = target-weighted mean of age-specific risks (all 4,000 draws x 9 profiles): mortality_H0                 
+56  Identity holds in the published CSVs: mortality_H0                                                                
+57  Age groups partition the target; target = fitted cohort (same target for every profile): mortality_H0             
+58  Stored point risks = stored draws object (9 profiles): hospitalisation_H2                                         
+59  Risk limits = 2.5th / 97.5th percentiles of draws: hospitalisation_H2                                             
+60  RR = risk / risk(none7), unrounded: hospitalisation_H2                                                            
+61  RR limits = percentiles of within-draw ratios (not ratios of limits): hospitalisation_H2                          
+62  RD = 100 x [risk - risk(none7)], percentage points, unrounded: hospitalisation_H2                                 
+63  RD limits = percentiles of within-draw differences: hospitalisation_H2                                            
+64  Reference: RR = 1 and RD = 0 in the table and in every draw: hospitalisation_H2                                   
+65  Risk per 10,000 = 1e4 x risk; crude risk = events / N: hospitalisation_H2                                         
+66  Age-specific risks, RRs, RDs and limits recompute from draws (45 cells; age-matched reference): hospitalisation_H2
+67  Age-specific reference rows: RR = 1, RD = 0: hospitalisation_H2                                                   
+68  Stored point risks = stored draws object (9 profiles): mortality_H0                                               
+69  Risk limits = 2.5th / 97.5th percentiles of draws: mortality_H0                                                   
+70  RR = risk / risk(none7), unrounded: mortality_H0                                                                  
+71  RR limits = percentiles of within-draw ratios (not ratios of limits): mortality_H0                                
+72  RD = 100 x [risk - risk(none7)], percentage points, unrounded: mortality_H0                                       
+73  RD limits = percentiles of within-draw differences: mortality_H0                                                  
+74  Reference: RR = 1 and RD = 0 in the table and in every draw: mortality_H0                                         
+75  Risk per 10,000 = 1e4 x risk; crude risk = events / N: mortality_H0                                               
+76  Age-specific risks, RRs, RDs and limits recompute from draws (45 cells; age-matched reference): mortality_H0      
+77  Age-specific reference rows: RR = 1, RD = 0: mortality_H0                                                         
+78  The original six contrasts, same order and direction; no zero-core-condition profile: hospitalisation_H2          
+79  RD = 100 x [risk(a) - risk(b)], unrounded: hospitalisation_H2                                                     
+80  RD pointwise limits from paired draws: hospitalisation_H2                                                         
+81  Bonferroni-simultaneous limits at 1 - 0.05/6 (original multiplicity adjustment): hospitalisation_H2               
+82  Sparse flag = either profile < 10 events; counts match support file: hospitalisation_H2                           
+83  The original six contrasts, same order and direction; no zero-core-condition profile: mortality_H0                
+84  RD = 100 x [risk(a) - risk(b)], unrounded: mortality_H0                                                           
+85  RD pointwise limits from paired draws: mortality_H0                                                               
+86  Bonferroni-simultaneous limits at 1 - 0.05/6 (original multiplicity adjustment): mortality_H0                     
+87  Sparse flag = either profile < 10 events; counts match support file: mortality_H0                                 
+88  Figure 1 = Table 2 (risks, RRs, CIs; 18 rows)                                                                     
+89  Table 2 = canonical estimates (risk, RR, RD, counts)                                                              
+90  Table 2 displayed strings = rounded canonical values; reference row shown as reference                            
+91  Figure 3: six comparisons per outcome; RDs = differences of Table 2 risks                                         
+92  Figure 2 cells = canonical age-specific estimates (90 cells before display filter)                                
+93  Figure 2 display rule: reference always shown; others only with >= 10 events and >= 10 non-events                 
+94  Figure 1 sparse flag = < 10 events (open markers)                                                                 
+95  Supplementary full table (108 rows) = canonical overall and age-specific estimates                                
+96  r9_64 cross-figure checks all passed                                                                              
+97  All figure, table and legend files present and non-empty (original formats: PDF, PNG, SVG, DOCX)                  
+98  Legends: reference label, all-seven-fields footnote, other-conditions-allowed statement; no 'healthy'             
+99  Legends quote the revised denominators (N and events of both nine-profile cohorts)                                
+100 Table 1 (nine profiles) = model support counts; all Table 1 checks passed                                         
+101 All draw probabilities in (0, 1) and finite, overall and by age: hospitalisation_H2                               
+102 All draw probabilities in (0, 1) and finite, overall and by age: mortality_H0                                     
+103 Overall risk intervals ordered and contain point estimates                                                        
+104 Overall RR / RD intervals ordered and contain point estimates                                                     
+105 Age-specific risk intervals ordered and contain point estimates                                                   
+106 Age-specific RR / RD intervals ordered and contain point estimates                                                
+107 Within-count RD / RR intervals ordered; simultaneous intervals contain pointwise intervals                        
+108 No missing / infinite values in reported estimates; risks within [0, 100]%                                        
+109 Monte Carlo: first-1,000- vs 4,000-draw CI limits within 5% (profiles with >= 10 events)                          
+110 Frequency-weighted = individual-level standardisation (rel. diff < 1e-8; A, B, C)                                 
+111 Independent g-computation from the saved model reproduces stored risks (3 profiles): hospitalisation_H2           
+112 Independent g-computation from the saved model reproduces stored risks (3 profiles): mortality_H0                 
+113 Fits: converged, full-rank design, finite coefficients, positive-definite covariance (A, B, C)                    
+114 Fit warnings limited to the known benign mgcv messages                                                            
+115 Comparison CSV covers overall, age-specific and within-count quantities for A, B and C                            
+116 Comparison C columns = canonical nine-profile estimates; C - B recomputes                                         
+117 Shared profiles: N and events identical under the eight- and nine-profile definitions (B vs C)                    
+118 Reference-risk table: old None, none7 and other_only shown separately, overall and 5 age bands, both outcomes     
+119 Analysis A reproduces the stored original point estimates (rel. diff < 1e-6) and counts                           
+120 Sensitivity: the ten script-63 refits present, 1,000 draws each, nine profiles each, no fit warnings beyond benign
+121 Sensitivity: primary rows in the sensitivity file = canonical estimates; reference RR = 1 in every model          
+122 Sensitivity: state-year completeness from the original source population; qualifying set documented               
+123 Original eight-profile outputs and scripts 62-65 unmodified (git status clean for those paths)                    
+124 No CSV in the output folder is record-level (all aggregate tables, <= 2,000 lines)                                
+125 Fitted model objects (embed the model frame) are confined to models/ and git-ignored                              
+    pass
+1   TRUE
+2   TRUE
+3   TRUE
+4   TRUE
+5   TRUE
+6   TRUE
+7   TRUE
+8   TRUE
+9   TRUE
+10  TRUE
+11  TRUE
+12  TRUE
+13  TRUE
+14  TRUE
+15  TRUE
+16  TRUE
+17  TRUE
+18  TRUE
+19  TRUE
+20  TRUE
+21  TRUE
+22  TRUE
+23  TRUE
+24  TRUE
+25  TRUE
+26  TRUE
+27  TRUE
+28  TRUE
+29  TRUE
+30  TRUE
+31  TRUE
+32  TRUE
+33  TRUE
+34  TRUE
+35  TRUE
+36  TRUE
+37  TRUE
+38  TRUE
+39  TRUE
+40  TRUE
+41  TRUE
+42  TRUE
+43  TRUE
+44  TRUE
+45  TRUE
+46  TRUE
+47  TRUE
+48  TRUE
+49  TRUE
+50  TRUE
+51  TRUE
+52  TRUE
+53  TRUE
+54  TRUE
+55  TRUE
+56  TRUE
+57  TRUE
+58  TRUE
+59  TRUE
+60  TRUE
+61  TRUE
+62  TRUE
+63  TRUE
+64  TRUE
+65  TRUE
+66  TRUE
+67  TRUE
+68  TRUE
+69  TRUE
+70  TRUE
+71  TRUE
+72  TRUE
+73  TRUE
+74  TRUE
+75  TRUE
+76  TRUE
+77  TRUE
+78  TRUE
+79  TRUE
+80  TRUE
+81  TRUE
+82  TRUE
+83  TRUE
+84  TRUE
+85  TRUE
+86  TRUE
+87  TRUE
+88  TRUE
+89  TRUE
+90  TRUE
+91  TRUE
+92  TRUE
+93  TRUE
+94  TRUE
+95  TRUE
+96  TRUE
+97  TRUE
+98  TRUE
+99  TRUE
+100 TRUE
+101 TRUE
+102 TRUE
+103 TRUE
+104 TRUE
+105 TRUE
+106 TRUE
+107 TRUE
+108 TRUE
+109 TRUE
+110 TRUE
+111 TRUE
+112 TRUE
+113 TRUE
+114 TRUE
+115 TRUE
+116 TRUE
+117 TRUE
+118 TRUE
+119 TRUE
+120 TRUE
+121 TRUE
+122 TRUE
+123 TRUE
+124 TRUE
+125 TRUE
+    detail                                                                                                                                                                                                                                                                                
+1   hospitalisation_H2, mortality_H0                                                                                                                                                                                                                                                      
+2   hospitalisation_H2, mortality_H0                                                                                                                                                                                                                                                      
+3   hospitalisation_H2, mortality_H0                                                                                                                                                                                                                                                      
+4   hospitalisation_H2, mortality_H0                                                                                                                                                                                                                                                      
+5   hospitalisation_H2, mortality_H0                                                                                                                                                                                                                                                      
+6   hospitalisation_H2, mortality_H0                                                                                                                                                                                                                                                      
+7   hospitalisation_H2, mortality_H0                                                                                                                                                                                                                                                      
+8   hospitalisation_H2, mortality_H0                                                                                                                                                                                                                                                      
+9   hospitalisation_H2, mortality_H0                                                                                                                                                                                                                                                      
+10                                                                                                                                                                                                                                                                                        
+11  y ~ profile9 + sex + year + s(uf_residence, bs = "re") + s(age_years, k = 10, bs = "ts") + s(age_years, profile9, bs = "fs", k = 10, m = 1)                                                                                                                                           
+12  fREML ; discretised covariates: TRUE                                                                                                                                                                                                                                                  
+13                                                                                                                                                                                                                                                                                        
+14  years 2017-2025; 27 states                                                                                                                                                                                                                                                            
+15                                                                                                                                                                                                                                                                                        
+16  4000 draws; seed 6201                                                                                                                                                                                                                                                                 
+17  0.00e+00                                                                                                                                                                                                                                                                              
+18  y ~ profile9 + sex + year + s(uf_residence, bs = "re") + s(age_years, k = 10, bs = "ts")                                                                                                                                                                                              
+19  fREML ; discretised covariates: TRUE                                                                                                                                                                                                                                                  
+20                                                                                                                                                                                                                                                                                        
+21  years 2017-2025; 27 states                                                                                                                                                                                                                                                            
+22                                                                                                                                                                                                                                                                                        
+23  4000 draws; seed 6202                                                                                                                                                                                                                                                                 
+24  0.00e+00                                                                                                                                                                                                                                                                              
+25  b19d870043db6214b5841c1a10e6d5dd                                                                                                                                                                                                                                                      
+26  26 / 26                                                                                                                                                                                                                                                                               
+27                                                                                                                                                                                                                                                                                        
+28  N = 776068; unclassifiable = 4                                                                                                                                                                                                                                                        
+29  N = 983943; unclassifiable = 4                                                                                                                                                                                                                                                        
+30                                                                                                                                                                                                                                                                                        
+31                                                                                                                                                                                                                                                                                        
+32                                                                                                                                                                                                                                                                                        
+33                                                                                                                                                                                                                                                                                        
+34                                                                                                                                                                                                                                                                                        
+35                                                                                                                                                                                                                                                                                        
+36                                                                                                                                                                                                                                                                                        
+37                                                                                                                                                                                                                                                                                        
+38                                                                                                                                                                                                                                                                                        
+39                                                                                                                                                                                                                                                                                        
+40                                                                                                                                                                                                                                                                                        
+41                                                                                                                                                                                                                                                                                        
+42  Adequate (>=10 events and >=10 non-events) 39; Sparse (1-9 events) 6                                                                                                                                                                                                                  
+43                                                                                                                                                                                                                                                                                        
+44                                                                                                                                                                                                                                                                                        
+45                                                                                                                                                                                                                                                                                        
+46  Adequate (>=10 events and >=10 non-events) 16; No observed events 12; Sparse (1-9 events) 17                                                                                                                                                                                          
+47                                                                                                                                                                                                                                                                                        
+48                                                                                                                                                                                                                                                                                        
+49                                                                                                                                                                                                                                                                                        
+50  8.60e-16                                                                                                                                                                                                                                                                              
+51  2.47e-15                                                                                                                                                                                                                                                                              
+52  8.35e-14                                                                                                                                                                                                                                                                              
+53                                                                                                                                                                                                                                                                                        
+54  5.20e-17                                                                                                                                                                                                                                                                              
+55  2.64e-16                                                                                                                                                                                                                                                                              
+56  4.44e-15                                                                                                                                                                                                                                                                              
+57                                                                                                                                                                                                                                                                                        
+58                                                                                                                                                                                                                                                                                        
+59                                                                                                                                                                                                                                                                                        
+60                                                                                                                                                                                                                                                                                        
+61                                                                                                                                                                                                                                                                                        
+62                                                                                                                                                                                                                                                                                        
+63                                                                                                                                                                                                                                                                                        
+64                                                                                                                                                                                                                                                                                        
+65                                                                                                                                                                                                                                                                                        
+66  3.55e-15                                                                                                                                                                                                                                                                              
+67                                                                                                                                                                                                                                                                                        
+68                                                                                                                                                                                                                                                                                        
+69                                                                                                                                                                                                                                                                                        
+70                                                                                                                                                                                                                                                                                        
+71                                                                                                                                                                                                                                                                                        
+72                                                                                                                                                                                                                                                                                        
+73                                                                                                                                                                                                                                                                                        
+74                                                                                                                                                                                                                                                                                        
+75                                                                                                                                                                                                                                                                                        
+76  3.55e-15                                                                                                                                                                                                                                                                              
+77                                                                                                                                                                                                                                                                                        
+78                                                                                                                                                                                                                                                                                        
+79                                                                                                                                                                                                                                                                                        
+80                                                                                                                                                                                                                                                                                        
+81                                                                                                                                                                                                                                                                                        
+82                                                                                                                                                                                                                                                                                        
+83                                                                                                                                                                                                                                                                                        
+84                                                                                                                                                                                                                                                                                        
+85                                                                                                                                                                                                                                                                                        
+86                                                                                                                                                                                                                                                                                        
+87                                                                                                                                                                                                                                                                                        
+88                                                                                                                                                                                                                                                                                        
+89                                                                                                                                                                                                                                                                                        
+90                                                                                                                                                                                                                                                                                        
+91                                                                                                                                                                                                                                                                                        
+92                                                                                                                                                                                                                                                                                        
+93  shown: A 39, B 16                                                                                                                                                                                                                                                                     
+94                                                                                                                                                                                                                                                                                        
+95                                                                                                                                                                                                                                                                                        
+96  8 / 8                                                                                                                                                                                                                                                                                 
+97  22 / 22                                                                                                                                                                                                                                                                               
+98                                                                                                                                                                                                                                                                                        
+99  983,943; 776,068                                                                                                                                                                                                                                                                      
+100                                                                                                                                                                                                                                                                                       
+101                                                                                                                                                                                                                                                                                       
+102                                                                                                                                                                                                                                                                                       
+103                                                                                                                                                                                                                                                                                       
+104                                                                                                                                                                                                                                                                                       
+105 0 exceptions                                                                                                                                                                                                                                                                          
+106                                                                                                                                                                                                                                                                                       
+107                                                                                                                                                                                                                                                                                       
+108                                                                                                                                                                                                                                                                                       
+109 max 0.025; sparse profiles max 0.044 (reported only)                                                                                                                                                                                                                                  
+110 1.91e-13                                                                                                                                                                                                                                                                              
+111 4.45e-14                                                                                                                                                                                                                                                                              
+112 4.11e-14                                                                                                                                                                                                                                                                              
+113                                                                                                                                                                                                                                                                                       
+114 openMP not available: single threaded computation only | model has repeated 1-d smooths of same variable.                                                                                                                                                                             
+115                                                                                                                                                                                                                                                                                       
+116                                                                                                                                                                                                                                                                                       
+117                                                                                                                                                                                                                                                                                       
+118                                                                                                                                                                                                                                                                                       
+119 max point rel. diff 1.35e-07; CI limits (Monte Carlo, platform-specific draws) max rel. diff 0.035                                                                                                                                                                                    
+120                                                                                                                                                                                                                                                                                       
+121                                                                                                                                                                                                                                                                                       
+122 120 qualifying state-years                                                                                                                                                                                                                                                            
+123                                                                                                                                                                                                                                                                                       
+124 63 CSV files;                                                                                                                                                                                                                                                                         
+125 comparison/comparator_standardised_risk_draws.rds; estimates/coefficient_draws_hospitalisation.rds; estimates/coefficient_draws_mortality.rds; estimates/primary_standardised_risk_draws.rds; models/hospitalisation_H2_profile9_primary.rds; models/mortality_H0_profile9_primary.rds
+[r9-65] 125 / 125 checks passed

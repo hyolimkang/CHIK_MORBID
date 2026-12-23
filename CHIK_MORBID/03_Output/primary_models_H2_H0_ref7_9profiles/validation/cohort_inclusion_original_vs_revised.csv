@@ -1,0 +1,19 @@
+outcome,model_id,step,n,events
+hosp,hospitalisation_H2,Eligible core-3 population (both analyses),1074796,NA
+hosp,hospitalisation_H2,"Outcome status not explicit / unknown (excluded, both analyses)",298724,NA
+hosp,hospitalisation_H2,Original outcome cohort (eight profiles),776072,25363
+hosp,hospitalisation_H2,"Excluded from nine-profile fit: old None, additional-condition status unclassifiable",4,0
+hosp,hospitalisation_H2,Nine-profile outcome cohort,776068,25363
+hosp,hospitalisation_H2,"Rows used by fit A (eight profiles, original cohort)",776072,25363
+hosp,hospitalisation_H2,"Rows used by fit B (eight profiles, nine-profile records)",776068,25363
+hosp,hospitalisation_H2,Rows used by fit C (nine profiles),776068,25363
+hosp,hospitalisation_H2,Rows dropped by the model for missing predictors (A / B / C),0,NA
+death,mortality_H0,Eligible core-3 population (both analyses),1074796,NA
+death,mortality_H0,"Outcome status not explicit / unknown (excluded, both analyses)",90849,NA
+death,mortality_H0,Original outcome cohort (eight profiles),983947,1050
+death,mortality_H0,"Excluded from nine-profile fit: old None, additional-condition status unclassifiable",4,0
+death,mortality_H0,Nine-profile outcome cohort,983943,1050
+death,mortality_H0,"Rows used by fit A (eight profiles, original cohort)",983947,1050
+death,mortality_H0,"Rows used by fit B (eight profiles, nine-profile records)",983943,1050
+death,mortality_H0,Rows used by fit C (nine profiles),983943,1050
+death,mortality_H0,Rows dropped by the model for missing predictors (A / B / C),0,NA

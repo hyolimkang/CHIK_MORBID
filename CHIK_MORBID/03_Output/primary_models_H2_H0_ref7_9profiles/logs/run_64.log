@@ -1,0 +1,20 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.5.2 
+2: package ‘ggplot2’ was built under R version 4.5.2 
+3: package ‘officer’ was built under R version 4.5.2 
+[r9-64 17:56:23] Figure 1 axes: hosp 0.95-5.60, death 0.95-29.63
+[r9-64 17:56:24] Figure 2 axes: hosp 1.800-36.0, death 0.020-14.00; cells shown A = 39, B = 16
+[r9-64 17:56:25] Figure 3 axes: hosp -6 to 10, death -1 to 1.5
+[1] "03_Output/primary_models_H2_H0_ref7_9profiles/tables/Table2_Joint_Profiles_ref7.png"
+# A tibble: 8 × 5
+  check                           n_compared max_abs_difference expected_n pass 
+  <chr>                                <int>              <dbl>      <dbl> <lgl>
+1 Figure 1 vs Table 2: risk (%)           18           0                18 TRUE 
+2 Figure 1 vs Table 2: risk CI (…         18           1.78e-15         18 TRUE 
+3 Figure 1 vs Table 2: RR and CI          18           0                18 TRUE 
+4 Figure 3 RD = Table 2 risk(a) …         12           2.44e-15         12 TRUE 
+5 Figure 3 risks = Table 2 risks…         12           6.66e-16         12 TRUE 
+6 Figure 2 cells = canonical age…         90           0                90 TRUE 
+7 Table 2 RR = risk / risk(none7…         18           1.15e-14         18 TRUE 
+8 Table 2 RD = 100 x [risk - ris…         18           1.78e-15         18 TRUE 
+[r9-64 17:56:26] done
