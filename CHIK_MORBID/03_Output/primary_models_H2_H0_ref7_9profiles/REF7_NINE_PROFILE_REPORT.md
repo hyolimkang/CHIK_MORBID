@@ -1,6 +1,6 @@
 # Nine-profile refit with a seven-condition reference (ref7): hospitalisation H2 and mortality H0
 
-Generated 2026-12-22 17:56 by `02_Script/ref7_9profiles/r9_66_report.R`. Every number below is read from the stored output files of this run.
+Generated 2026-12-23 10:18 by `02_Script/ref7_9profiles/r9_66_report.R`. Every number below is read from the stored output files of this run.
 
 **Status.** Candidate main analysis for this run. The eight-profile results in `03_Output/primary_models_H2_H0_final/` are retained unchanged as the comparator. The manuscript and its publication status are not changed. PNS, population-burden and vaccine models are not touched. Nothing was pushed or published.
 
@@ -41,6 +41,7 @@ Rscript 02_Script/ref7_9profiles/tests/test_r9_functions.R   # synthetic tests o
 | 63 | ref7_9profiles/r9_63_sensitivity.R | Ten script-63 sensitivity refits, 1,000 draws |
 | 59 | ref7_9profiles/r9_59_table1.R | Table 1 with nine profiles |
 | 64 | ref7_9profiles/r9_64_figures_tables.R | Figures 1-3, Table 2, supplementary RR figures, legends, cross-figure checks |
+| flow | ref7_9profiles/r9_67_flowchart.R | Cohort-selection flowchart with the unclassifiable exclusion step; attrition CSV; title and legend |
 | 65 | ref7_9profiles/r9_65_verification.R | Independent verification from stored outputs (fresh R process) |
 | report | ref7_9profiles/r9_66_report.R | This report |
 
@@ -53,7 +54,7 @@ Shared functions: `02_Script/ref7_9profiles/r9_functions.R` (sources the validat
 - Repository: revision `8975cbb1fe183d3d88a7085eec0041cd5d3c8d1b`, branch `revision-v4-age1plus-all7`; the harmonised pipeline revision 39046a6 is an ancestor. Local changes at run time are listed in `logs/run_environment.txt` (new `02_Script/ref7_9profiles/`, `02_Script/run_ref7_9profiles.R`, one `.gitignore` rule; pre-existing uncommitted v4 work is unrelated).
 - un started: 2026-12-22 17:09:23 KST. mgcv 1.9.3; MASS 7.3.65; dplyr 1.2.1; tidyr 1.3.1; tibble 3.3.1; purrr 1.1.0; readr 2.1.5; lubridate 1.9.5; ggplot2 4.0.3; patchwork 1.3.2; officer 0.7.3; flextable 0.9.10; ragg 1.5.0; svglite 2.2.2.
 - coefficient draws 6201 (hospitalisation H2) and 6202 (mortality H0), 4,000 draws; sensitivity 6300 + i and 6350 + i, 1,000 draws; k.check 62.
-- Runtime by stage (s): tests 1; 62 750; 62b 0; 63 2056; 59 10; 64 5; 65 4. Total about 47.1 min. The report stage is timed after this file is written.
+- Runtime by stage (s): tests 1; 62 750; 62b 0; 63 2056; 59 10; 64 5; flow 16; 65 4; report 0. Total about 47.4 min. The report stage is timed after this file is written.
 - Fit warnings (all analyses): "openMP not available: single threaded computation only"; "model has repeated 1-d smooths of same variable.". The first means mgcv ran single-threaded on this machine (no effect on estimates); the second is the expected message for the H2 structure (common age smooth plus factor-smooth deviations) and was present in the original fit. Other log warnings are package-build notices.
 
 ## 3. Cohort reconstruction and audit
@@ -347,7 +348,7 @@ In the mortality model there is no profile-by-age interaction, so the age-specif
 
 ## 9. Verification
 
-- Independent verification (`validation/final_verification_checks.csv`): **125 of 125 checks passed**.
+- Independent verification (`validation/final_verification_checks.csv`): **130 of 130 checks passed**.
 - Synthetic tests: 27 nine-profile tests passed (27 checks: nine assignments, missing / unknown / invalid edge cases, exhaustive enumeration of 78,125 code combinations, table identities, original regression tests).
 - Covered: 9 overall and 45 age x profile rows per outcome before display filters; reference RR = 1 and RD = 0 (tables and every draw); RR, RD and all limits recomputed from stored draws; risks within bounds and finite; ordered intervals; event totals; table-figure agreement; overall risk = target-weighted mean of age-specific risks at point and draw level (tolerance 1e-12); frequency-weighted = individual-level standardisation (tolerance 1e-8); draws regenerate from saved model, covariance and seed; original outputs and scripts unmodified.
 - Monte Carlo check (first 1,000 vs 4,000 draws): interval limits within 2.5% for profiles with at least 10 events (tolerance 5%); 4.4% for the sparse profile (reported, not tested, as in the original).
@@ -362,7 +363,7 @@ In the mortality model there is no profile-by-age interaction, so the age-specif
 - The other four conditions are not adjusted for within the core-positive profiles. A covariate-adjusted analysis should remain separate.
 - This run uses the original mortality endpoint (all recorded chikungunya-attributed deaths) and ages 0-100, as instructed. The later v2-v4 analyses use an 84-day endpoint and other age restrictions; the nine-profile split has not been applied to them.
 - Table 2 keeps the original four-column format. RD, crude risk and risk per 10,000 are in the CSV tables; the title, legend and note texts are drafts for author review.
-- Outputs are uncommitted. Fitted model objects embed the individual-level model frame, are confined to `models/` and are git-ignored; all other outputs are aggregate.
+- Fitted model objects embed the individual-level model frame, are confined to `models/` and are git-ignored (never shared); all other outputs are aggregate. Stages rerun with `--from` write their environment to `logs/run_environment_from_<stage>.txt`; `logs/run_environment.txt` describes the full run that fitted the models.
 
 ## 11. Output locations
 
@@ -371,9 +372,9 @@ In the mortality model there is no profile-by-age interaction, so the age-specif
 | models/ | `model_provenance.csv`; two fitted nine-profile GAMs (git-ignored, do not share) |
 | estimates/ | Overall and age-specific risks, RRs and RDs; `overall_profile_estimates_full.csv`; within-count contrasts; support counts; coefficient draws; standardised-risk draws |
 | supplementary/ | All 45 age x profile estimates per outcome with support flags; sensitivity estimates; age-specific RR figures |
-| figures/ | Figures 1-3 (PDF, PNG 600 dpi, SVG) and plotted-value CSVs |
+| figures/ | Figures 1-3 (PDF, PNG 600 dpi, SVG) and plotted-value CSVs; cohort-selection flowchart `SuppFigure_Cohort_Flowchart_ref7` and its attrition CSV |
 | tables/ | Table 1 and Table 2 (DOCX, PNG, validated CSV); full overall-and-age estimates table |
-| legends/ | Title and legend DOCX for Figures 1-3; Markdown copy of all legends and notes |
+| legends/ | Title and legend DOCX for Figures 1-3 and the flowchart; Markdown copy of all legends and notes |
 | validation/ | Cohort reconciliation; old-by-new cross-tabulations; split summary; inclusion comparison; model diagnostics; identities; Monte Carlo check; cross-figure checks; sensitivity fits; `final_verification_checks.csv` |
 | comparison/ | `comparison_eight_vs_nine_profiles.csv` (main comparison CSV); reference risks; shared profiles; within-count RDs; A vs stored original; A vs B; estimates of A and B |
 | logs/ | Stage logs, `run_environment.txt`, `run_summary.csv` |

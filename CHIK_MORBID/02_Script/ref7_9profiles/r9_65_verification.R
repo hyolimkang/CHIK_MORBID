@@ -13,6 +13,8 @@
 #     individual-level vs weighted standardisation)
 #   I comparison outputs (A, B, C) and sensitivity outputs present and coherent
 #   J original eight-profile outputs untouched; no individual records shared
+#   K cohort-selection flowchart (attrition arithmetic, agreement with the
+#     fitted cohorts and with the original flowchart's upper steps)
 # Output: <r9_dir>/validation/final_verification_checks.csv
 # ---------------------------------------------------------------------------
 
@@ -396,6 +398,43 @@ add("J", "Fitted model objects (embed the model frame) are confined to models/ a
     sum(grepl("^models/", rds_files)) == 2 && length(ign) == 2 &&
       all(grepl("^(models/|estimates/coefficient_draws_|estimates/primary_standardised_risk_draws|comparison/comparator_standardised_risk_draws)", rds_files)),
     paste(rds_files, collapse = "; "))
+
+## K. Cohort-selection flowchart
+fa <- rd("figures", "SuppFigure_Cohort_Flowchart_ref7_attrition.csv")
+orig_fa <- readr::read_csv("03_Output/tables/figure_cohort_flow_attrition.csv", show_col_types = FALSE)
+inc <- rd("validation", "cohort_inclusion_original_vs_revised.csv")
+fa_row <- function(pat) fa[grepl(pat, fa$step, fixed = TRUE), ]
+add("K", "Flowchart attrition arithmetic: excluded = parent - retained; sequential chain; both outcome cohorts start from the classified population",
+    nrow(fa) == 8 && all(fa$excluded_n[-1] == fa$parent_n[-1] - fa$retained_n[-1]) &&
+      all(fa$parent_n[2:6] == fa$retained_n[1:5]) && all(fa$parent_n[7:8] == fa$retained_n[6]))
+add("K", "Flowchart upper steps (records to core-3 population) identical to the original flowchart (22_figure_cohort_flow.R)",
+    identical(as.numeric(fa$retained_n[1:5]), as.numeric(orig_fa$retained_n[1:5])) &&
+      identical(as.numeric(fa$excluded_n[2:5]), as.numeric(orig_fa$excluded_n[2:5])),
+    paste(format(fa$retained_n[1:5], big.mark = ","), collapse = " -> "))
+add("K", "Flowchart outcome-status exclusions identical to the original flowchart (unclassifiable cases all have known outcomes)",
+    fa_row("Hospitalisation cohort")$excluded_n == orig_fa$excluded_n[6] && fa_row("Mortality cohort")$excluded_n == orig_fa$excluded_n[7] &&
+      orig_fa$retained_n[6] - fa_row("Hospitalisation cohort")$retained_n == fa_row("Classified")$excluded_n &&
+      orig_fa$retained_n[7] - fa_row("Mortality cohort")$retained_n == fa_row("Classified")$excluded_n)
+fsum <- sup |> group_by(outcome) |> summarise(n = sum(n_cases), e = sum(n_events), .groups = "drop")
+add("K", "Flowchart final cohorts (N, events) = sums over the nine profiles in the support table and the stage-62 inclusion table",
+    fa_row("Hospitalisation cohort")$retained_n == fsum$n[fsum$outcome == "hosp"] &&
+      fa_row("Hospitalisation cohort")$events == fsum$e[fsum$outcome == "hosp"] &&
+      fa_row("Mortality cohort")$retained_n == fsum$n[fsum$outcome == "death"] &&
+      fa_row("Mortality cohort")$events == fsum$e[fsum$outcome == "death"] &&
+      fa_row("Hospitalisation cohort")$retained_n == inc$n[inc$outcome == "hosp" & inc$step == "Nine-profile outcome cohort"] &&
+      fa_row("Mortality cohort")$retained_n == inc$n[inc$outcome == "death" & inc$step == "Nine-profile outcome cohort"] &&
+      all(fa_row("Classified")$excluded_n == inc$n[grepl("^Excluded from nine-profile fit", inc$step)]),
+    sprintf("hosp %s (%s events); death %s (%s events); unclassifiable %s",
+            format(fa_row("Hospitalisation cohort")$retained_n, big.mark = ","), format(fa_row("Hospitalisation cohort")$events, big.mark = ","),
+            format(fa_row("Mortality cohort")$retained_n, big.mark = ","), format(fa_row("Mortality cohort")$events, big.mark = ","),
+            fa_row("Classified")$excluded_n))
+fl_files <- c(f("figures", paste0("SuppFigure_Cohort_Flowchart_ref7.", c("pdf", "svg", "png"))),
+              f("legends", paste0("SF_Cohort_Flowchart_ref7_Title_and_Legend.", c("docx", "md"))))
+fl_leg <- paste(readLines(fl_files[5], warn = FALSE), collapse = " ")
+add("K", "Flowchart figure (PDF, SVG, PNG) and legend (DOCX, Markdown) present; legend Ns match the attrition table",
+    all(file.exists(fl_files)) && all(file.size(fl_files) > 0) &&
+      all(vapply(format(c(fa$retained_n[5:8], fa_row("Hospitalisation cohort")$events, fa_row("Mortality cohort")$events), big.mark = ",", trim = TRUE),
+                 function(x) grepl(x, fl_leg, fixed = TRUE), logical(1))))
 
 out <- dplyr::bind_rows(res)
 readr::write_csv(out, f("validation", "final_verification_checks.csv"))

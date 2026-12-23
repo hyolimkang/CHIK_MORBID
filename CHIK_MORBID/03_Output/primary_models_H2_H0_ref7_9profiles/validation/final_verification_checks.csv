@@ -122,5 +122,10 @@ I,"Sensitivity: the ten script-63 refits present, 1,000 draws each, nine profile
 I,Sensitivity: primary rows in the sensitivity file = canonical estimates; reference RR = 1 in every model,TRUE,
 I,Sensitivity: state-year completeness from the original source population; qualifying set documented,TRUE,120 qualifying state-years
 J,Original eight-profile outputs and scripts 62-65 unmodified (git status clean for those paths),TRUE,
-J,"No CSV in the output folder is record-level (all aggregate tables, <= 2,000 lines)",TRUE,63 CSV files; 
+J,"No CSV in the output folder is record-level (all aggregate tables, <= 2,000 lines)",TRUE,64 CSV files; 
 J,Fitted model objects (embed the model frame) are confined to models/ and git-ignored,TRUE,comparison/comparator_standardised_risk_draws.rds; estimates/coefficient_draws_hospitalisation.rds; estimates/coefficient_draws_mortality.rds; estimates/primary_standardised_risk_draws.rds; models/hospitalisation_H2_profile9_primary.rds; models/mortality_H0_profile9_primary.rds
+K,Flowchart attrition arithmetic: excluded = parent - retained; sequential chain; both outcome cohorts start from the classified population,TRUE,
+K,Flowchart upper steps (records to core-3 population) identical to the original flowchart (22_figure_cohort_flow.R),TRUE,"2,362,820 -> 1,167,917 -> 1,076,401 -> 1,074,994 -> 1,074,796"
+K,Flowchart outcome-status exclusions identical to the original flowchart (unclassifiable cases all have known outcomes),TRUE,
+K,"Flowchart final cohorts (N, events) = sums over the nine profiles in the support table and the stage-62 inclusion table",TRUE,"hosp 776,068 (25,363 events); death 983,943 (1,050 events); unclassifiable 4"
+K,"Flowchart figure (PDF, SVG, PNG) and legend (DOCX, Markdown) present; legend Ns match the attrition table",TRUE,

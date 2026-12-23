@@ -1,0 +1,40 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.5.2 
+2: package ‘lubridate’ was built under R version 4.5.2 
+  step                                                             parent_n
+1 All SINAN chikungunya records, 2015-2025                              NA 
+2 Confirmed chikungunya cases                                      2362820 
+3 Notified/onset in 2017 or later                                  1167917 
+4 Valid age (0-100 years) and sex                                  1076401 
+5 DM, HTN, and CKD status known (core-3 complete case)             1074994 
+6 Classified into nine comorbidity profiles                        1074796 
+7 Hospitalisation cohort (nine profiles): status known             1074792 
+8 Mortality cohort (nine profiles): chikungunya death status known 1074792 
+  retained_n excluded_n
+1 2362820         NA   
+2 1167917    1194903   
+3 1076401      91516   
+4 1074994       1407   
+5 1074796        198   
+6 1074792          4   
+7  776068     298724   
+8  983943      90849   
+  exclusion_reason                                                                                                                                                 
+1 <NA>                                                                                                                                                             
+2 Not confirmed chikungunya                                                                                                                                        
+3 Before 2017 or missing event date                                                                                                                                
+4 Invalid/missing age or sex                                                                                                                                       
+5 At least one core-condition field unknown/missing                                                                                                                
+6 Additional-condition status unclassifiable (no DM, HTN or CKD; none of the four other conditions recorded; at least one of the four other fields unknown/missing)
+7 Hospitalisation status unknown                                                                                                                                   
+8 Chikungunya death status unknown                                                                                                                                 
+  events
+1    NA 
+2    NA 
+3    NA 
+4    NA 
+5    NA 
+6    NA 
+7 25363 
+8  1050 
+[r9-67 10:18:29] flowchart written: core-3 1,074,796 -> classified 1,074,792 (unclassifiable 4); hosp 776,068 (25,363 events); death 983,943 (1,050 events)

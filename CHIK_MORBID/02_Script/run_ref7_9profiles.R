@@ -12,7 +12,9 @@
 # see objects of the stages it checks); stdout/stderr go to
 # 03_Output/primary_models_H2_H0_ref7_9profiles/logs/run_<stage>.log.
 # The run stops at the first failing stage. Optional: `--from=<stage>` restarts
-# at a stage (tests, 62, 62b, 63, 59, 64, 65, report).
+# at a stage (tests, 62, 62b, 63, 59, 64, flow, 65, report); a restarted run
+# writes its environment to logs/run_environment_from_<stage>.txt so that
+# logs/run_environment.txt keeps describing the full run that fitted the models.
 # Nothing outside 03_Output/primary_models_H2_H0_ref7_9profiles/ is written.
 # Runtime: about 10-15 minutes (single-threaded mgcv on macOS; 8 GB RAM is enough).
 # ---------------------------------------------------------------------------
@@ -34,10 +36,12 @@ stages <- list(
   `63` = file.path(sdir, "r9_63_sensitivity.R"),             # ten sensitivity refits, 1,000 draws
   `59` = file.path(sdir, "r9_59_table1.R"),                  # Table 1 (nine profiles)
   `64` = file.path(sdir, "r9_64_figures_tables.R"),          # Figures 1-3, Table 2, legends, supplementary figures
+  flow = file.path(sdir, "r9_67_flowchart.R"),               # cohort-selection flowchart (nine profiles)
   `65` = file.path(sdir, "r9_65_verification.R"),            # independent verification from stored outputs
   report = file.path(sdir, "r9_66_report.R"))                # Markdown report from stored outputs
 args <- commandArgs(trailingOnly = TRUE)
 from <- sub("^--from=", "", args[grepl("^--from=", args)])
+all_stages <- names(stages)
 if (length(from)) { stopifnot(from %in% names(stages)); stages <- stages[match(from, names(stages)):length(stages)] }
 
 ## ---- Run environment (written before anything is fitted) ----
@@ -65,7 +69,7 @@ env <- c(
   "Seeds: coefficient draws 6201 (hospitalisation H2) and 6202 (mortality H0), 4,000 draws; sensitivity 6300 + i and 6350 + i, 1,000 draws; k.check 62",
   paste("Logical cores:", parallel::detectCores(), "| mgcv threads requested:", max(1, min(8, parallel::detectCores() - 2)),
         "(mgcv reports whether OpenMP is available)"))
-writeLines(env, file.path(log_dir, "run_environment.txt"))
+writeLines(env, file.path(log_dir, if (length(from)) paste0("run_environment_from_", from, ".txt") else "run_environment.txt"))
 
 ## ---- Stages ----
 summary_file <- file.path(log_dir, "run_summary.csv")
@@ -84,6 +88,7 @@ for (s in names(stages)) {
                           stringsAsFactors = FALSE)
   done <- do.call(rbind, rows)
   if (!is.null(prev)) done <- rbind(prev[!prev$stage %in% done$stage, ], done)
+  done <- done[order(match(done$stage, all_stages)), ]
   utils::write.csv(done, summary_file, row.names = FALSE)
   if (status != 0) stop(sprintf("Stage %s failed (exit status %s) - see %s", s, status, lf))
 }

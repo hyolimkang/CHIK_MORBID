@@ -1,0 +1,44 @@
+Run started: 2026-12-23 10:18:12 KST
+Command: Rscript 02_Script/run_ref7_9profiles.R --from=flow
+Working directory: CHIK_MORBID
+Input: 01_Data/chik_sinan_individual_2015_2025.rds
+Input md5: b19d870043db6214b5841c1a10e6d5dd
+Input sha256: 306025638a1a1d918431c5df2db8983060f4f0e55920045e5e60f085e2971031
+Input size (bytes): 46225612 | modified: 2026-11-30 16:04
+Repository revision: 38f86c9a408d1d006ac095e712af06f5ff276e56
+Branch: revision-ref7-9profiles
+Harmonised-pipeline revision referenced by the benchmarks: 39046a6 (ancestor of HEAD: TRUE )
+Local changes (git status --porcelain; 02_Script, 01_Data and .gitignore; output folders summarised):
+   M .gitignore
+   M CHIK_MORBID/02_Script/03_relative_risk.R
+   M CHIK_MORBID/02_Script/ref7_9profiles/r9_65_verification.R
+   M CHIK_MORBID/02_Script/ref7_9profiles/r9_66_report.R
+   M CHIK_MORBID/02_Script/run_ref7_9profiles.R
+  ?? CHIK_MORBID/02_Script/104_v3_policy_figure4a_revised.R
+  ?? CHIK_MORBID/02_Script/110_v4_flags_raw_audit.R
+  ?? CHIK_MORBID/02_Script/111_v4_cohorts_support.R
+  ?? CHIK_MORBID/02_Script/112_v4_data_quality.R
+  ?? CHIK_MORBID/02_Script/113_v4_fit_diagnostics.R
+  ?? CHIK_MORBID/02_Script/114_v4_gcomputation.R
+  ?? CHIK_MORBID/02_Script/115_v4_sensitivity_population_models.R
+  ?? CHIK_MORBID/02_Script/116_v4_sensitivity_all14_noncore_mc.R
+  ?? CHIK_MORBID/02_Script/117_v4_table1.R
+  ?? CHIK_MORBID/02_Script/118_v4_figures_tables.R
+  ?? CHIK_MORBID/02_Script/119_v4_final_verification.R
+  ?? CHIK_MORBID/02_Script/120_v4_policy_risk_burden.R
+  ?? CHIK_MORBID/02_Script/121_v4_policy_casemix_scenarios.R
+  ?? CHIK_MORBID/02_Script/122_v4_policy_casemix_figures.R
+  ?? CHIK_MORBID/02_Script/123_v4_policy_validation.R
+  ?? CHIK_MORBID/02_Script/124_v4_policy_figure4a_revised.R
+  ?? CHIK_MORBID/02_Script/ref7_9profiles/r9_67_flowchart.R
+  ?? CHIK_MORBID/02_Script/run_all_v4.R
+  ?? CHIK_MORBID/02_Script/run_policy_extension_v4.R
+  ?? CHIK_MORBID/02_Script/tests/test_v4_functions.R
+  ?? CHIK_MORBID/02_Script/v4_flowchart.R
+  ?? CHIK_MORBID/02_Script/v4_functions.R
+  ?? CHIK_MORBID/02_Script/v4_policy_functions.R
+  untracked/modified entries under 03_Output: 21
+R: R version 4.5.1 (2025-06-13) | aarch64-apple-darwin20
+Packages: mgcv 1.9.3; MASS 7.3.65; dplyr 1.2.1; tidyr 1.3.1; tibble 3.3.1; purrr 1.1.0; readr 2.1.5; lubridate 1.9.5; ggplot2 4.0.3; patchwork 1.3.2; officer 0.7.3; flextable 0.9.10; ragg 1.5.0; svglite 2.2.2
+Seeds: coefficient draws 6201 (hospitalisation H2) and 6202 (mortality H0), 4,000 draws; sensitivity 6300 + i and 6350 + i, 1,000 draws; k.check 62
+Logical cores: 10 | mgcv threads requested: 8 (mgcv reports whether OpenMP is available)
